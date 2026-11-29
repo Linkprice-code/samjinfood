@@ -972,6 +972,188 @@
     "channel": "SunmuTrip",
     "thumb": "https://i.ytimg.com/vi/rtkFPSJBtXc/mqdefault.jpg"
    }
+  },
+  {
+   "id": "1fd2bd6269687e02ccd89ebee132787e72f40000",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "꿀조합! 밀키트 국물떡볶이 득템 후기: 가정용+고래사어묵+대용량 알짜 모음",
+   "desc": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 5위 : 이장네 옛날 매운떡볶이 즉석떡볶이 밀 ...",
+   "url": "https://www.youtube.com/watch?v=1lKdKMGfF-g",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ],
+   "extra": {
+    "channel": "쇼핑스타탑5",
+    "thumb": "https://i.ytimg.com/vi/1lKdKMGfF-g/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "1e7330bc285723c39c5692f22c7573c60092fc5d",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "오늘 주호 점심은 카레와 고래사어묵탕과 과일 3종세트 #조카사랑 #조카랑 #주호 #카레 #어묵탕",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=81KH__CMBzg",
+   "published": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-28",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ],
+   "extra": {
+    "channel": "Sun과 조카 TV",
+    "thumb": "https://i.ytimg.com/vi/81KH__CMBzg/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "56657593c572c502549b0a4291ce4c7200dd2403",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "한 세기 전 솥 하나에서 바다를 건너기까지 | 부산 어묵 100년사 최종화",
+   "desc": "2020년 봄, 시장 골목의 셔터가 내려갔습니다. 그래도 주문은 끊기지 않았습니다. 문을 닫았는데도 어묵은 집으로 갔습니다. 2023년과 ...",
+   "url": "https://www.youtube.com/watch?v=g8GWkVa0GKU",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "장우손부산어묵",
+    "thumb": "https://i.ytimg.com/vi/g8GWkVa0GKU/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "3cc05574a630c4b172b190c79a358c3f4074adea",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "설운도가 \"부산 어묵 수준\"이라 한 맛어묵 맛을 가르는 한 가지",
+   "desc": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 트로트 가수 설운도가 아들과 처음 찾은 ...",
+   "url": "https://www.youtube.com/watch?v=DQ_zq5BGbF0",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "예능다시보기",
+    "thumb": "https://i.ytimg.com/vi/DQ_zq5BGbF0/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "f9b1c329d45d31dda37a100ea3035dfb30ce0f3d",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "한국 부산어묵 한 입 삼겹살에 빠져버리 외국인 언니 #travel #경남투어 #여행",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=ZcUCZmkcByQ",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "온세상구경",
+    "thumb": "https://i.ytimg.com/vi/ZcUCZmkcByQ/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "113d168e23cab2003dab16e508486be0d51d1e80",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "알래스카 명태 연육 30% 감산 전망…부산·한국 어묵값은? #나비효과 #어묵값 #명태연육 #부산어묵 #장바구니물가 #경제쇼츠",
+   "desc": "올봄 생산된 북미산 명태 연육 상급품의 수요업체 인도 가격이 kg당 845~860엔으로 10년 전보다 70% 가까이 높은 수준을 기록한 ...",
+   "url": "https://www.youtube.com/watch?v=lNO3qqpmXk4",
+   "published": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-28",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "글로벌경제 나비효과(당신의 진짜 계산서)",
+    "thumb": "https://i.ytimg.com/vi/lNO3qqpmXk4/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "0616ab59db40cbab03afecc1c02aa87decc594bd",
+   "brand": "samho",
+   "source": "youtube",
+   "title": "오뎅 아니라는 삼호어묵",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=v-NG5Jsgq5A",
+   "published": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-28",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오뎅"
+   ],
+   "extra": {
+    "channel": "썰숏템",
+    "thumb": "https://i.ytimg.com/vi/v-NG5Jsgq5A/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "34b4978c6e5280e9ecdcf6639f20800888e5a66c",
+   "brand": "samho",
+   "source": "youtube",
+   "title": "고소영이 마트에서 보자마자 바로 집어 든 어묵 🍢 #고소영 #어묵탕 #꼬치어묵 #간단요리 #주부추천템",
+   "desc": "맨날 오늘 뭐 해 먹을지 고민되는 주부님들 주목! ‍♀️ 고소영 님이 마트에서 보자마자 바로 집어 든 삼호어묵 쫄깃해서 불지 않는 ...",
+   "url": "https://www.youtube.com/watch?v=ummtccSfnSg",
+   "published": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "date": "2026-11-28",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ],
+   "extra": {
+    "channel": "손민수식당",
+    "thumb": "https://i.ytimg.com/vi/ummtccSfnSg/mqdefault.jpg"
+   }
   }
  ]
 }
