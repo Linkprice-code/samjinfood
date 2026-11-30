@@ -1154,6 +1154,121 @@
     "channel": "손민수식당",
     "thumb": "https://i.ytimg.com/vi/ummtccSfnSg/mqdefault.jpg"
    }
+  },
+  {
+   "id": "eb942715596627e6385ceba17316e5de9bf2a368",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "부산어묵 맛나",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=PuDPyQFeJ6E",
+   "published": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "주아조아",
+    "thumb": "https://i.ytimg.com/vi/PuDPyQFeJ6E/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "4ec57929f224bac2a3ebfa5261dd816931431768",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "난 떡볶이 말고 이거 #shorts",
+   "desc": "shorts 어묵볶이가 짱이지 ^^7 부산 갈치어묵, 상천어묵으로 만드는 초간단 어묵요리! #범표어묵 #부산어묵 #어묵볶이 #어묵 #어묵 ...",
+   "url": "https://www.youtube.com/watch?v=h7NQ6ojnqys",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "범표어묵_official",
+    "thumb": "https://i.ytimg.com/vi/h7NQ6ojnqys/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "bc5d78ce368dc7ab40c9f59dd2555a8f56384765",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "부산 어묵은 전쟁 때 처음 생겼을까? #Shorts",
+   "desc": "전국에서 먹는 어묵에는 왜 부산의 이름이 붙을까요? 항구의 생선, 이어진 제조 기술, 피란도시의 먹거리와 오늘의 어묵 매대를 따라 ...",
+   "url": "https://www.youtube.com/watch?v=MtdrMRVhq8I",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "한입의 내력",
+    "thumb": "https://i.ytimg.com/vi/MtdrMRVhq8I/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "63591c84a231ac7bbb9bf8ef8ca6b07c859f70df",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "30년 전통 호떡이 아직도 천 원?! 부산 사직동 국민시장 맛집",
+   "desc": "30년 전통, 변함없는 맛과 정성. 찹쌀호떡 1000원 부산어묵 4개 3000원 떡볶이 3000원 순대 4000원 꼬마김밥 4줄 3000원 부산 ...",
+   "url": "https://www.youtube.com/watch?v=XPbrBLYD14U",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "깜돌이스낵",
+    "thumb": "https://i.ytimg.com/vi/XPbrBLYD14U/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "4572d628240a17f1c26486ac5ef51bb87482a3cd",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "남대문시장에 왔는데 이걸 그냥 지나쳐?! #남대문시장 #부산어묵",
+   "desc": "남대문시장에 왔다면 그냥 지나치기 아쉬운 곳!! #장우손부산어묵 한입 먹는 순간 탱글한 식감과 깊은 감칠맛이 매력적이라 삼성 ...",
+   "url": "https://www.youtube.com/watch?v=NQSf5mkkE_k",
+   "published": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "date": "2026-11-29",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "슬립디쉬",
+    "thumb": "https://i.ytimg.com/vi/NQSf5mkkE_k/mqdefault.jpg"
+   }
   }
  ]
 }
