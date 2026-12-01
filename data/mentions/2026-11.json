@@ -1269,6 +1269,215 @@
     "channel": "슬립디쉬",
     "thumb": "https://i.ytimg.com/vi/NQSf5mkkE_k/mqdefault.jpg"
    }
+  },
+  {
+   "id": "e3432958ef65261a55c6430d60942b3f9fccebd3",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "캠핑음식 끝판왕! 든든한 꼬치어묵전골 추천합니다🍢",
+   "desc": "오늘 소개된 제품 입니다✓ [로켓프레시] 고래사어묵 바로 끓여먹는 꼬치어묵전골 & 유부주머니 2~3인분 (냉동) 제품링크 ...",
+   "url": "https://www.youtube.com/watch?v=i0tTS0OjU0I",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "오늘뭐삼",
+    "thumb": "https://i.ytimg.com/vi/i0tTS0OjU0I/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "7d62c02cb333924cc6032b342116b7b93af0aa65",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "한잔 생각나는 밤이에요~~~ #술안주 #겨울감성 #어묵탕 #고래사어묵 #아이오아이 #짱똘여사 #생존신고 #포차",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=ZdQ8pB4sTgM",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ],
+   "extra": {
+    "channel": "짱똘여사",
+    "thumb": "https://i.ytimg.com/vi/ZdQ8pB4sTgM/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "e2bbe7eaf75bc35fc6d4e71934644e7f56984c8e",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "광고 방송 홈쇼핑 고래사어묵",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=be9MdMrEoTQ",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "광고"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": " 웃으며삽시다 아무말대잔치",
+    "thumb": "https://i.ytimg.com/vi/be9MdMrEoTQ/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "1ec7a94bbb5a652478c990065eedffeb8ab33db0",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "'소주 꺼내야 될 듯' 이민정 N번째 재구매한 찍먹 어묵탕 정체",
+   "desc": "추운 날씨에 뜨끈한 국물 한 입 먹자마자 이민정님이 \"소주를 꺼내야 될 것 같다\"며 극찬한 겨울 야식, 고래사어묵 꼬치어묵 & 물떡 ...",
+   "url": "https://www.youtube.com/watch?v=5QjbieFyPPk",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ],
+   "extra": {
+    "channel": "셀럽템",
+    "thumb": "https://i.ytimg.com/vi/5QjbieFyPPk/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "9e700eee0f596e76e67de0e21f52062e648e916c",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "부산하면 어묵🍢 딸이 사다 준 고래사 어묵바🍢🍢🍢🍢",
+   "desc": "일상브이로그 #겨울 #부산 #어묵꼬치 #어묵바 #힐링 #간식 #고래사어묵 #남포동 먹거리 #KOREA food #음식.",
+   "url": "https://www.youtube.com/watch?v=GWXTSHLAduY",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵바",
+    "어묵꼬치"
+   ],
+   "extra": {
+    "channel": "타오리~다육맘 💕",
+    "thumb": "https://i.ytimg.com/vi/GWXTSHLAduY/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "363aef47522b176093cee03b3e81112f2f876e76",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "야식 추천 냉동 부산어묵,물떡 🍢",
+   "desc": "퇴근하고 출출한 밤 배달 말고 냄비 하나로 끝! 쫄깃한 어묵 + 쫀득한 물떡 가쓰오소스 넣고 끓이기만 하면 어묵탕 완성 맛 ...",
+   "url": "https://www.youtube.com/watch?v=hrJSfWhCHqA",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "Ted  PD",
+    "thumb": "https://i.ytimg.com/vi/hrJSfWhCHqA/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "3d0b408c821ef3c8f038cfe7945e610765ffacf4",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "냉장고 남은 어묵은 덮밥으로 #어묵볶음 #오뎅볶 #어묵덮밥 #어묵요리",
+   "desc": "제품이 궁금하다면 프로필 링크▶️번호 60/61 검색해주세요 ✓ [60] 삼호어묵 부산어묵 바른사각 ✓ [61] 시장쏙 전연화 들기름 ...",
+   "url": "https://www.youtube.com/watch?v=otdujqbgEAM",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵볶음",
+    "오뎅",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "오느유 oneuyu",
+    "thumb": "https://i.ytimg.com/vi/otdujqbgEAM/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "db60afdceae7ceff79e5d56cd7c20b2a23092cac",
+   "brand": "samho",
+   "source": "youtube",
+   "title": "냉장고 남은 어묵은 덮밥으로 #어묵볶음 #오뎅볶 #어묵덮밥 #어묵요리",
+   "desc": "제품이 궁금하다면 프로필 링크▶️번호 60/61 검색해주세요 ✓ [60] 삼호어묵 부산어묵 바른사각 ✓ [61] 시장쏙 전연화 들기름 ...",
+   "url": "https://www.youtube.com/watch?v=otdujqbgEAM",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵볶음",
+    "오뎅",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "오느유 oneuyu",
+    "thumb": "https://i.ytimg.com/vi/otdujqbgEAM/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "cb85d1091c9521e39437d88e3581ac63a6625dc3",
+   "brand": "samho",
+   "source": "youtube",
+   "title": "집에 쟁여두면 든든한 겨울 필수 간식, 삼호어묵 꼬치어묵!",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=6yU8NRcOK4I",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "date": "2026-11-30",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "슬로비템",
+    "thumb": "https://i.ytimg.com/vi/6yU8NRcOK4I/mqdefault.jpg"
+   }
   }
  ]
 }
