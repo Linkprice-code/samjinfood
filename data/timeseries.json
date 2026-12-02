@@ -133,6 +133,27 @@
     "sent_positive": 2,
     "sent_neutral": 1
    }
+  },
+  "2026-12-02": {
+   "goraesa": {
+    "youtube": 1,
+    "sent_neutral": 1
+   },
+   "busan": {
+    "youtube": 5,
+    "sent_positive": 3,
+    "sent_neutral": 2
+   },
+   "samho": {
+    "youtube": 1,
+    "sent_positive": 1
+   }
+  },
+  "2026-12-03": {
+   "busan": {
+    "youtube": 3,
+    "sent_neutral": 3
+   }
   }
  }
 }

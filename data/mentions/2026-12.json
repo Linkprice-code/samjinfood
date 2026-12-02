@@ -230,6 +230,233 @@
     "channel": "KIDSS_KIDS",
     "thumb": "https://i.ytimg.com/vi/pcvIqGRMGdE/mqdefault.jpg"
    }
+  },
+  {
+   "id": "ec858582d675d39bcc50fd31cf9341515b33163e",
+   "brand": "goraesa",
+   "source": "youtube",
+   "title": "이민정 냉장고 상비템부터 서인영 다이어트 떡볶이까지! 두 셀럽이 반한 어묵 정체",
+   "desc": "이민정네 냉장고 상비템 물떡 어묵부터 서인영 다이어트 떡볶이 재료까지, 두 셀럽이 애정한 고래사어묵 활용법을 한눈에 소개합니다.",
+   "url": "https://www.youtube.com/watch?v=tRK0EoWnPqs",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ],
+   "extra": {
+    "channel": "셀럽의식탁",
+    "thumb": "https://i.ytimg.com/vi/tRK0EoWnPqs/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "d9f7c90c521d624fa501d7e0cf65601209a1acde",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "뜨끈하고 시원한 어묵쫄우동 레시피🍢 추운 날엔 이거지!",
+   "desc": "뜨끈하고 시원한 어묵 쫄우동 레시피 추운 날엔 이거지! 재료 부산어묵 6장(본인이 먹을만큼/1인분=2~3장) 냉장고 속 채소들 몽땅 ...",
+   "url": "https://www.youtube.com/watch?v=GZ7mVNzLN1c",
+   "published": "2026-12-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-03",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "롱이레시피",
+    "thumb": "https://i.ytimg.com/vi/GZ7mVNzLN1c/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "7791be20c0c744f23b7886f470a5391430886ed5",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "부산어묵탕 술먹방 토크 혼술 #부천 #혼술 #비어 #여행",
+   "desc": "",
+   "url": "https://www.youtube.com/watch?v=kPqu_TTZbuA",
+   "published": "2026-12-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-03",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕",
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "주당_까리TV",
+    "thumb": "https://i.ytimg.com/vi/kPqu_TTZbuA/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "0e7383b712d78cdedcdb54d55a4f10eb85666c5c",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "부산 어묵 모둠, 국물까지 한 번에 | 장우손 수제 어묵 종합 21,000원 #Shorts",
+   "desc": "수제 어묵 여러 종류를 한 팩에, 국물용으로도 딱 21000원 구매 링크: https://naver.me/5eDyUk1b 자세한 비교 후기: ...",
+   "url": "https://www.youtube.com/watch?v=7sG9g9dCZpo",
+   "published": "2026-12-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-03",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "유신님",
+    "thumb": "https://i.ytimg.com/vi/7sG9g9dCZpo/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "6df9333843042f5ae085027b524ca586e6f87529",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "서남시장 가면 무조건 먹는 어묵 #대구맛집 #서남시장 #부산어묵",
+   "desc": "고소한 냄새에 끌려 그냥 지나칠 수 없는 대구 서남시장 명물 전통 부산어묵! 탱글한 기본 물어묵부터 매콤달콤 빨간 어묵까지, 뜨끈한 ...",
+   "url": "https://www.youtube.com/watch?v=aR6AaCy51XM",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "생활에한스푼",
+    "thumb": "https://i.ytimg.com/vi/aR6AaCy51XM/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "1eba13c581b730d40de64d9ffc4c448a4d791556",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "부산 어묵이 유명한 진짜 이유 (영도에서 시작된 비밀) #shorts",
+   "desc": "부산 어묵이 맛있는 건 다 이유가 있었다 부산 어묵이 유명한 이유, 알고 계셨나요? …그건 전부, 바다 때문입니다. 영도 · 부평깡통 ...",
+   "url": "https://www.youtube.com/watch?v=h63gkZbpm9A",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "뿌산",
+    "thumb": "https://i.ytimg.com/vi/h63gkZbpm9A/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "d0fbfbae905b5ddfaec10a363dbc337e8ee7deba",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "아이들 이거 먹으러 학원가요 / 서초 반포 오마뎅 후기 (컵떡볶이 2,200원, 어묵 꼬치 2,200원)",
+   "desc": "아이들 학원 가기 전 들르기 좋은 서초 반포 오마뎅 컵떡볶이 2200원 / 부산떡볶이 5500원 / 부산 어묵 꼬치 2200원 / 물떡 1700원 ...",
+   "url": "https://www.youtube.com/watch?v=DSLACSqY6Uk",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ],
+   "extra": {
+    "channel": "JJungee",
+    "thumb": "https://i.ytimg.com/vi/DSLACSqY6Uk/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "69efe899f2041d16749ffb135d6299d340ab55bf",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "어묵과 오뎅은 같은 걸까? 1115년 기록부터 부산 어묵까지 어묵의 역사",
+   "desc": "어묵과 오뎅은 무엇이 다를까요? 1115년 연회 기록, 조선 요리책의 '가마보곶', 피란민의 도시 부산의 어묵 공장, 생선살이 탱글해지는 ...",
+   "url": "https://www.youtube.com/watch?v=fht5rrV0Mlc",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오뎅"
+   ],
+   "extra": {
+    "channel": "ireland의 잡학사전",
+    "thumb": "https://i.ytimg.com/vi/fht5rrV0Mlc/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "ea072546cc9887e3d801ea64a4fe17fae3f7b5a7",
+   "brand": "busan",
+   "source": "youtube",
+   "title": "남대문와서 스카프만 사가려구요? 스카프 아저씨 만나고 어묵 아저씨까지!겨울 시장의 별미! 뜨끈한 어묵 한 꼬치 #남대문맛집 #남대문가볼만한곳#seoul",
+   "desc": "찬바람 부는 겨울초입, 김이 모락모락 피어오르는 부산어묵! 뜨끈한 어묵 한 꼬치에 몸도 마음도 따뜻해집니다. 시장에서 만나는 ...",
+   "url": "https://www.youtube.com/watch?v=lYgtqtAvAlU",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ],
+   "extra": {
+    "channel": "오늘을녹음중",
+    "thumb": "https://i.ytimg.com/vi/lYgtqtAvAlU/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "a66506e7f7614c1f4dc563e2cb7896a2720a7f59",
+   "brand": "samho",
+   "source": "youtube",
+   "title": "5분이면 뚝딱! 꼬치어묵 드세요 🍢🍥",
+   "desc": "추운 날 따뜻한 꼬치어묵 한 그릇 어때요? ✓ 삼호어묵 쫄깃해서 불지 않는 꼬치어묵 마트에서 3천 원대로 할인하길래 사봤는데 ...",
+   "url": "https://www.youtube.com/watch?v=e2r1s9wWr5g",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-12-02",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [],
+   "extra": {
+    "channel": "비버구",
+    "thumb": "https://i.ytimg.com/vi/e2r1s9wWr5g/mqdefault.jpg"
+   }
   }
  ]
 }
