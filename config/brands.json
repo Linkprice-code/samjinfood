@@ -3,6 +3,7 @@
   "category": "어묵",
   "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000006=식품). 키워드는 브랜드별 shoppingKeyword, 없으면 query. anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000006", "categoryName": "식품", "anchor": "goraesa", "weeks": 26 },
   "brands": [
+    { "id": "samjin", "name": "삼진어묵", "own": true, "query": "삼진어묵", "mustInclude": ["삼진어묵", "삼진"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": [], "metaPageNote": "자사 브랜드 — 비교 기준으로 표시" },
     { "id": "goraesa", "name": "고래사어묵", "query": "고래사어묵", "mustInclude": ["고래사"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": ["1723108254581988"] },
     { "id": "mido", "name": "미도어묵", "query": "미도어묵", "mustInclude": ["미도어묵"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": [] },
     { "id": "hyosung", "name": "효성어묵", "query": "효성어묵", "mustInclude": ["효성어묵"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": ["1745268092415680"] },
