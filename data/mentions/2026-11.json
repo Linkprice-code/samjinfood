@@ -7230,6 +7230,76 @@
    "extra": {
     "blog": "먹는것에 진심인 꼬미"
    }
+  },
+  {
+   "id": "e174a2e59b9370e981228a856cbfa3459a111f5d",
+   "brand": "samjin",
+   "source": "youtube",
+   "title": "#삼진어묵#마라어묵탕 #vlog",
+   "desc": "광고 땡기는 오늘의 한 끼 !! 오늘은 제가 즐겨먹는 어묵요리~ 꾸덕 마라 어묵탕 소개해드릴게요 어묵은 연육함량이 높은 삼진어묵이 ...",
+   "url": "https://www.youtube.com/watch?v=0PRpE14nxxY",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "광고"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ],
+   "extra": {
+    "channel": "땡잡이",
+    "thumb": "https://i.ytimg.com/vi/0PRpE14nxxY/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "f85ad86adc336f510813a62398ffc64114f31a33",
+   "brand": "samjin",
+   "source": "youtube",
+   "title": "🥘 깊은 풍미와 쫄깃함이 일품인 특선모듬어묵 추천합니다 🥘",
+   "desc": "오늘 소개된 제품 입니다✓ [삼진어묵] 특선모듬어묵 제품링크 https://link.coupang.com/a/i6h1VFk0g8 - 다채로운 모양과 식감의 ...",
+   "url": "https://www.youtube.com/watch?v=8tKbw3Eb0lA",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "channel": "myongppiTV",
+    "thumb": "https://i.ytimg.com/vi/8tKbw3Eb0lA/mqdefault.jpg"
+   }
+  },
+  {
+   "id": "a85bb81d37c25b92281ee13622f63745f2b18107",
+   "brand": "samjin",
+   "source": "youtube",
+   "title": "부산 물떡어묵꼬치 #삼진어묵#물떡",
+   "desc": "오늘의 메뉴는~ 삼진어묵 부산식 물떡어묵꼬치 !! 사각꼬치어묵 6개와 물떡꼬치 3개가 들어있어요~ 특제 어간장 소스와 어묵탕 스프 ...",
+   "url": "https://www.youtube.com/watch?v=CUP2V_5-bS8",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕",
+    "어묵꼬치"
+   ],
+   "extra": {
+    "channel": "땡잡이",
+    "thumb": "https://i.ytimg.com/vi/CUP2V_5-bS8/mqdefault.jpg"
+   }
   }
  ]
 }
