@@ -102,7 +102,10 @@ td.note { font-size: 12.5px; }
 .ok { background: var(--pos-soft); color: var(--pos); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 700; display: inline-block; }
 .no { color: var(--none); font-size: 12px; }
 
-/* 주차별 블로그 글 수 */
+/* 주차별 언급 수(블로그·뉴스·카페 전환) */
+h2.wkhead { align-items: center; }
+h2.wkhead .seg { letter-spacing: 0; }
+.wksub { margin: -4px 0 10px; }
 .weekly { min-width: 860px; }
 .weekly th:first-child, .weekly td:first-child { position: sticky; left: 0; background: var(--card); z-index: 1; }
 .weekly thead th:first-child { background: var(--head); }

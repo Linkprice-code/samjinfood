@@ -46,6 +46,7 @@ async function load() {
   const dates = Object.keys(D.ts.days).sort();
   S.ref = dates.at(-1) || kstToday();
   try { const saved = JSON.parse(localStorage.getItem('fcm-ui') || '{}'); if (saved.gran) S.gran = saved.gran; } catch {}
+  try { S.wsrc = localStorage.getItem('fcm-wsrc') || 'naver_blog'; } catch { S.wsrc = 'naver_blog'; }
   S.brands = new Set(D.brands);
   $('#lastUpdated').textContent = D.site.lastCollectedAt
     ? `마지막 자동 수집 ${D.site.lastCollectedAt.slice(0, 16).replace('T', ' ')} (KST) · 화면 갱신 ${String(D.site.builtAt || '').slice(0, 16).replace('T', ' ')}`
@@ -120,39 +121,64 @@ async function renderOverview() {
     </dl></div>`;
   }).join('');
 
-  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${shopWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  $('#tab-overview').innerHTML = `${kpis}${await mentionSection()}${shopWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  bindMentionSection();
   document.querySelectorAll('.weekly').forEach((t) => { t.parentElement.scrollLeft = t.parentElement.scrollWidth; }); // 좁은 화면에서는 최근 주부터 보이게
 }
 
-/* ---------- 경쟁사별 주차별 블로그 글 수 (개요 상단) ---------- */
-async function blogWeekly(n = 8) {
+/* ---------- 경쟁사별 주차별 언급 수: 블로그·뉴스·카페 전환 (개요 상단) ---------- */
+const WSRC = {
+  naver_blog: { label: '블로그', unit: '글', basis: '작성일 기준' },
+  naver_news: { label: '뉴스', unit: '기사', basis: '기사 날짜 기준' },
+  naver_cafe: { label: '카페', unit: '글', basis: '수집일 기준(API가 작성일을 주지 않음)' },
+};
+async function mentionSection() {
+  const src = WSRC[S.wsrc] ? S.wsrc : 'naver_blog';
+  const btns = Object.entries(WSRC).map(([k, v]) => `<button data-wsrc="${k}" class="${k === src ? 'on' : ''}">${v.label}</button>`).join('');
+  return `<div id="wkMention"><h2 class="wkhead">경쟁사별 주차별 언급 수 <span class="seg">${btns}</span></h2>${await mentionWeekly(src)}</div>`;
+}
+function bindMentionSection() {
+  document.querySelectorAll('#wkMention [data-wsrc]').forEach((b) => {
+    b.onclick = async () => {
+      S.wsrc = b.dataset.wsrc;
+      try { localStorage.setItem('fcm-wsrc', S.wsrc); } catch {}
+      $('#wkMention').outerHTML = await mentionSection();
+      bindMentionSection();
+      const t = $('#wkMention .weekly'); if (t) t.parentElement.scrollLeft = t.parentElement.scrollWidth;
+    };
+  });
+}
+async function mentionWeekly(src, n = 8) {
+  const info = WSRC[src];
   const weeks = [];
   let cur = S.ref;
   for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
-  const okRuns = (D.runs || []).filter((x) => x.results?.some((y) => y.collector === 'naver_blog' && y.status === 'ok'));
-  const start = okRuns.map((x) => x.date).sort()[0] || null; // 블로그 수집을 처음 시작한 날(전체)
+  const okRuns = (D.runs || []).filter((x) => x.results?.some((y) => y.collector === src && y.status === 'ok'));
+  const start = okRuns.map((x) => x.date).sort()[0] || null; // 이 출처 수집을 처음 시작한 날(전체)
   // 브랜드별 첫 수집일. 첫 수집은 최근 100건만 받으므로, 100건을 꽉 채운 브랜드는 그중 가장 오래된 글 날짜 이전을 '미확인'으로 둔다
   const startOf = {}, capped = new Set();
   for (const run of [...okRuns].reverse()) {
     for (const y of run.results) {
-      if (y.collector !== 'naver_blog' || y.status !== 'ok' || startOf[y.brand]) continue;
+      if (y.collector !== src || y.status !== 'ok' || startOf[y.brand]) continue;
       startOf[y.brand] = run.date;
       if (/최근 100건/.test(y.message || '')) capped.add(y.brand);
     }
   }
+  const noDate = src === 'naver_cafe'; // 카페: 첫 수집분은 날짜가 없어 집계에서 빠짐 → 첫 수집일 이전 주는 전부 미확인
   const cutoff = {};
-  if (start && capped.size) {
+  if (!noDate && start && capped.size) {
     for (const m of await mentions([addDays(start, -400), kstToday()])) {
-      if (m.source === 'naver_blog' && m.baseline && capped.has(m.brand) && m.date && (!cutoff[m.brand] || m.date < cutoff[m.brand])) cutoff[m.brand] = m.date;
+      if (m.source === src && m.baseline && capped.has(m.brand) && m.date && (!cutoff[m.brand] || m.date < cutoff[m.brand])) cutoff[m.brand] = m.date;
     }
   }
   const today = kstToday();
   const brands = [...S.brands];
-  const rows = brands.map((b) => weeks.map((w) => tsSum(w, b, ['naver_blog'])));
+  const unknown = (b, w) => !startOf[b] || (noDate ? w[1] < startOf[b] : cutoff[b] && w[1] < cutoff[b]);
+  const rows = brands.map((b) => weeks.map((w) => tsSum(w, b, [src])));
   const max = Math.max(1, ...rows.flat());
   const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
   const head = weeks.map((w) => {
-    const live = inR(today, w), back = start && w[1] < start;
+    const live = inR(today, w), back = !noDate && start && w[1] < start;
     return `<th class="num">${md(w[0])}~${md(w[1])}${live ? '<div class="note">진행 중</div>' : back ? '<div class="note">소급</div>' : ''}</th>`;
   }).join('');
   // 증감: 진행 중인 주는 빼고, 마지막으로 끝난 주와 그 전 주를 비교
@@ -161,24 +187,26 @@ async function blogWeekly(n = 8) {
   const body = brands.map((b, k) => {
     const v = rows[k];
     const cells = v.map((x, i) => {
-      const back = startOf[b] && weeks[i][1] < startOf[b];
       if (!startOf[b]) return '<td class="num"><span class="no" title="아직 수집 전">–</span></td>';
-      if (cutoff[b] && weeks[i][1] < cutoff[b]) return `<td class="num"><span class="no" title="첫 수집 100건 범위(${cutoff[b]}~) 밖이라 미확인">–</span></td>`;
+      if (unknown(b, weeks[i])) return `<td class="num"><span class="no" title="${noDate ? `첫 수집일(${startOf[b]}) 이전이라 미확인` : `첫 수집 100건 범위(${cutoff[b]}~) 밖이라 미확인`}">–</span></td>`;
+      const back = startOf[b] && weeks[i][1] < startOf[b];
       const a = x ? 0.08 + 0.42 * (x / max) : 0;
       return `<td class="num heat${back ? ' back' : ''}" style="--a:${a.toFixed(2)}">${x || '<span class="no">0</span>'}</td>`;
     }).join('');
     const sum = v.reduce((s, x) => s + x, 0);
-    const known = (i) => startOf[b] && !(cutoff[b] && weeks[i][1] < cutoff[b]);
-    const chg = last >= 1 && known(last - 1) ? delta(v[last], v[last - 1]) : '<span class="no">–</span>';
+    const chg = last >= 1 && !unknown(b, weeks[last]) && !unknown(b, weeks[last - 1]) ? delta(v[last], v[last - 1]) : '<span class="no">–</span>';
     return `<tr class="${D.own.has(b) ? 'ownrow' : ''}"><td><span class="dot" style="--bc:${colorOf(b)}"></span>${esc(D.brandName[b])}${ownTag(b)}</td>${cells}<td class="num"><b>${startOf[b] ? sum : '–'}</b></td><td class="num">${chg}</td></tr>`;
   }).join('');
   const compIdx = brands.map((b, k) => (D.own.has(b) ? -1 : k)).filter((k) => k >= 0);
   const colSum = weeks.map((_, i) => compIdx.reduce((s, k) => s + rows[k][i], 0));
   const foot = `<tr class="total"><td>경쟁사 합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
-  return `<h2>경쟁사별 주차별 블로그 글 수 <small>네이버 블로그 · 작성일 기준 · 최근 ${n}주(월~일)</small></h2>
+  const note = !start ? ''
+    : noDate ? ` 카페 글은 API가 작성일을 주지 않아 매일 새로 발견된 글을 그날 수(수집일 기준)로 셉니다. 수집을 시작한 ${start} 이전 주는 '–'(미확인)입니다.`
+    : ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.`;
+  return `<p class="note wksub">네이버 ${info.label} ${info.unit} 수 · ${info.basis} · 최근 ${n}주(월~일)</p>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
   <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
-  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${start ? ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.` : ''}</p>`;
+  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${note}</p>`;
 }
 
 /* ---------- 경쟁사별 주차별 네이버쇼핑 클릭 지수 (쇼핑인사이트) ---------- */
