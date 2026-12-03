@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "82969baf722acd72c9fbe3a7d05a7d815e6f52ed",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "[포토] 신세계백화점 센텀시티점, \"다양한 종류 어묵 만나보세요\"",
+   "desc": "3대째 어묵을 만들어온 '미도 어묵'이 신세계백화점 센텀시티점 지하 1층 푸드마켓 내에 입점했다. 간식용 새우, 치즈, 오징어 어묵과 수제 모듬 어묵 등 다양한 종류의 어묵을 만나볼 수 있다. (신세계백화점 센텀시티점)...",
+   "url": "https://www.nbntv.kr/news/articleView.html?idxno=236693",
+   "published": "2021-03-29",
+   "firstSeen": "2026-12-03",
+   "date": "2021-03-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a8a9855d3195dc17ba199b71b9f665a901a0c439",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[스몰캡 우량주] 사조오양, 이익 늘었는데 주가는 잠잠",
+   "desc": "사조오양은 사조그룹의 식품제조 및 원양어업(참치, 명태어획) 업체다. 어묵, 맛살, 햄, 소시지 등을 생산해 사조대림(최대주주)에 공급하고 있으며, 횟감용 참치 등을 어휙해 일본 및 국내에 판매하고 있다....",
+   "url": "http://www.itooza.com/common/iview.php?no=2021030217541621304",
+   "published": "2021-03-03",
+   "firstSeen": "2026-12-03",
+   "date": "2021-03-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "fa40be86b6b166fb9b77f8e13772a356eca3ba45",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "[사당역 맛집, 멸치집] 남해 생멸치 무치고 끓이고",
+   "desc": "잠실에서 소문이 나 문정역, 분당 야탑동, 수원 등에도 프랜차이즈가 생겼다. 여럿이 오면 돼지떡갈비와 미도어묵탕도 시켜봐야겠다. 당진 백련, 여수 개도, 화성 호랑이, 공주 밤, 부산 금정산성 등의 막걸리를 갖춰놓았다.",
+   "url": "http://www.meconomynews.com/news/articleView.html?idxno=49758",
+   "published": "2021-01-26",
+   "firstSeen": "2026-12-03",
+   "date": "2021-01-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "a4e80ffd0e324162c469066c136d6bf3012fabf8",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "백년 어묵의 성지",
+   "desc": "이어 1950년대 부평시장에는 환공어묵, 영도 봉래시장엔 삼진어묵, 1960년대 들어서는 부평시장의 미도어묵, 초량시장 영진어묵·효성어묵·대원어묵, 부전동 고래사어묵 등이 속속 생기면서 본격적인 부산 어묵의...",
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20210111018002&wlog_tag3=naver",
+   "published": "2021-01-11",
+   "firstSeen": "2026-12-03",
+   "date": "2021-01-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

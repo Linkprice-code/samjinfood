@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "id": "683fc14279631cce9f13cb13f816d093a3fe941b",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "도약 뒤의 메뉴 개발자",
+   "desc": "● 미도어묵 미도의 대표가 부산에서 인정하는 기술자다. 회사 대표인데도 공장에서 일하고 그랬다. 서울의 어묵꼬치 가게에서 부산오뎅이라고 할 때 미도어묵인 경우가 많다. 미도는 국물 속에서 맛이 살아난다....",
+   "url": "https://h21.hani.co.kr/arti/culture/culture_general/52000.html",
+   "published": "2022-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2022-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치",
+    "오뎅"
+   ]
+  },
+  {
+   "id": "5db43d59c1644cbc175a81f2a45859cfbe06d5c4",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "1차, 2차, 3차 어묵, 부산어묵로드",
+   "desc": "부산에는 고래사어묵에서 만든 어묵박물관이 해운대와 부전시장에, 미도어묵 박물관은 부평깡통시장(아래 3차 장소)에 있다. 2011년 삼진어묵은 1953년부터 이 자리에 있던 공장을 정리하고 사하구로 옮겼다. 어묵이...",
+   "url": "https://h21.hani.co.kr/arti/culture/culture_general/51999.html",
+   "published": "2022-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2022-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ]
+  },
+  {
+   "id": "29c5ad5b414c0f91f9d32d8c8f6299543690daf6",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "도약 뒤의 메뉴 개발자",
+   "desc": "● 미도어묵 미도의 대표가 부산에서 인정하는 기술자다. 회사 대표인데도 공장에서 일하고 그랬다. 서울의 어묵꼬치 가게에서 부산오뎅이라고 할 때 미도어묵인 경우가 많다. 미도는 국물 속에서 맛이 살아난다....",
+   "url": "https://www.hani.co.kr/arti/culture/culture_general/1042816.html",
+   "published": "2022-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2022-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치",
+    "오뎅"
+   ]
+  },
+  {
+   "id": "6a7e3c369c5d8fccef55d87e3c24d263d1d452bf",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "1차, 2차, 3차 어묵, 부산어묵로드",
+   "desc": "부산에는 고래사어묵에서 만든 어묵박물관이 해운대와 부전시장에, 미도어묵 박물관은 부평깡통시장(아래 3차 장소)에 있다. 2011년 삼진어묵은 1953년부터 이 자리에 있던 공장을 정리하고 사하구로 옮겼다. 어묵이...",
+   "url": "https://www.hani.co.kr/arti/culture/culture_general/1042815.html",
+   "published": "2022-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2022-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ]
+  }
+ ]
+}

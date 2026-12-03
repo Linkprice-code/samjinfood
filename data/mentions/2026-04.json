@@ -170,6 +170,76 @@
    "extra": {
     "blog": "돈굴이 LAB"
    }
+  },
+  {
+   "id": "a88555f70613dda380b3726fd0b2cc8422601111",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "넥센타이어배 3쿠션 당구대회, 전국 5개 권역 예선 확대…아마추어 무대...",
+   "desc": "한편 이번 대회에는 미도어묵, 코닥트, 팬스타라인닷컴, 에어부산, 빌리니티 등 다양한 기업이 협찬사로 참여해 부상과 혜택을 지원한다. 상금과 부상이 결합된 구조가 형성되면서 참가 경쟁도 한층 치열해질...",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=89248",
+   "published": "2026-04-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-04-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b335ed93dfe347293b3fc3bd9c19eea1c88a84da",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "넥센타이어배 3쿠션 당구대회 개막",
+   "desc": "이번 대회에는 미도어묵, 코닥트, 팬스타라인닷컴, 에어부산, 빌리니티 등 지역 기반 기업들이 협찬사로 참여해 다양한 부상과 혜택을 제공한다. 상금 외 추가 보상이 확대되면서 참가 열기도 더욱 높아지는 양상이다....",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1055494",
+   "published": "2026-04-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-04-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3d9c33cccb4a4abbf7de69adc1852d18cbb8801f",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "넥센타이어배 3쿠션 당구대회 본격 돌입…총상금 4,140만 원 확대",
+   "desc": "이번 대회에는 미도어묵, 코닥트, 팬스타라인닷컴, 에어부산, 빌리니티 등 지역 기업들도 참여해 다양한 부상을 지원합니다. 참가 신청과 세부 일정은 공식 홈페이지(www.nexenbilliards.com)를 통해 확인할 수 있습니다.",
+   "url": "https://news.knn.co.kr/news/article_sns/1242",
+   "published": "2026-04-28",
+   "firstSeen": "2026-12-03",
+   "date": "2026-04-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9e119404db43f004cbde69ac84efdb0a95f0918e",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "\"인슐린 저항성 잡는다\"... 노브메타파마, 비만·당뇨 통합 치료제 성큼",
+   "desc": "씨알푸드와 미래생명자원이 보합권에 머문 가운데, 사조오양과 매일홀딩스는 하락했다. 우선주인... 어묵 전문 삼진식품과 사료 전문 대주산업도 급락세를 나타냈다. 테마 내 가장 부진한 종목은 에스앤디로, 9.12% 급락한...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=442290",
+   "published": "2026-04-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-04-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
   }
  ]
 }

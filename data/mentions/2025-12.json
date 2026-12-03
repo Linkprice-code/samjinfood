@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "013a54fd28f15b3ad0d0528f3391ec35f2d315aa",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "코스닥에 뜬 ‘부산 어묵’",
+   "desc": "삼진식품과 고래사어묵, 범표어묵, 미도어묵, 환공어묵 등 27개 업체가 어묵을 만든다. 부산시 관계자는 “삼진식품의 상장을 계기로 부산 어묵 시장이 한 단계 더 도약할 것으로 기대한다”며 “부산 어묵을 관광...",
+   "url": "https://www.chosun.com/national/regional/2025/12/26/33JV6LNTEJGCTCV6D2NRFR4WNY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2025-12-26",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7ea18adda908a342f8e4672bf2c6e2337b94b2fb",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[브리프]아성다이소 GS리테일 홈플러스 G마켓 롯데온",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)'은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러, 'GAP 대추방울토마토*(1kg/국내산)'는 9990원에 판매하고...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=346468",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "dc5a9e255396ba0c0b27389baf7edcc402270889",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 '반값·하나 더 데이' 진행",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종(10입·취급점포에 한함·교차구매 가능)'은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러, 'GAP 대추방울토마토(1kg·국내산)'는 9990원에...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=544540",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "fd1cd1f0eea06f692102abf2c7c785a05d2e7c49",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 ‘반값·하나 더 데이’ 할인 행사 진행",
+   "desc": "환공어묵 부산 명품 어묵꼬치 3종은 1+1 구성으로 각 7990원에 선보인다. 농산물과 간편식 할인도 이어진다. GAP 대추방울토마토(1kg)는 9990원, 양파 담은 호주청정우...",
+   "url": "http://www.breaknews.com/1173239",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "3a9d5e49f2f9dacc248fbba8ee9f0214a0f40741",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 ‘반값/하나 더 데이’ 진행",
+   "desc": "냉장 시즌면 9종은 행사 상품에 한해 1+1 조건으로 6990원부터 제공하고, 환공어묵 부산 명품 어묵꼬치 3종(10입)은 교차 구매가 가능한 1+1 행사로 각 7990원에 판매한다. 신상품 마라 어묵꼬치도 같은 틀 안에서...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202512311355414346204ead0791_12",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "1649675ff2fdfef9d398652a541223adf8c71f66",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 '반값/하나 더 데이' 진행…핵심 먹거리 최대 반값...",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)'은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러, 'GAP 대추방울토마토(1kg/국내산)'는 9990원에...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=567430",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "329b306c017da69b3e5ed57ea609bc51b61869cc",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "새해맞이 신년 세일에 온·오프라인 총출동 … 먹거리부터 호텔까지",
+   "desc": "신상품 ‘마라 어묵꼬치’를 포함한 ‘환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)’은 각 7990원에 제품 구매 시 하나를 더 준다. 롯데쇼핑의 e커머스 플랫폼 롯데온(LOTTE ON)은 1월11일까지...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2025/12/31/2025123100047.html",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "01a80b3ed06b7d2cac4a05cc802f7f526b640916",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[오늘의 장바구니] 롯데온·GS리테일·홈플러스 외",
+   "desc": "신상품 마라 어묵꼬치를 포함한 환공어묵 부산 명품 어묵꼬치 3종은 10입 제품 구매 시 1개를 추가로 증정한다. 이와 함께 GAP 대추방울토마토(1kg·국내산)는 9990원에 판매하고, 멤버십 회원에 한해 양파 담은...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=718317",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "증정"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "7eeaadb52467bca8ca6daf06f82edb1ded1d2fd0",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 '반값·하나 더 데이'로 장바구니 부담 줄인다",
+   "desc": "신상품 환공어묵 부산 명품 어묵꼬치 3종은 7990원 1+1, GAP 대추방울토마토(1kg)는 9990원에 판매한다. 파이·비스킷·스낵 50여종은 5개 9900원, CJ 햇반 컵반 10여종은 31일~4일 1+1 4990원, 진도 알배기·봄동...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=290818",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "0004fefb0786bc2fe5cd24ddd25496f03b51d5ab",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 '반값·하나 더 데이' 진행…핵심 먹거리 할인",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종'은 각 7990원에 제품 구매 시 하나를 더 준다. 신상품에서는 튀기지 않고 구운 비스킷과 국내산 찹쌀로 만든 '심플러스 샌드위치 비스킷 4종...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1316514",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "bc75771ef0ecfb4b1f8783ef0f139d4d0b7c7363",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 12월 말까지 주요 먹거리 반값 할인 행사",
+   "desc": "신상품 마라 어묵꼬치를 포함한 환공어묵 부산 명품 어묵꼬치 3종(10입)은 각 7990원에 구매 시 하나를 더 제공한다. 국내산 GAP 대추방울토마토(1kg)는 9990원에 판매한다. 멤버십 회원은 양파 담은 호주청정우...",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3065489",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "ab97d97bbcb0c0f6ebf14c73f48335c8189ec6d1",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 '반값·하나 더 데이' 진행",
+   "desc": "신상품 ‘마라 어묵꼬치’를 포함한 ‘환공어묵 부산 명품 어묵꼬치 3종(10입·취급점포에 한함·교차구매 가능)’은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러 ‘GAP 대추방울토마토(1kg·국내산)’는...",
+   "url": "https://www.dailian.co.kr/news/view/1592642/?sc=Naver",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "7bf7d3da46b3bfebf294d7d1fa204abc2695b2a0",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞이 '반값/하나 더 데이' 진행...핵심 먹거리 최대 반값...",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)'은 제품 구매 시 하나를 더 준다. 아울러, 'GAP 대추방울토마토*(1kg/국내산)', 멤버십 회원에 한해 '양파 담은...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=107240",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "340687681a34966e758462de7cd552352577a190",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, ‘반값·하나 더 데이’ 진행…주요 먹거리 최대 반값 판매",
+   "desc": "신상품 ‘마라 어묵꼬치’를 포함한 ‘환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)’은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러 ‘GAP 대추방울토마토(1kg/국내산)’는...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3909822",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "22725dd64108ec3c65fc96bbe7d0769c598c73ef",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년 맞아 '반값·하나 더 데이' 진행",
+   "desc": "냉장 시즌면 9종은 1+1 혜택으로 선보이고, 환공어묵 부산 명품 어묵꼬치 3종은 하나 구매 시 하나를 더 증정한다. 이와 함께 GAP 대추방울토마토(1kg)는 9990원에, 양파 담은 호주청정우 양념소불고기(800g)는 멤버십...",
+   "url": "http://www.m-i.kr/news/articleView.html?idxno=1320829",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1",
+    "증정"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "cd26791f96d9d47c8a186d3fe20fcfd4b411991d",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 신년맞이 핵심 먹거리 최대 반값부터 1+1",
+   "desc": "신상품 '마라 어묵꼬치'를 포함한 '환공어묵 부산 명품 어묵꼬치 3종(10입/취급점포에 한함/교차구매 가능)'은 각 7990원에 제품 구매 시 하나를 더 준다. 아울러 'GAP 대추방울토마토(1kg/국내산)'는 9990원에...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=705382",
+   "published": "2025-12-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "cc52fbfcef328a414c8be2722270d78da6d2d12e",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "코스닥에 뜬 ‘부산 어묵’",
+   "desc": "삼진식품과 고래사어묵, 범표어묵, 미도어묵, 환공어묵 등 27개 업체가 어묵을 만든다. 부산시 관계자는 “삼진식품의 상장을 계기로 부산 어묵 시장이 한 단계 더 도약할 것으로 기대한다”며 “부산 어묵을 관광...",
+   "url": "https://www.chosun.com/national/regional/2025/12/26/33JV6LNTEJGCTCV6D2NRFR4WNY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2025-12-26",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "61aad5241bd4fe0e74d7b8a10f880b4cc94c6bd3",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[도청도설] 삼진어묵 코스닥 상장",
+   "desc": "‘빅3’로 불렸던 동광식품 삼진식품 환공어묵의 기술자들이 독립해 독특한 맛과 다양한 재료로 승부를 건다. ‘초량어묵’의 원조인 영진식품이 초량시장에서 창업한 해가 1966년이다. 예나 지금이나 부산사람의...",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20251212.22018004214",
+   "published": "2025-12-11",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d62367eeb8a9922473c3c13d14ce655807e7f114",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "삼진식품, 공모가 7600원 확정…의무보유확약 턱걸이",
+   "desc": "삼진어묵 등 제품으로 널리 알려진 삼진식품은 상장 예비심사 단계에서 사조오양을 비교군에 넣었다가, 주가 변동에 따라 PER이 떨어지자 사조씨푸드로 교체했다. 게다가 사조씨푸드는 어묵 제품 대신...",
+   "url": "http://www.inews24.com/view/1916315",
+   "published": "2025-12-10",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "695d8b583789693550263302f8c1da26cf20e737",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[IPO 뜯어보기] [삼진식품] '어묵명가'의 코스닥 도전장, 고평가·오너일...",
+   "desc": "공모가 산정시 비교기업 선정, 오너 부동산 임차 등 '잡음' 70년 전통의 '어묵 명가' 삼진식품이 코스닥... 먼저 삼진식품은 희망 공모가 산정을 위한 비교기업으로 CJ씨푸드, 사조씨푸드, 한성기업, 사조오양 등을...",
+   "url": "https://news.dealsitetv.com/articles/162549",
+   "published": "2025-12-10",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a755369a14b91d6559d02d7c144c78301808de33",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "'삼진어묵' 삼진식품, 비교기업 바꾸고 코스닥 도전장",
+   "desc": "9일 삼진식품에 따르면 증권신고서에 언급한 비교회사 변경은 실적과 특성 등을 고려, 당초 사조오양에서... 사조씨푸드는 PER이 9.51배에서 10.30배로 늘어나 비교기업에 포함됐다는 게 회사 설명. 최문수 삼진어묵 CFO...",
+   "url": "https://www.moneys.co.kr/article/2025120911050363208",
+   "published": "2025-12-09",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3d7bcc757da3659b5df4abd9445bb274d443de6c",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "삼진식품, 공모가 왜곡...'2대주주' 매물 주의보",
+   "desc": "어묵 전문업체 삼진식품이 공모가를 산정하면서 주가수익비율(PER)을 왜곡했다는 지적이 나온다. 공모가... 삼진식품은 또 상장예비심사신청서 제출 당시에는 사조오양을 비교 대상에 넣었다가 예비심사 신청...",
+   "url": "http://www.inews24.com/view/1915318",
+   "published": "2025-12-08",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "e58215d188e3caa2402efe1133ec439f40da111d",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "코스닥 후끈 달군 'K-어묵'…삼진식품 어디까지 오르나",
+   "desc": "지난해 기준 국내 어묵시장 점유율은 약 12%로, CJ와 삼호에 이어 3위다. 주요 제품 비중은 반찬용 21.7%, 국탕용 37.6%, 포장간식용 20.7%, 선물세트 14.8%, 즉석간식용 8.1%다. 판매 경로별 매출 비중은 기업 간 거래(B2B) 27.0...",
+   "url": "https://www.newsis.com/view/NISX20251222_0003450935",
+   "published": "2025-12-23",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "선물세트"
+   ]
+  },
+  {
+   "id": "b661ae1ab39d22a19fcdb94d0a3261e881c938f9",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "“달려라 RE100 기회도시 영암…영암군에너지센터, '영암 RE100 마라톤' 개...",
+   "desc": "완주한 참가자에게 나무로 만든 완주 메달, 영암 쌀과 감말랭이, HD현대삼호가 후원한 수건 등 푸짐한 기념품을 제공했다. 참가자들은 먹거리 부스에서 따듯한 어묵과 떡볶이, 군고구마 등을 나눠 먹으며 추위와 허기를...",
+   "url": "https://www.etnews.com/20251215000353",
+   "published": "2025-12-15",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "6cf41acace2a5cf6789397105236033e64acf88b",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "영암 RE100 마라톤 열기…이색 마라톤대회 눈길",
+   "desc": "HD현대삼호가 후원한 기념 수건 등이 제공됐다. 대회장에는 어묵과 떡볶이, 군고구마 등 먹거리 부스가 운영돼 참가자들의 호응을 얻었고, 영암 생태를 상징하는 '남생이' 캐릭터 포토존은 가족 단위 참가자들의 인기...",
+   "url": "https://view.asiae.co.kr/article/2025121514230234389",
+   "published": "2025-12-15",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "f176e809663017d20d6e13bbaf58022face60505",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "'RE100 영암' 향해 출발!... 군민 호응 속에 열린 '영암 RE100 마라톤'",
+   "desc": "완주한 참가자에게 나무로 만든 완주 메달, 영암 쌀과 감말랭이, HD현대삼호가 후원한 수건 등 푸짐한 기념품이 제공됐다. 참가자들은 먹거리 부스에서 따듯한 어묵과 떡볶이, 군고구마 등을 나눠 먹으며 추위와...",
+   "url": "http://www.newsworker.co.kr/news/articleView.html?idxno=406915",
+   "published": "2025-12-15",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "b0657e5e8f394b5253ec6ebb1045f6633e8ef34c",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "영암군, '2025 영암 RE100 마라톤대회' 성료",
+   "desc": "완주한 참가자에게 나무로 만든 완주 메달, 영암 쌀과 감말랭이, HD현대삼호가 후원한 수건 등 푸짐한 기념품이 제공됐다. 참가자들은 먹거리 부스에서 따듯한 어묵과 떡볶이, 군고구마 등을 나눠 먹으며 추위와...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2369110",
+   "published": "2025-12-15",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "8a6abeccf0e9caa42ca69d94b5b4968d6efc855f",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "IPO 도전하는 삼진식품…글로벌 확장 본격화",
+   "desc": "다만, 어묵의 특성상 계절에 따른 수익 변동이 존재하고 시장 경쟁 심화에 따른 리스크를 해소해야할 것으로 분석된다. 현재 국내 어묵 점유율은 삼호어묵과 사조대림이 양분하고 있다.",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=346427",
+   "published": "2025-12-11",
+   "firstSeen": "2026-12-03",
+   "date": "2025-12-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

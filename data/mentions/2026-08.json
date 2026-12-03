@@ -168,6 +168,207 @@
    "extra": {
     "blog": "재테크공부"
    }
+  },
+  {
+   "id": "dd77bd2219eaf23a65a07bdcdcd8aaee1ee311ab",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "박현종 전 bhc 회장 복귀 초읽기? 경업금지 풀린다 [재계톡톡]",
+   "desc": "일각에선 박 전 회장이 환공어묵베이커리 대표로 사실상 업계에 복귀해 있는 상황이어서, 이번 만료는 ‘복귀 여부’보다는 ‘족쇄 완전 해제’의 의미가 크다는 평가도 나온다. 박 전 회장은 2023년 11월 6일 bhc...",
+   "url": "https://www.mk.co.kr/article/12127757",
+   "published": "2026-08-19",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "08f419fb84ba108b6b06b0fbeac1b7d4b1ca068f",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[Who Is ?] 주진우 사조그룹 회장",
+   "desc": "동진H&F는 경남 양산에 위치한 어묵 및 어육소시지, 햄류 전문제조업체다. 사조대림은 동진H&F 인수를 통해... 사조대림은 '대림 선(鮮)' 브랜드를 운영하는 등 육가공 부문에서 연간 770억 원의 매출을 올리고 있어...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=444313",
+   "published": "2026-08-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7fbf376d59c522706ee14270e8eb77c7e3b2ac49",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[Who Is ?] 주진우 사조그룹 회장",
+   "desc": "그외 사조오양이 19만9222주(3.98%), 사조랜더텍이 15만400주(3.01%), 삼아벤처가 14만9790주(3.00%), 사조농산이... 동진H&F는 경남 양산에 위치한 어묵 및 어육소시지, 햄류 전문제조업체다. 사조대림은 동진H&F 인수를 통해...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=444313",
+   "published": "2026-08-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "1dadaed5791b50119f025c7f0cf32adf841b9572",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "폭염에 수산물 소비 살아난다… 수산주 신라에스지 한성기업 사조산업...",
+   "desc": "어묵과 냉동식품 등 소비재 비중이 높아 내수 소비 흐름과 밀접한 모습을 보인다. 여름철 간편식 수요 증가... 사조오양은 수산 가공 분야에서 꾸준한 사업 기반을 유지하고 있다. 이날 주가는 큰 변동 없이 보합권 흐름을...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=473802",
+   "published": "2026-08-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1333b8495b446dbd9398bcbdd899536204c12232",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[SV 리포트] 새 대표 맞은 사조오양, ESG 신뢰성 흔들…환경 공시·산업...",
+   "desc": "평택공장은 햄과 소시지 등 육가공품, 금산공장은 맛살과 냉장식품, 양산공장은 어묵·핫바·미니소시지, 임실공장은 만두류를 주로 생산하고 있다. 사조오양은 올해 3월 김택준 대표이사를 새로 선임하며 경영진도...",
+   "url": "https://www.socialvalue.kr/news/view/1065575181336703",
+   "published": "2026-08-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "핫바"
+   ]
+  },
+  {
+   "id": "ae3e2321a04827e4ff42cb198b594aeee50473b8",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "[DCM] CJ씨푸드, 수익성 악화에 현금창출력 위축…은행보증 CP 200억 사모...",
+   "desc": "영업손실 속 지분법이익도 감소 CJ씨푸드는 1976년 설립돼 1985년 '삼호어묵'을 출시하며 내수시장에 진입한 수산물 가공식품 업체다. 코스피 상장사로 6월 말 기준 CJ제일제당이 지분 46.3%를 보유한 최대주주이며...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202608302227235692141825007d_18",
+   "published": "2026-08-31",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "c2420bc966b8c22e11223c80048bb0c4fba6f5f2",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "김동환 CJ씨푸드 신임 대표, …적자 고리 끊어낼까",
+   "desc": "한편 1976년 설립된 CJ씨푸드는 1986년 ‘삼호어묵’을 출시했다. 이후 2021년 우성과 합병하면서 김 사업을 시작했다. 이후 2023년 CJ제일제당으로부터 삼해상사 지분 100%를 인수하면서 생산 역량 강화에 나섰다....",
+   "url": "https://www.ceoscoredaily.com/page/view/2026082416484391806",
+   "published": "2026-08-25",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "75d1460399d78bd88b9e5cbc34a18dd2613ac0cc",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "CJ씨푸드, 신임 대표에 김동환 CJ제일제당 담당",
+   "desc": "CJ씨푸드는 '삼호어묵'으로 잘 알려진 수산가공식품 업체로 어묵과 김을 주력으로 생산하며, 조미김과 생선구이 간편식 등도 다루고 있다. 다만 최근 실적은 매출 증가에도 영업이익 적자가 이어지는 구조적...",
+   "url": "https://www.newspim.com/news/view/20260821000939",
+   "published": "2026-08-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "00dc6396da8820b9af991adb41aaf339fff95fae",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "CJ씨푸드, 신임 대표에 김동환 CJ제일제당 B2B솔루션담당 선임",
+   "desc": "CJ씨푸드는 '삼호어묵'으로 알려진 수산가공식품 업체로 어묵과 김을 주력으로 생산하며 조미김과 생선구이 간편식 등의 사업도 하고 있다. 다만 김 대표 앞에는 놓인 상황은 녹록치 않다. CJ씨푸드는 올해 2분기...",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=671526",
+   "published": "2026-08-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "dc1ecd0933e050fe1681cf878771c252c6d75275",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "CJ씨푸드, 김동환 신임 대표 선임…'B2B 영업통' 전면에",
+   "desc": "CJ씨푸드는 '삼호어묵'으로 알려진 수산가공식품 업체로 어묵과 김을 주력으로 생산하며 조미김과 생선구이 간편식 등의 사업도 하고 있다. 김 대표 앞에는 실적 개선이라는 과제도 놓여 있다. CJ씨푸드는 올해...",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=306685",
+   "published": "2026-08-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "e12d11b9760ab24d0ba4ff9049c0f937d0e2d4eb",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "\"다신 이 비극 되풀이되지 않게\"... 3개월 만에 되풀이됐다 [이달의 기업...",
+   "desc": "A씨가 어묵꼬치 포장 작업장 컨베이어 벨트 회전축에 끼임. A씨는 의식불명 상태로 병원에서 치료를... 전남 영암 / 08시 56분경 / 전남 영암군 삼호읍 소재 조선소에서 10m 높이 크레인에 올라 설비를 정비하던...",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003257213&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published": "2026-08-09",
+   "firstSeen": "2026-12-03",
+   "date": "2026-08-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
   }
  ]
 }

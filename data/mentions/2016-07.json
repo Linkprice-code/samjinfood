@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "3f267cd7b705b502a2326b5580b8076ff5c1c9a8",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "코스피, 외국인 매수세로 1987선 상승 마감",
+   "desc": "어묵, 맛살 등을 생산·판매하는 수산물가공 업체인 CJ씨푸드가 14%, 원양어업과 수산물 도매·무역업을 영위하는 동원수산은 6% 이상 올랐다. 이밖에 사조오양, 한성기업, 사조산업 등도 강세를 보였다....",
+   "url": "http://www.moneyweek.co.kr/news/mwView.php?type=1&no=2016070115408051618&outlink=1",
+   "published": "2016-07-01",
+   "firstSeen": "2026-12-03",
+   "date": "2016-07-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "0a50cf8a98bd56f619ab6c3af07b71e00485b3be",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "코스피 안도랠리 1980선 회복…외국인 3거래일연속 '사자'",
+   "desc": "어묵, 맛살 등을 생산판매하는 수산물가공 업체인 CJ씨푸드가 14.33%, 원양어업과 수산물 도매무역업을 영위하는 동원수산은 6.01% 상승마감했다. 이밖에 사조오양 3.13%, 한성기업 3.86%, 사조산업 5.69% 등도 강세를...",
+   "url": "http://www.g-enews.com/ko-kr/news/article/news_all/201607011514136811624_1/article.html",
+   "published": "2016-07-01",
+   "firstSeen": "2026-12-03",
+   "date": "2016-07-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "8ddca4260ee7dd95009b76a59ca715351dbbd2c8",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[특징주]60조 中 수산시장 공략 수혜…CJ씨푸드 등 수산株↑",
+   "desc": "게맛살, 소시지(어육혼합 소시지), 절임식품(젓갈), 어묵 등을 생산·판매하는 신라에스지(025870) 주가 역시 8.62%의 높은 상승폭을 보이고 있다. 이밖에 사조오양(006090), 한성기업(003680), 사조산업(007160) 등도...",
+   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02328806612710256",
+   "published": "2016-07-01",
+   "firstSeen": "2026-12-03",
+   "date": "2016-07-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  }
+ ]
+}

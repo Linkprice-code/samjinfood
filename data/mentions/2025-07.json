@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "ef1551aabf0ef2b5a303a39984c41da38ec40edb",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "61대 0... 사조그룹 5개 계열사 여성임원 전무",
+   "desc": "금융감독원 전자공시시스템 최근 자료에 따르면 사조산업, 사조대림, 사조오양, 사조씨푸드, 사조동아원 등... 사조그룹은 참치잡이 중심의 수산업 기반에서 출발했지만, 최근에는 맛살, 어묵, 장류, 급식 등 B2C 식품...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=634054",
+   "published": "2025-07-01",
+   "firstSeen": "2026-12-03",
+   "date": "2025-07-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f8429f9480fa64495e02580d9ba2951cf75748e7",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "'식객 허영만의 백반기행' 양산 맛집, 흑임자옹심이-돼지수육-곰장어구...",
+   "desc": "삼호동 서창시장 일대 위치한 곰장어구이 맛집은 유양전·김희성 부부가 운영하는 곳으로, 현지인 큰 사랑을... 기본 찬으로는 청양고추를 넣어 맵고 알싸한 어묵탕 등이 나왔다. 곰장어소금구이에 이어 곰장어양념구이가...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=15740458",
+   "published": "2025-07-20",
+   "firstSeen": "2026-12-03",
+   "date": "2025-07-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  }
+ ]
+}

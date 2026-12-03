@@ -1,0 +1,308 @@
+{
+ "items": [
+  {
+   "id": "25bdaff42a37c82a357ea91077b52d50ca88cfe7",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "바로 입주 가능해 '인기' 광안대교 코앞, '오션테라스 스트리트'",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=27303",
+   "published": "2020-05-29",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-29",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "30e3386f5e15e67951983e380713970d2067aaa9",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "민락동 최초 스트리트형 상가 `오션테라스 스트리트` 마감 임박",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정돼 있다. 분양홍보관은 부산시 수영구 민락동 e편한세상 오션테라스 4단지...",
+   "url": "http://news.mk.co.kr/newsRead.php?no=547277&year=2020",
+   "published": "2020-05-28",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2eda50a93156138a186fb66265ec4afbf95ccaf2",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "전매제한으로 아파트 분양 시장 죽고, 유망 상가 떠오른다",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.sentv.co.kr/news/view/573634",
+   "published": "2020-05-27",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b635a3558d5630a132ad452ebd4e5a7cab7b9ffa",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "수도권·광역시 아파트 전매제한 강화, 상가로 몰리는 투자자들",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.econovill.com/news/articleView.html?idxno=398303",
+   "published": "2020-05-27",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "eda41ac9b9338d22d7991843a03463b750b9f5e2",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "부산 민락동 최초 스트리트형 상가 ‘오션테라스 스트리트’ 선착순 지...",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점할 예정이어서 상가 활성화가 유리할 것으로 보인다. 제과ㆍ제빵, 동물병원ㆍ펫샵, 분식...",
+   "url": "http://realestate.joins.com/article/article.asp?pno=140288&ref=naver",
+   "published": "2020-05-26",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [
+    "선착순"
+   ],
+   "products": []
+  },
+  {
+   "id": "c34b6cae53ddda0cea73c2cc5b37961dc4f5d052",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "‘돈 되는 상가 따로 있다!’, 부산 민락동 ‘오션테라스 스트리트’ 관...",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.getnews.co.kr/view.php?ud=202005261512237736fab1982f6a_16",
+   "published": "2020-05-26",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1fbec38e7371e84484bba73b70ae75b621160ac8",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "제로금리 시대, 수익형 상가 ‘오션테라스 스트리트’ 이목 집중",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 가속될 전망이며, 분양 후 제과/제빵, 동물병원/펫샵...",
+   "url": "http://www.econovill.com/news/articleView.html?idxno=397589",
+   "published": "2020-05-22",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4850159d6e7dd1e4ad73ad87e9e8cc324409b840",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "제로금리 시대 수익형부동산 주목…부산 '오션테라스 스트리트' 공급 중",
+   "desc": "크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드와 생활필수업종의 입점이 다수 예정됐다. 분양홍보관은 부산 수영구 e편한세상 오션테라스 단지 내 마련됐다. 오정우",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=398569&class=16&grp=",
+   "published": "2020-05-22",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9d35335ab83e110ea09dae199076ed7d475ab146",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "'바다 따라 수익률 UP'... 희소성 높은 광안대교 상권, ‘오션테라스 스...",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.getnews.co.kr/view.php?ud=202005201821594162fab1982f6a_16",
+   "published": "2020-05-20",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d42274f7e12e51b3cef9c9b010a99944cbdb9c05",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "“계약 후 바로 입주해요” 부산 민락동 ‘오션테라스 스트리트’ 주목",
+   "desc": "여기에 현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵...",
+   "url": "https://www.hankyung.com/realestate/article/202005180119a",
+   "published": "2020-05-18",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "63d2331ce25f6d77d14fe563e8364d3e874b3eff",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "입주 빠른 상가 '오션테라스 스트리트' 주목",
+   "desc": "여기에 현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202005180342&t=NN",
+   "published": "2020-05-18",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3490845de2ab8c07344c3f194a7a7d161402cba1",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "“연중무휴” 365일 활성화된 상권, ‘오션테라스 스트리트’ 인기",
+   "desc": "크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원/펫샵...",
+   "url": "http://news.heraldcorp.com/view.php?ud=20200515000540",
+   "published": "2020-05-15",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7877479e84c632fac55e24c8634cf6c8b00f787b",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "‘365상권이 대세’… 부산 민락동 ‘오션테라스 스트리트’ 눈길",
+   "desc": "크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원/펫샵...",
+   "url": "https://view.asiae.co.kr/article/2020051511513055142",
+   "published": "2020-05-15",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "cd828e637984d91680dd75d14df4701f6e5c32f6",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "부산 수영구 '오션테라스 스트리트' 분양 마감 임박..불황에도 '브랜드...",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "http://www.newspim.com/news/view/20200514000523",
+   "published": "2020-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "67e62c5b2bea1b61c4d5b00168b7746182c339f0",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "‘브랜드 상가’ 불황에 더 잘나가네··· ‘오션테라스 스트리트’ 안...",
+   "desc": "현재 크린토피아, 미도어묵, 유동커피, 카페051, 흑미당, 편의점, 약국 등 유명 프렌차이즈 브랜드 및 생활필수업종이 다수 입점이 예정되어 있어 상가 활성화가 더욱 유리할 예정이며, 분양 후 제과/제빵, 동물병원...",
+   "url": "https://www.sedaily.com/NewsView/1Z2QX2CY4T",
+   "published": "2020-05-14",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3ef4b70e32aad05e8d95ac9d2146b5def1c1b745",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[더벨][사조를 움직이는 사람들]컨트롤타워 맡은 30년 '재무통' 임태기...",
+   "desc": "이후 2004년 해표 브랜드 가공식품을 생산했던 신동방 인수해 사조해표라는 계열사를 두고 있으며 2006년 어묵으로 유명한 대림수산, 2007년 맛살로 유명한 오양수산을 잇따라 인수해 사조대림, 사조오양 등을 계열사로...",
+   "url": "http://www.thebell.co.kr/front/free/contents/news/article_view.asp?key=202004231433539880101158",
+   "published": "2020-05-01",
+   "firstSeen": "2026-12-03",
+   "date": "2020-05-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

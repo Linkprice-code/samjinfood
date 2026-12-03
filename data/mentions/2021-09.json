@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "ab2462f57b31da79eaa0ca0e4599899a9f8e46c8",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "탄탄면공방, 부산지역 한정 ‘부산어묵탄탄면’ 신메뉴 출시",
+   "desc": "부산어묵탄탄면은 탄탄면공방의 지역특화메뉴 프로젝트인 팔도탄탄면의 두번째 메뉴로, 1963년부터 3대째 어묵만을 만들어온 정통 부산 어묵 브랜드인 부산미도어묵과의 컬래버레이션으로 탄생했다.탄탄면공방은 신메뉴...",
+   "url": "https://www.ekn.kr/web/view.php?key=20210916001017108",
+   "published": "2021-09-16",
+   "firstSeen": "2026-12-03",
+   "date": "2021-09-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ]
+  }
+ ]
+}

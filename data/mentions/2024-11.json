@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "1948d8b8731d379c317462f9eb9d518057541694",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "겨울바다 보러 오이소… 맛ㆍ멋ㆍ쉼 다 있는 부산으로",
+   "desc": "시장에는 부산 미도어묵, 고래사, 삼진어묵 등 어묵을 판매하는 상점들도 한곳에 몰려 있다. 해운대해수욕장 인근에 있는 해운대 전통시장도 길거리 간식의 명소다. 이곳에서도 씨앗호떡과 어묵, 떡볶이 등을 판매하는...",
+   "url": "https://www.seoul.co.kr/news/life/travel-news/2024/11/29/20241129018001?wlog_tag3=naver",
+   "published": "2024-11-29",
+   "firstSeen": "2026-12-03",
+   "date": "2024-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "e64a65f35df07b234a464049112b1d81fa275040",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[더벨][식자재유통시장 쟁탈전]사조그룹, '푸디스트 인수' 계열사 시너...",
+   "desc": "사조그룹 식품사업의 지배구조를 살펴보면, 사조시스템즈→사조산업→사조대림→사조CPK·사조오양·사조동아원으로 이어진다. 사조대림은 어묵, 맛살 등 연육제품과 식용유, 고급유 등의 식용유지를 직접 제조하고...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202411070945420840109596",
+   "published": "2024-11-13",
+   "firstSeen": "2026-12-03",
+   "date": "2024-11-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

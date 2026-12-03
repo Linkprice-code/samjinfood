@@ -81,6 +81,2273 @@
    "extra": {
     "blog": "바닐라세상"
    }
+  },
+  {
+   "id": "1bb285ceaf5c9bc56d307040648cf390a25bc5e6",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "편의점 4분기 경기 전망 '먹구름'…겨울 특수 선점 경쟁",
+   "desc": "대표 상품은 부산 어묵 브랜드 고래사어묵과 협업한 즉석어묵 6종이다. 군고구마와 붕어빵, 구운계란, 감자구이 등 즉석 먹거리도 확대했다. 군고구마·감자구이와 아메리카노를 함께 구매하면 1000원을 할인해 주고...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=324203",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "e726e0f9673510f494088be4208487238c4396df",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "전재수 부산시장 \"북극항로 선점해 부산 대도약…청년일자리 넘치는 해...",
+   "desc": "그는 부산의 로컬 브랜드로 삼진어묵과 고래사어묵, 이재모피자, 모모스커피 등을 언급했다. 돼지국밥을 활용한 미식 콘텐츠 등 부산의 음식과 문화도 도시 브랜드를 키울 수 있는 자산으로 봤다. 전 시장은 \"부산에서...",
+   "url": "https://www.newspim.com/news/view/20261028001420",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "21447dd0a30803d7d7827d10a937c2ef34470632",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "부산과 함께한 45년...파라다이스 호텔 부산, 지역 문화·국제행사 잇는...",
+   "desc": "부산의 어묵 브랜드 고래사어묵과는 객실 숙박에 지역 먹거리 체험을 결합한 ‘테이스트 오브 부산(Taste of Busan) 위드 고래사어묵’ 패키지를 운영했다. 호텔에서의 휴식과 부산의 대표 먹거리를 하나의 관광 콘텐츠로...",
+   "url": "https://hbnpress.com/news/view/1065563810560746",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "eae81a8fd13c0103b001266a87aed17b29215315",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[유통체크업] 찬바람 불자 전략 수정… 편의점, '겨울 특수' 정조준",
+   "desc": "부산 어묵 브랜드 고래사어묵과 협업한 6종으로 구성했으며 군고구마와 붕어빵, 구운계란 등 겨울철 대표 먹거리 할인 행사도 마련했다. 기온 변화에 따른 매출 차이도 뚜렷했다. GS25의 최근 3개년 판매 데이터에 따르면...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=729767",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "067010d11f1112c7b10f0fabbb81e7b8d553f6bb",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "폭염 끝나자 꺾인 편의점…겨울 장사 위해 먹거리·방한용품 확대",
+   "desc": "GS25는 지난해보다 2주 먼저 부산 어묵 브랜드 고래사어묵과 협업한 즉석어묵 6종을 선보이고 군고구마와 붕어빵, 구운계란 등 겨울철 대표 먹거리의 할인 행사도 진행한다. GS25의 최근 3개년 판매 데이터에 따르면...",
+   "url": "https://www.newsis.com/view/NISX20261021_0003835086",
+   "published": "2026-10-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "ba2f61af1c128bbfe5edb665d6892a2b3b2f92e9",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "찬 바람 불자 호빵 매출 75.2% 껑충…GS25, '호빵맨' 내세워 겨울 특수 선...",
+   "desc": "이에 따라 60년 전통 부산 고래사어묵과 협업한 즉석어묵 6종(오리지널접사각 1000원 등)을 차별화 상품으로 내놓았다. 이와 함께 10월 한 달간 진행하는 연계 프로모션도 대폭 강화 중이다. 오는 31일까지 군고구마나...",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=86331",
+   "published": "2026-10-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "c8c6716b0d80929d208058a5cc41b835875ec2a6",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "호빵 먹고 패딩 입고… 편의점은 벌써 '월동 준비 끝'",
+   "desc": "고래사어묵과 협업해 오리지널접사각, 더블접사각, 모둠어묵, 물떡 등 6종을 마련했다. 군고구마와 붕어빵, 구운계란 등 겨울철 즉석 먹거리 행사도 함께 진행한다. 호빵에는 이름부터 잘 어울리는 '호빵맨'을 입혔다....",
+   "url": "http://www.newsian.co.kr/news/articleView.html?idxno=97424",
+   "published": "2026-10-21",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "cd4f63454a6315e59ff86ce7713390079ded2141",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "편의점에 붕어빵만 있는 줄 알았는데…2000원 파이까지 등장한 겨울 간...",
+   "desc": "고래사어묵과 협업해 오리지널접사각과 모둠어묵, 물떡 등 6종을 내놨다. 군고구마와 붕어빵, 구운계란, 감자구이도 함께 운영한다. 군고구마와 감자구이를 아메리카노와 함께 사면 1000원을 할인하고 구운계란과...",
+   "url": "https://www.segye.com/newsView/20261018504536?OutUrl=naver",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "56bff09d9f8a43140d1bc272827d72bb80b0f442",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 ‘할인 장보기...",
+   "desc": "간편식은 ‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’를 포함해 오뚜기 프리미엄 피자, 붕어빵 등을 1+1 판매합니다. 주류는 국산 캔맥주는 5캔에 9000원대에 판매하고 무알콜 맥주는 2캔 이상 구매 시 50...",
+   "url": "https://www.bntnews.co.kr/article/view/bnt202610160278",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "c3b067391a99c543ede0e8b21670fce18c87421c",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "롯데마트 이마트 홈플러스 대형마트 휴무일 오늘 문 열까",
+   "desc": "인기 간편식은 1+1 혜택으로 선보인다. '고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니' 등을 1+1으로 선보인다. 오뚜기 프리미엄 피자, 딤섬, 붕어빵 등 간편식도 1+1으로 판매한다.",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3078930",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "49d55334df569a2b9743c8089a205dab166c9e68",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "추위 오기전에 선점…편의점 4사, 어묵·호빵 판매 본격화",
+   "desc": "이달 1일부터 부산 어묵 브랜드 고래사어묵과 협업한 즉석어묵 6종을 판매하고 있다. 즉석에서 따뜻하게 즐길 수 있는 어묵을 앞세워 겨울철 먹거리 판매에 나선 것이다. 이와 함께 군고구마와 붕어빵, 구운계란 등 겨울철...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026101517234270523",
+   "published": "2026-10-17",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "55dd5b9c569c610655f084a74a7ffa4af01bb72a",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 ‘특가전 가볼...",
+   "desc": "간편식은 ‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’를 포함해 오뚜기 프리미엄 피자, 붕어빵 등을 1+1 판매합니다. 주류는 국산 캔맥주는 5캔에 9000원대에 판매하고 무알콜 맥주는 2캔 이상 구매 시 50...",
+   "url": "https://www.bntnews.co.kr/article/view/bnt202610160277",
+   "published": "2026-10-17",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "86cb50d5cfe8bd1292e5e6479af1aa68e42bce90",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "'빨리 온 겨울'…핫팩·군고구마·어묵·패딩 펼치는 편의점들",
+   "desc": "60년 전통의 부산 대표 어묵 브랜드 고래사어묵과 협업한 상품들이 판매된다. 군고구마·붕어빵·구운계란·감자구이 등 동절기 즉석구이 상품 판매 활성화를 위한 다양한 프로모션도 강화한다. 10월 한 달간...",
+   "url": "https://www.newsis.com/view/NISX20261015_0003828004",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "e43319175110cac1645cf2f9e4486877fdc97cf7",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트, 가을 먹거리 할인 확대…절임배추 7만5천 박스 사전예약",
+   "desc": "고래사 꼬치어묵, 풀무원 칼국수, 종가 맛김치 등 간편식에는 1+1 혜택을 적용한다. 김장철 앞두고 절임배추 사전예약…일반 배추 물량 25% 확대 이마트는 10월 15일부터 28일까지 이마트 앱의 사전예약 서비스...",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2335945",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "ed8c427de43f88016a2833bd4f37af75d25b9472",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트, 가을 햇밤 120톤 준비…에브리데이와 먹거리 할인전 진행",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 1+1 상품으로 선보인다. 오뚜기 피자와 딤섬, 붕어빵 등도 행사에 포함됐다. 이마트 관계자는 \"무한 담기 행사부터 1+1 등 다양한...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=210907",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "e9db17fc342494bd6b7a4155955edd1c67d61893",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·이마트 에브리데이, 햇밤·방어회 등 가을 먹거리 할인",
+   "desc": "간편식은 고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 1+1으로 판매한다. 오뚜기 피자와 딤섬, 붕어빵 등도 1+1 대상이며, 오뚜기 행사상품을 일정 금액 이상 구매하면 열라면을...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=149543",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "9eb581c159b3582a4fcba0b556729f963e532fb3",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "\"가을엔 먹어야지\"…이마트, 햇밤·키위 '무한 담기'",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 오뚜기 피자·딤섬·붕어빵 등이 대상이다. 오뚜기 행사상품을 2만원 이상 결제하면 열라면 5개입을 100원에 구매할 수 있다.이마트는 가을철 수요가 높은 수산물과...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261015010004623",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "8bc2e25e592a77e5e14f829726837103521e143e",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[유통레이더] 쿠팡, 오아시스마켓, G마켓, 대상그룹, 홈플러스익스프레...",
+   "desc": "고래사 꼬치어묵, 풀무원 칼국수 등 인기 간편식은 1+1 혜택을 제공한다. 사진=SSG닷컴 제공 ◇SSG닷컴, '쓱7클럽' 티빙형 가입자 3배 증가…구독 유지율 92% SSG닷컴은 지난 9월 '쓱7클럽' 티빙형 가입자 수가 출시 첫 달인...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1415089",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "1+1",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "b83daf1616a8939a0baf206f3b6fc0dab11b1548",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트 '무한 담기', 신선식품으로 확대···햇밤 120톤 푼다",
+   "desc": "간편식은 고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 1+1으로 판매한다. 오뚜기 피자와 딤섬, 붕어빵 등도 1+1 행사에 포함했다. 이마트 관계자는 \"무한 담기 행사부터 1+1 등...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=263660",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "bc539ac4e05d3d44d86b71e5ebd0bf1f68f93f4e",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·이마트 에브리데이, 가을 먹거리 기획전 진행",
+   "desc": "간편식은 ‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’를 포함해 오뚜기 프리미엄 피자, 붕어빵 등을 1+1 판매합니다. 주류는 국산 캔맥주는 5캔에 9000원대에 판매하고 무알콜 맥주는 2캔 이상 구매 시 50...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=93088",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "기획전"
+   ],
+   "promo": [
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "22d6d0ebbf087e5fa78de14b6354f557e9f3a713",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[유통갤러리] 신세계 하이퍼그라운드, K-푸드&라이프스타일 첫 공개 外",
+   "desc": "‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’, ‘신세계푸드 남해마늘 너비아니’ 등을 1+1으로 선보인다. ◆CU, ‘get모닝 꼬마김밥’ 400만개 판매 돌파 BGF리테일의 편의점 CU가 지난 1월 출시한 CU get모닝...",
+   "url": "https://theviewers.co.kr/View.aspx?No=4264314",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "32eaad1beec384b9d272644391ab7c98cab3fcb9",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 7일간 가을 식탁 먹거리 특가전 진행",
+   "desc": "‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’, ‘신세계푸드 남해마늘 너비아니’, 오뚜기 프리미엄 피자, 딤섬, 붕어빵 등의 간편식은 1+1 혜택으로...",
+   "url": "http://www.breaknews.com/1243141",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "7fbe71e3f79f2749a325c6a5fa5b73158e94332b",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트 햇밤, 1봉 7900원 무한 담기... 신선식품부터 주류까지 할인전",
+   "desc": "고래사 꼬치어묵, 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등 간편식은 1+1으로 내놓는다. 오뚜기 프리미엄 피자와 딤섬, 붕어빵도 1+1으로 판매하며, 오뚜기 행사상품을 2만 원 이상 사면...",
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=107158",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "eb81c5144a9f72b7a481fff5a30d67b685f7bc1f",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "과자 이어 햇밤·골드키위도 ‘무한 담기’…이마트, 가을 먹거리 특가...",
+   "desc": "‘고래사 꼬치어묵’, ‘풀무원 칼국수’, ‘종가 맛김치’, ‘신세계푸드 남해마늘 너비아니’ 등이 대표적이다. 오뚜기 피자·딤섬·붕어빵 등 간편식도 1+1으로 판매한다. 주류는 맥주부터 와인, 위스키까지...",
+   "url": "https://biz.heraldcorp.com/article/10902996?ref=naver",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "1080b9dcf35581f6c67d5426e20aa2f87461f2e8",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·이마트 에브리데이, 가을 먹거리 특가전...최대 50% 할인",
+   "desc": "'고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니' 등을 1+1으로 선보인다. 오뚜기 프리미엄 피자, 딤섬, 붕어빵 등 간편식도 1+1으로 판매하며 오뚜기 행사상품을 2만원 이상...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=773509",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "1+1",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "e4c86bca24d0b4c3262d8762bb5aebc933a97530",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 15~21일 가을 먹거리 할인 행사",
+   "desc": "'고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니' 등이 1+1으로 판매되며, 오뚜기 프리미엄 피자·딤섬·붕어빵도 동일 혜택을 제공한다. 주류는 맥주·와인·위스키까지 폭넓게...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=280470",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "1f80d39b65c6f10c5307f8afaa3113d026bb368a",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "햇밤부터 첫 방어회까지… 이마트·에브리데이, 가을 먹거리 할인전 시...",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 1+1으로 판매한다. 오뚜기 프리미엄 피자와 딤섬, 붕어빵 등도 같은 혜택을 제공한다. 오뚜기 행사 상품을 2만원 이상 구매하면...",
+   "url": "https://www.viva100.com/article/20261014501352",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "6d5125b0ed6fc4aa3ce1ec66eb5364542aa34037",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "“햇밤 120톤·골드키위 200톤 푼다”…이마트, 가을 먹거리 특가전",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등 간편식은 1+1으로 판매한다. 오뚜기 피자와 딤섬, 붕어빵 등도 1+1 행사 대상에 포함했다. 주류는 국산 캔맥주와 무알코올 맥주, 와인...",
+   "url": "https://www.etnews.com/20261014000463",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "dcadf3d773e85a645bbf14b5f73fcf9e108f0247",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트, 가을 제철 먹거리 특가전 진행… 햇밤·방어회 전면 배치",
+   "desc": "고래사 꼬치어묵, 풀무원 칼국수, 종가 맛김치, 신세계푸드 너비아니 등 식사 대용 제품을 '1+1'으로 판매한다. 오뚜기 냉동 피자와 만두류 등 1+1 행사상품을 2만 원 이상 결제하면 '오뚜기 열라면(5입)'을 100원에 살 수...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=120002",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "074ff9762d7bde811f040a2345aa9ecb4aebb065",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트, 가을 제철 먹거리 특가전 진행",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 비롯해 오뚜기 프리미엄 피자와 딤섬, 붕어빵 등을 대상으로 혜택을 제공한다. 오뚜기 행사상품을 2만 원 이상 구매하면 열라면...",
+   "url": "https://www.news1.kr/industry/distribution/6320188",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": []
+  },
+  {
+   "id": "e1ef95a47dfd8a69435e49270f15a83e0013f2f6",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·이마트 에브리데이, 가을 먹거리 할인 총력전 … 밤·키위 무한...",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등이 대표 상품이다. 오뚜기 프리미엄 피자와 딤섬, 붕어빵 등도 1+1으로 판매한다. 오뚜기 행사 상품을 2만원 이상 구매하면 열라면...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=90430",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "a67c2ca18239320a3fd5b6f7f84a2df959b8d5b5",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "봉투 무한담기 7900원…이마트·이마트 에브리데이, 먹거리 특가전",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등은 하나를 사면 하나를 더 주는 '1+1' 행사를 진행한다. 오뚜기 피자·딤섬·붕어빵 등도 1+1로 판매한다. 오뚜기 행사 상품을 2만원...",
+   "url": "https://view.asiae.co.kr/article/2026101421284418902",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "cb07158de09b77e236c7c7fecbfc00d32b5a2e11",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 제철 과일·수산물부터 간편식까지 할인",
+   "desc": "'고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니' 등이 대상이다. 오뚜기 프리미엄 피자와 딤섬, 붕어빵 등도 1+1으로 판매한다. 오뚜기 행사상품을 2만원 이상 구매하면 '오뚜기...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=322293",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "ac91a72d678ac42277fc5513bcfd94b6a60c801e",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 햇밤 120t 푼다…가을 먹거리 할인",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등 간편식은 원플러스원으로 판매한다. 국산 캔맥주는 5캔에 9900원, 무알코올 맥주는 두 캔 이상 구매 시 50% 할인한다. 와인과 위스키...",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5024302",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "0dac44e00f5685e16429e52cd8c2c28082e3dedd",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 가을 먹거리 할인전 연다...햇밤부터 수산물까지",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등이 대상이다. 오뚜기 프리미엄 피자와 딤섬, 붕어빵 등도 1+1으로 선보인다. 오뚜기 행사상품을 일정 금액 이상 구매하면 열라면 묶음...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=135979",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "c7ad50fc18767791e89418b64f593b4af6e5fc9c",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[유통소식] 신세계 하이퍼그라운드, 日 시부야 한복판서 팝업",
+   "desc": "고래사 꼬치어묵과 풀무원 칼국수, 종가 맛김치, 신세계푸드 남해마늘 너비아니 등을 하나 구매하면 같은 상품을 하나 더 제공한다. 오뚜기의 피자와 딤섬, 붕어빵 등도 1+1으로 판매한다. 오뚜기 행사 상품을 2만원...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2119756",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [
+    "1+1"
+   ],
+   "products": []
+  },
+  {
+   "id": "2d287815896a83e22964ccf3d37aadad075b7c8a",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이마트·에브리데이, 10월 신선식품·간편식 할인 행사…최대 50% 혜택",
+   "desc": "간편식 코너에서는 '고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니' 등 인기 제품을 1+1 혜택으로 제공한다. 오뚜기 프리미엄 피자, 딤섬, 붕어빵 등도 1+1 행사에 포함되며...",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=302662",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "1+1",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "5830b65860c0c7ab92ee165fbb45054d17695a7a",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "\"몇 개까지 담아요?\" \"봉투 닫힐 때까지요\"…이마트 가을 '무한 담기'",
+   "desc": "'고래사 꼬치어묵', '풀무원 칼국수', '종가 맛김치', '신세계푸드 남해마늘 너비아니'와 오뚜기 프리미엄 피자, 딤섬, 붕어빵 등이 대상이다. 오뚜기 행사상품을 2만 원 이상 결제하면 '오뚜기 열라면(5입)'을 100원에...",
+   "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=62914",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2e73020c9dfb5e14a6c4141b7ef3491634f63a97",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "군고구마에 핫팩, 경량패딩까지… 빨라진 편의점 '겨울 장사'",
+   "desc": "지난달부터 전국 약 5000개 점포에서 부산 고래사어묵과 협업한 즉석어묵 6종을 선보이고 군고구마·붕어빵·구운계란 등 겨울철 먹거리 운영도 확대하고 있다. 통상 10월부터 따뜻한 즉석식품 수요가 급증한다는 점을...",
+   "url": "https://www.fnnews.com/news/202610141825587611",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "001175824b92f7bedeeb34f9e480c4909e5f850d",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "밤·고구마에 붕어빵까지…편의점업계, 가을 먹거리 경쟁",
+   "desc": "부산 어묵 브랜드 고래사어묵과 협업한 즉석 어묵을 선보이고, 군고구마와 붕어빵 등 계절 상품에 대한 할인 행사도 진행하고 있다. 특히 동절기 상품 판매 시점을 지난해보다 약 2주 앞당겼다. 세븐일레븐도 지난달...",
+   "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=91324",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "93b44af3f6c332be1d84f4a7a29c5bc594157429",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "따끈한 겨울 간식, 어떤 편의점서 무얼 먹을까? [뉴스큐]",
+   "desc": "GS25는 부산 브랜드 고래사어묵과 손잡고 오리지널접사각, 더블접사각, 모둠어묵, 하얀접사각, 물떡, 야채봉꼬치까지 즉석어묵 6종을 공개했다. 대표 상품 오리지널접사각은 1000원에 팔고, 더블접사각은 이달 한 달간 2+1...",
+   "url": "https://www.newsq.co.kr/news/articleView.html?idxno=500426",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "2+1"
+   ],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "af839caba74cce88e62b74d5121c2e904c79bf48",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "아침저녁 '뚝' 떨어진 기온에 핫팩 찾는다…편의점, 먹거리부터 패딩까...",
+   "desc": "지난달부터 전국 약 5000개 점포에서 부산 고래사어묵과 협업한 즉석어묵 6종을 선보이고 군고구마·붕어빵·구운계란 등 겨울철 먹거리 운영도 확대하고 있다. 통상 10월부터 따뜻한 즉석식품 수요가 급증한다는 점을...",
+   "url": "https://www.fnnews.com/news/202610121346387731",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0c7fb6f183466d7e87021dad742e413243b9bec4",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "군고구마부터 경량패딩까지···‘겨울장사’ 일찍 시작한 편의점, 왜...",
+   "desc": "고래사어묵과 협업해 오리지널접사각 등 6종의 어묵을 지난 1일부터 판매 중이다. 세븐일레븐도 지난달 14일 군고구마와 즉석어묵 판매를 시작했다. 군고구마 판매 시점은 지난해보다 8일가량 빨랐다. 업계는 겨울...",
+   "url": "https://www.khan.co.kr/article/202610130600111",
+   "published": "2026-10-13",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "8247e4a883d49eaa92abf0b41bdd56a0ed612fee",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "군고구마·호빵 이어 방한의류까지…겨울철 채비 분주한 편의점",
+   "desc": "GS25는 60년 전통의 부산 대표 어묵 브랜드 고래사어묵과 협업해 차별화된 즉석어묵 상품을 선보인다. 대표 즉석어묵인 오리지널접사각은 가격경쟁력을 높이기 위해 1000원에 판매한다. 동절기 상품은 기온 하락에 따라...",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=205057",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f1daf8a9e6706c5e13bd284bdff5435d98707751",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "편의점, 겨울 장사 앞당겼다… 플리스·경량패딩부터 붕어빵까지 “다 ...",
+   "desc": "부산 대표 어묵 브랜드 고래사어묵과 협업해 오리지널접사각·더블접사각·모둠어묵·하얀접사각·물떡·야채봉꼬치 등 6종을 선보인다. 대표 상품인 오리지널접사각은 1000원에 판매하며, 더블접사각은 10월 한 달간 2...",
+   "url": "https://www.viva100.com/article/20261012500069",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "67ef53567d967e7b4f139d9e95f05e989a84e101",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[유통가 패트롤] 기온 15도 아래로 뚝...'뜨끈한 겨울 간식' 벌써 나왔다",
+   "desc": "올해 즉석어묵은 부산 대표 어묵 브랜드 고래사어묵과 협업했다. 오리지널접사각, 더블접사각, 모둠어묵, 하얀접사각, 물떡, 야채봉꼬치 등 6종으로 구성했다. 대표 상품인 오리지널접사각은 1000원에 판매하며...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=145452",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "a23c820d3ae99b98a34ddb82ddc1d4d64193248c",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "“10월초인데 벌써”…군고구마·어묵 등장한 곳, 어디?",
+   "desc": "GS25는 부산 어묵 브랜드 고래사어묵과 손잡고 오리지널접사각, 모둠어묵, 물떡 등 즉석어묵 6종을 판매한다. 1000원대 가격을 앞세워 소비자 부담을 낮췄다. 휴게소에서 주로 판매하는 구운 감자를 편의점에서도 즐길...",
+   "url": "https://biz.heraldcorp.com/article/10896412?ref=naver",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "1bc1a648fa58cfda30aab150ee2d7234969f5282",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "“벌써 어묵·핫팩?”…편의점 겨울장사 한 달 빨라졌다",
+   "desc": "올해는 고래사어묵과 손잡고 오리지널접사각·모둠어묵·물떡 등 6종을 마련했다. 군고구마와 붕어빵, 구운계란, 감자구이 등 즉석 먹거리 할인행사도 진행한다. 세븐일레븐은 '품종 차별화'로 군고구마 수요를...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261007024163226",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "d1e127ffbfc7eab63263ae826577f9e2763cd733",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "주진모 B·GET 대표 “민관펀드로 K-팝 북항 아레나 조성해 관광수요 창...",
+   "desc": "이어 “이번에 선정된 이재모피자, 고래사어묵 같은 지역 스타기업과 신생 스타트업이 유기적으로 연결될 수 있도록 네트워킹 생태계를 구축 중”이라고 덧붙였다. 관광 영토 확장과 체류 연장을 위해과감한 앵커시설...",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261008.22002001966",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c2b0cf9ad71786c65542f2dc30252dc3304e64ff",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "여름 장사 주춤한 편의점, 한 달 빠르게 '겨울 간식' 꺼냈다",
+   "desc": "부산 어묵 브랜드 고래사어묵과 손잡고 오리지널접사각·더블접사각·모둠어묵·하얀접사각·물떡·야채봉꼬치 등 6종을 선보인다. 1000원대 가격을 앞세워 겨울철 즉석 먹거리 수요를 공략한다는 구상이다. 세븐일레븐은...",
+   "url": "http://www.inews24.com/view/2012211",
+   "published": "2026-10-06",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "8e37c95dcae7bab5d9f079b06d9369d4a6c4f9e4",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "\"쌀쌀하니 생각나네\"…편의점 어묵·군고구마 '불티'",
+   "desc": "부산 어묵 브랜드 고래사어묵과 협업한 제품 6종을 내놓고 군고구마와 붕어빵, 구운계란 등의 할인 행사도 진행한다. 세븐일레븐도 지난달부터 군고구마와 어묵 판매를 시작했다. 군고구마는 11월까지 국산 품종인...",
+   "url": "https://www.namdonews.com/news/articleView.html?idxno=925385",
+   "published": "2026-10-06",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "b8659cf75010f6d5a7ff1d77680f98d36b796ca8",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "군고구마 사러 왔다 핫팩까지···편의점 겨울 매대, '묶음'으로 짠다",
+   "desc": "GS25는 부산 어묵 업체 고래사어묵과 손잡고 오리지널접사각(1000원) 등 6종을 구성했다. 세븐일레븐은 군고구마에 당도가 높은 국산 신품종 '호풍미'를 썼다. 세븐일레븐의 지난해 겨울 시즌 군고구마 매출은 그...",
+   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=307598",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d20ba35ec581e9dc946969498bf4a54ae98ac291",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "[이주의 유통포인트] 롯데百, 레저 시즌 '롯데 액티브 위크' 진행…신세...",
+   "desc": "먼저 60년 전통의 부산 대표 어묵 브랜드 고래사어묵과 협업해 차별화된 즉석어묵 상품을 선보였다. △오리지널접사각 △더블접사각 △모둠어묵 △하얀접사각 △물떡 △야채봉꼬치 등 총 6종이다. 대표 상품인...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=321251",
+   "published": "2026-10-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "cb97335001ef92e90b7e41bab259db398b9f3b6e",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "군고구마·붕어빵·어묵...편의점업계, 빨라진 겨울철 상품 판촉",
+   "desc": "올해는 고래사어묵과 협업해 오리지널접사각, 더블접사각, 모둠어묵, 하얀접사각, 물떡, 야채봉꼬치 등 즉석어묵 6종을 선보인다. 이달에는 군고구마와 감자구이를 카페25 아메리카노와 함께 구매하면 1000원을...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1411791",
+   "published": "2026-10-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "ab4247b63032ddba2835b273495991ed5848e0eb",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "\"붕어빵·어묵 벌써 나오네\"…유통·외식업계, 겨울 간식 '조기 등판'",
+   "desc": "GS25는 부산 대표 어묵 브랜드 ‘고래사어묵’과 손잡고 오리지널접사각·더블접사각·모둠어묵·하얀접사각·물떡·야채봉꼬치 등 6종을 마련했다. 대표 상품인 오리지널접사각은 1000원에 판매한다. 이달 한 달간...",
+   "url": "https://www.ajunews.com/view/20261002174931729",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "547911a9c2e7c1ceda2d91c1e36fd3a34288cb70",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "찬 바람 불자 겨울 먹거리 '불티'…편의점, 동절기 공략 속도",
+   "desc": "특히 올해는 어묵 브랜드 고래사어묵과 협업한 차별화 상품을 6종도 판매한다. 동절기 상품 판매 활성화를 위한 프로모션도 준비했다. 10월 한 달간 군고구마와 감자구이를 '카페25 아메리카노'와 함께 구매할 경우 할인...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=752629",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "b2f3963e81c95bdf51eec134e2523b9a0e9e2edd",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "이른 찬바람에 편의점 겨울 상품 '조기 등판'... 최대 한 달 앞당겨",
+   "desc": "GS25는 부산의 어묵 브랜드 고래사어묵과 손잡고 '오리지널접사각', '더블접사각', '모둠어묵' 등 총 6종을 내놨다. 최원필 GS리테일 냉장냉동팀 MD는 \"기온이 내려가면서 따뜻한 먹거리를 찾는 수요가 뚜렷하게 늘어나는...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=882387",
+   "published": "2026-10-01",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "모둠어묵"
+   ]
+  },
+  {
+   "id": "129027f7cfda4ee36e649852d468d6b20f9c70b8",
+   "brand": "goraesa",
+   "source": "naver_news",
+   "title": "일교차 큰 가을 날씨…편의점 4사, 이른 ‘월동 모드’ 돌입",
+   "desc": "지난해 대비 판매 시점을 2주 정도 앞당긴 것으로, 유명 어묵 브랜드 고래사어묵과 협업한 6종 구성이다. 대표 상품인 오리지널사각은 한 꼬치 당 1000원으로 가격 부담을 낮췄다. 군고구마·붕어빵·감자구이 등 다른...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261001022230511",
+   "published": "2026-10-01",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0f518da97ee422da560996af2086d026117ee952",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "컴백한 이수만·박현종도 곧?…경업금지의 경영학 [경영전략노트]",
+   "desc": "박 전 회장은 이미 어묵 브랜드 ‘환공어묵베이커리’ 대표로 이름을 올리는 등 외식 업계에 발을 들인 상태다. 경업금지 제약이 사라지면 치킨 프랜차이즈 등으로 사업 영역을 넓힐 가능성에도 관심이 쏠린다. 과거...",
+   "url": "https://www.mk.co.kr/article/12184142",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4a119f7a9ce9eceda0f85b2d3f649bdb22431f99",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 군산에 반려동물 동반 다이닝 매장 열어",
+   "desc": "매드포갈릭과 프리미엄 어묵 브랜드 환공어묵이 한 공간에서 함께 운영되는 복합 다이닝 형태다. 이번 매장은 브랜드의 5번째 위드펫 매장이다. 반려동물 동반 고객을 위한 독립형 펫존을 갖췄고, 가족 모임이나 회식용...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202610291935344679204ead0791_12",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "30af64a9a494b5c4302771bb1c43afa761b3e784",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[똑똑한유통] KT&G 지식재산처장 표창·삼성웰스토리 구내식당 ‘가을책...",
+   "desc": "◇ 매드포갈릭, 환공어묵 함께 입점·독립형 펫존…스크래치 카드 3000장 엠에프지코리아가 운영하는 매드포갈릭이 '스타필드마켓 군산점'을 열었다. 오픈일은 29일이고 매장은 스타필드마켓 군산점 2층에 있다....",
+   "url": "https://www.ekn.kr/web/view.php?key=20261029023543093",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "13a73d084888cbae85d75609561698bda53f8134",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 군산에 5번째 '위드펫'···복합매장 확대",
+   "desc": "스타필드마켓 군산점 2층에 들어선 매장은 이탈리안 다이닝 브랜드 매드포갈릭과 프리미엄 어묵 브랜드 환공어묵을 한 공간에 배치한 복합 다이닝 형태로 조성됐다. 매장 내부에는 우드톤을 바탕으로 오렌지색 어닝과...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=265061",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "413405555f9cc8c2143ff7435b1714644b259edd",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 스타필드마켓 군산점 개점",
+   "desc": "스타필드마켓 군산점 2층에 들어선 매장은 이탈리안 다이닝 브랜드 '매드포갈릭'과 어묵 브랜드 '환공어묵'을 한 공간에 배치한 복합 다이닝 형태로 조성됐다. 반려동물 동반 고객과 가족·단체 고객을 함께 수용할 수...",
+   "url": "https://www.mhj21.com/news/articleView.html?idxno=254562",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ec969e71efa18cc1b550d489aca5f3e01ca1f05f",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, ‘스타필드마켓 군산점’ 오픈",
+   "desc": "매드포갈릭을 중심으로 프리미엄 어묵 브랜드 ‘환공어묵’이 하나의 공간 안에 조화롭게 공존하는 복합 다이닝 매장으로 조성했다. 5번째 ‘위드펫’매장으로, 반려동물과 함께 편안하게 식사를 즐길 수 있는 독립형...",
+   "url": "https://sports.donga.com/economy/article/all/20261029/134933364/1",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9a85c2984a0ed4f0edb71d30db5b0c2431dd226e",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, '스타필드마켓 군산점' 오픈…펫존·단체룸 갖춰",
+   "desc": "사측에 따르면 군산점은 이탈리안 다이닝 매드포갈릭과 프리미엄 어묵 브랜드 환공어묵이 한 공간에 자리한 복합 다이닝 형태로 조성됐다. 실내는 우드톤을 바탕으로 오렌지색 어닝과 그린톤 의자를 배치해 유럽 거리의...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=499780",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5afb92e2f2bb7cb98e4164c9f47a2d00a3223b0c",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 군산에 신규 매장 열어…펫존·단체룸 갖춰",
+   "desc": "▲ [사진=매드포갈릭] 매장은 이탈리안 다이닝 매드포갈릭과 프리미엄 어묵 브랜드 환공어묵을 한 공간에 구성한 것이 특징이다. 우드톤 인테리어에 오렌지색 어닝과 그린톤 의자를 배치했다. 반려동물 동반 고객을 위한...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595364182893",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6618239b8e4cc32ea44fc688f2039143938ad50a",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[A오늘의 유통] bhc·롯데칠성음료·G마켓 外",
+   "desc": "매드포갈릭과 프리미엄 어묵 브랜드 '환공어묵'을 한 공간에 구성한 복합 다이닝 형태로 조성했으며, 독립형 펫존과 가족·단체 고객을 위한 별도 공간도 마련했다. 오픈을 기념해 방문 고객에게 선착순 3000장 한정으로...",
+   "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=268398",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "선착순"
+   ],
+   "products": []
+  },
+  {
+   "id": "6db20dcd815b8e0b99f1a3847911244a15eca9cc",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 스타필드마켓 군산점 개점…5번째 반려동물 동반 매장",
+   "desc": "이번 매장은 이탈리안 다이닝 브랜드 매드포갈릭과 프리미엄 어묵 브랜드 '환공어묵'을 하나의 공간에 배치한 복합 다이닝 형태로 조성됐다. 매장 내부는 우드톤을 중심으로 오렌지색과 그린톤을 활용해 유럽 거리...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=212162",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4a5cb310451ce378c5f3fb1f92103f4898a2dc56",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 스타필드마켓 군산점 오픈…5번째 위드펫 매장",
+   "desc": "이탈리안 다이닝 매드포갈릭과 프리미엄 어묵 브랜드 환공어묵이 한 공간에 들어선 복합 다이닝 매장이라는 점도 특징이다. 특히 군산점은 매드포갈릭의 다섯 번째 '위드펫(with Pet)' 매장으로, 반려동물과 함께 식사할...",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=883273",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "62d782f5eaef565c60c93ca7a19fd6c4f1f1dad2",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[SV 유통 단신] 롯데칠성, 완판된 ‘캪틴큐’ 후속 패키지 3만세트 출시...",
+   "desc": "매드포갈릭과 프리미엄 어묵 브랜드 ‘환공어묵’을 한 공간에 구성한 복합 다이닝 매장으로 조성했다. 신규 매장은 매드포갈릭의 다섯 번째 반려동물 동반 매장으로, 독립형 펫존과 단체룸을 갖췄다. 개점을 기념해...",
+   "url": "https://www.socialvalue.kr/news/view/1065578754710837",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "99c7ce69fc62cb0e37c77005f776732ec7c3955e",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[뉴스워커_매드포갈릭] 군산에 5번째 반려동물 동반 매장 오픈…최대 2...",
+   "desc": "특히 이탈리안 다이닝 매드포갈릭과 프리미엄 어묵 브랜드 '환공어묵'을 한 공간에서 운영하는 복합 다이닝 형태로 조성했다. 오픈을 기념한 고객 이벤트도 진행한다. 방문 고객에게 선착순 3000장 한정으로 100% 당첨...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=511181",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트",
+    "선착순",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "8083ce7b4f3e91bb59321da8dda37df719172ca8",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, '스타필드마켓 군산점' 오픈... 다섯 번째 '위드펫' 매장 군...",
+   "desc": "특히 이번 군산점은 이탈리안 다이닝 '매드포갈릭'을 중심으로, 남녀노소 누구나 즐길 수 있는 프리미엄 어묵 브랜드 '환공어묵'이 하나의 공간 안에 조화롭게 공존하는 복합 다이닝 매장으로 조성된 것이 큰 특징이다....",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=45918",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "feb80e9b12f93b008bf0579cac501bcc4b8f2dec",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, '스타필드마켓 군산점'→bhc, 마닐라 공항에 2호 매장 오픈",
+   "desc": "이탈리안 다이닝 매드포갈릭과 어묵 브랜드 환공어묵이 한 공간에 공존하는 복합 매장이다. 다섯 번째 '위드펫' 매장으로 독립형 펫존과 가족 모임·비즈니스 회식용 단체룸을 마련했다. 우드톤 공간에 오렌지색 어닝과...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=777384",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7741df3ff2569b4ae08583a0b5b502799bde84cb",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, '스타필드마켓 군산점' 신규 개점…5번째 위드펫 매장",
+   "desc": "2층에 위치한 매드포갈릭 스타필드마켓 군산점은 이탈리안 다이닝 '매드포갈릭'을 중심으로 어묵 브랜드 '환공어묵'이 공존하는 복합 다이닝 매장으로 조성됐다. 특히 매드포갈릭의 5번째 '위드펫(with Pet)' 매장으로서...",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=368416",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7eaab17b912bb8c0f8c512add0fc9c3e5644edb5",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[유통갤러리] 배민, ‘배민주문접수PC’ 개편으로 파트너 편의성 높인다...",
+   "desc": "이번 군산점은 이탈리안 다이닝 ‘매드포갈릭’을 중심으로 남녀노소 누구나 즐길 수 있는 프리미엄 어묵 브랜드 ‘환공어묵’이 하나의 공간 안에 조화롭게 공존하는 복합 다이닝 매장으로 조성된 것이 특징이다....",
+   "url": "https://theviewers.co.kr/View.aspx?No=4288101",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "fed8ae50caf3779795e4adb7073d92d5c1df356f",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭, 스타필드마켓 군산점 개점…5번째 '위드펫' 매장",
+   "desc": "환공어묵 입점한 복합 다이닝 공간 엠에프지코리아가 운영하는 매드포갈릭은 29일 전북 군산시 스타필드마켓 군산점에 신규 매장을 열었다고 밝혔다. 매장은 이탈리안 다이닝 매드포갈릭과 프리미엄 어묵 브랜드...",
+   "url": "https://www.yna.co.kr/view/AKR20261029063900030?input=1195m",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "입점"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "226afaacacfb6693073c293f19ef773e4d753cd2",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "매드포갈릭 스타필드마켓 군산점 개점",
+   "desc": "스타필드마켓 군산점 2층에 들어선 신규 매장은 매드포갈릭과 '환공어묵'을 함께 운영하는 복합 다이닝 공간으로 조성됐습니다. 따뜻한 우드톤을 바탕으로 오렌지색 어닝과 그린톤 의자를 조합해 유럽 거리를 연상시키는...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3080550",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2cbdb7c4eb95a432c0e6f084c1aaa93e719e0ccd",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 겨울 어묵 수요 공략…국물요리 제품 판매량 여름보다 87% 늘...",
+   "desc": "1989년 첫선을 보인 대림선 어묵은 엄선한 연육과 온도를 달리한 두 차례의 튀김 공정을 바탕으로 제품을 생산하고 있다. 국내 어묵 업계 최초로 식품안전관리인증기준(HACCP) 인증을 획득했으며, 생산 설비를 통해 위생과...",
+   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=71496",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "66fcad807271be1aae023eed8f262ca769799cdb",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "가을 캠핑 겨냥한 '3세대 간편식'...장어 간편식→어묵면",
+   "desc": "사조대림은 밀가루 면 대신 어묵으로 면을 만든 '대림선 바로먹는 어묵면' 국물 제품 2종을 출시했다. 맛은 가쓰오우동과 나가사끼짬뽕으로 나눴다. 동봉된 트레이에 재료를 넣고 뜨거운 물을 부어 데우는 방식으로 냄비...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=776722",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7d52986ada73b389eaa4e409ce2e49f412e59076",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[이주의 유통포인트] 이마트, '와우샵' 월계점·은평점 오픈…CU, 프리미...",
+   "desc": "사진=사조대림 ◇ 사조대림, '대림선 어묵'으로 가을·겨울철 수요 공략…제품 라인업 강화 어묵 성수기를 맞아 사조대림이 '대림선'의 주력 제품과 다양한 신제품을 앞세워 가을·겨울철 수요 공략에 나선다. 사조대림에...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=323488",
+   "published": "2026-10-25",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0ad5ca3ae4ae0c91cff90b7e6e5806cdf227313a",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 대림선 어묵 겨울 수요 대응…동절기 탕 제품 판매량 87% 증가",
+   "desc": "사조대림이 기온 하락에 따른 어묵 수요 증가에 맞춰 국물요리용 제품과 간편식 등 대림선 어묵 제품군을 강화한다. 사조대림의 최근 3개년 판매 데이터에 따르면 어묵의 12월 월평균 판매량은 6월보다 약 31% 많았다. 대표...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202610232122321697204ead0791_12",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "8c8e09bd4c016b7b2afb5e7380ed7517b0ca60ef",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 어묵 성수기 공략 나선다",
+   "desc": "야외활동을 겨냥한 제품도 선보였다. 지난달 롯데마트와 1만개 한정으로 출시한 '대림선 캠핑어묵탕 플레이트에디션'은 어묵과 스프에 스테인리스 냄비형 용기를 함께 구성했다.",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2484004",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "89b1f0a3fb27d506b365dafa0eecf3427494a183",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[똑똑한유통] 사조대림 대림선 어묵 겨울 공략·아워홈 안성훈 훈제오리...",
+   "desc": "이달엔 밀가루를 넣지 않은 어묵면에 국물을 더한 '대림선 바로먹는 어묵면' 가쓰오우동·나가사끼짬뽕 2종을 내놨다. 트레이에 뜨거운 물을 붓고 전자레인지(700W)에 2분 돌리면 된다. 정통 어묵탕과 꽃게 어묵탕...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261023024090552",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "292d0377b54010827a4153b6c9db054195f672f3",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 겨울 어묵 수요 공략…대림선 제품군 확대",
+   "desc": "1989년 출시한 대림선 어묵은 엄선한 연육과 온도를 달리한 두 차례의 튀김 공정을 적용하고 있다. 국내 어묵 업계 최초로 해썹(HACCP) 인증을 획득했으며, 생산 설비를 통해 위생과 품질을 관리하고 있다. 지난해...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597009938315",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d05c6e30896e3f9aa73662c27479ba54681cdfae",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[유통레이더] 쿠팡, 이마트, 롯데마트, 세라젬, 무신사, 삼양식품, 도미...",
+   "desc": "이달에는 밀가루를 넣지 않은 어묵면을 활용한 '대림선 바로먹는 어묵면' 가쓰오우동과 나가사끼짬뽕 2종을 출시했다. 동봉된 트레이에 뜨거운 물을 붓고 전자레인지에 2분간 조리하면 된다. 지난 9월에는 롯데마트와...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1417707",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f9d4138a5a6acbf07a46897379bac3f442c21bf8",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[요즘신상] 성수동 맛집 버거 편의점에 뜬다… 겨울 어묵·소스도 새단...",
+   "desc": "사조대림은 가을·겨울철 어묵 수요에 맞춰 대림선 어묵 제품군을 강화했다. 제품군은 국·탕용으로 활용도가 높은 '부산어묵 얇은사각'과 '마당놀이'를 비롯해 순살사각어묵·오징어어묵·새우어묵 등으로 구성됐다....",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3442636",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "사각어묵",
+    "부산어묵"
+   ]
+  },
+  {
+   "id": "c814a138805359dd8619613e0b909e043c51b19a",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 겨울철 어묵 수요 증가에 제품군 다변화…간편 조리·캠핑용...",
+   "desc": "대림선 어묵. 사진= 사조대림. 기온이 내려가는 가을부터 겨울까지 어묵 판매가 증가하는 흐름에 맞춰 사조대림이 국물요리용 제품과 간편식 라인업을 앞세워 계절 수요 공략에 나선다. 판매 성수기에 맞춘 제품 공급과...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=497979",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ee2805c66e2cecd14f9e2ae0fbee5a21b26c3b27",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 어묵 성수기 앞두고 대림선 제품군 확대",
+   "desc": "대림선 어묵은 1989년 출시 이후 사조대림의 주요 제품군으로 자리 잡았다. 엄선한 연육과 두 차례 튀김 공정을 적용하고 생산 설비를 통해 위생·품질 관리를 이어왔다. 지난해 사조대림의 어묵 판매량은 약 6500만...",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7190440",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4d3a892436b6dbedef1851329bc7fa83c232c0c7",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "\"집 밖으로 나온 간편식\" 가을 캠핑 식탁도 바꾼다",
+   "desc": "지난달 출시한 '대림선 캠핑어묵탕 플레이트에디션'은 8가지 어묵과 비법스프, 스테인리스 냄비형 용기를 함께 구성한 제품이다. 별도의 냄비 없이 물만 넣고 끓이면 어묵탕을 완성할 수 있으며 용기는 세척 후 캠핑용...",
+   "url": "https://www.newsis.com/view/NISX20261023_0003837818",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "93b966568f9f2f9ba3659201a90560c8f19f903c",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 겨울철 어묵 수요 확대 대응…국물요리·간편식 제품군 강화",
+   "desc": "앞서 지난 9월에는 롯데마트와 협업해 스테인리스 냄비형 용기를 포함한 '대림선 캠핑어묵탕 플레이트에디션'을 1만개 한정 출시하기도 했다. 한편 사조대림의 지난해 어묵 판매량은 약 6500만개로 집계됐다. 사조대림...",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=131466",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "414f70d745f79f8773dc7e4dac461ae455323c3a",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "서울우유, '강릉커피' 시리즈 누적 판매 4300만개 돌파→사조대림, '대림...",
+   "desc": "사진=사조대림 사조대림은 대림선 어묵으로 가을과 겨울 수요를 공략한다. 자체 분석한 2023~2025년 어묵의 12월 평균 판매량은 6월보다 약 31% 많았다. '8가지 풍성한어묵탕'과 '국탕종합'의 2025년 12월~2026년 2월 월평균...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=775846",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "809c16b05b95510d91553d809da666e58210957f",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 12월 어묵 판매량 6월보다 31%↑",
+   "desc": "대림선 어묵. 사조대림의 최근 3개년 어묵 판매량이 가을 이후 증가해 12월에는 6월보다 약 31% 많은 것으로 나타났다. 사조대림은 국물요리용 제품부터 간편식·캠핑용 제품까지 어묵 제품군을 넓혀 겨울철 수요에...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=189800",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "5a640dca1a8a7f992405495abf5cd1c5b15a8a16",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "찬바람 불자 어묵 판매 '쑥'…사조대림, 겨울 성수기 공략",
+   "desc": "1989년 출시된 대림선 어묵은 연육을 활용해 온도를 달리한 두 차례 튀김 공정을 적용하고 있다. 지난해 사조대림의 어묵 판매량은 약 6500만개를 기록했다. 주력 제품인 '부산어묵 얇은사각'과 '마당놀이'에 더해 올해...",
+   "url": "https://www.etnews.com/20261023000126",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "부산어묵"
+   ]
+  },
+  {
+   "id": "f6d250ce7c23778d074dcfeabd2c5d428f4e4b19",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 겨울 어묵 성수기 공략…국물요리 제품군 확대",
+   "desc": "야외활동 수요를 겨냥해 지난 9월 롯데마트와 함께 '대림선 캠핑어묵탕 플레이트에디션'도 1만개 한정으로 선보였다. 어묵 8종과 육수용 스프, 스테인리스 냄비형 용기를 함께 구성한 제품이다. 사조대림 관계자는...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=20261023105430759546a9e4dd7f_30",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "1e71bca6a1a1ea3149136714219fafbd5456bdda",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[요즘신상] 타코 품은 호빵에 감바스 짜파게티… 익숙한 맛의 '반전'",
+   "desc": "◆사조대림, 밀가루 대신 어묵으로 만든 국물면 사조대림은 '대림선 바로먹는 어묵면' 신제품으로 '가쓰오우동'과 '나가사끼짬뽕' 2종을 출시했다. 지난 7월 선보인 냉소바와 들기름비빔면에 이어 따뜻한 국물 메뉴를...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3439975",
+   "published": "2026-10-13",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b23965937abdd8129bc19ff6ba842279aa194932",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 어묵면 신제품 가쓰오우동·나가사끼짬뽕 출시",
+   "desc": "사조대림이 '대림선 바로먹는 어묵면' 신제품 가쓰오우동과 나가사끼짬뽕 2종을 출시했다. 신제품은 밀가루 면 대신 면 형태의 어묵을 사용했다. 가쓰오우동은 가쓰오부시 국물을, 나가사끼짬뽕은 해물과 돈사골 육수를...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5071089",
+   "published": "2026-10-13",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c0269a305b74c2044cb673b2e7239ab0c011cd7b",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "643만 캠핑족 잡아라…가을 캠핑 식탁 달구는 간편식 경쟁",
+   "desc": "사조대림은 가을 캠핑 시즌을 겨냥해 대림선 캠핑어묵탕 플레이트에디션을 선보였다. 지난 9월 1일부터 롯데마트에서 1만개 한정으로 판매한 제품으로, 모양과 식감이 다른 8가지 어묵과 국물용 스프가 들어 있다. 물만...",
+   "url": "https://www.segye.com/newsView/20261009501927?OutUrl=naver",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "e136718b2de61f0103cd1b33da8b683cd7f712f3",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "캠핑 요리, 손질 없이 간편하게…가을 입맛 잡는 국물 한 끼",
+   "desc": "◇ 사조대림, 냄비까지 한 번에…캠핑어묵탕 한정판 선봬 사조대림은 가을 캠핑 수요에 맞춰 ‘대림선 캠핑어묵탕 플레이트에디션’을 1만 개 한정 판매했다. 제품에는 모양과 식감이 다른 어묵 8종과 국물 맛을 내는...",
+   "url": "https://www.dailian.co.kr/news/view/1698040/?sc=Naver",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "한정판"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "b357856106401f8dd44cc2c17b54a9f76116a17d",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "가을 캠핑 식탁에 간편식…3분 면요리부터 어묵탕까지",
+   "desc": "사조대림은 '대림선 캠핑어묵탕 플레이트에디션'을 1만개 한정으로 판매했다. 8가지 어묵과 비법스프를 담았으며 물을 넣고 끓이는 방식이다. 스테인리스 304 소재의 냄비형 용기를 적용해 조리 후 캠핑용 식기로 재사용할...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5069824",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "d8af34e07327f661f9e41589bdec685f00531141",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 어묵으로 우동·짬뽕까지…‘한 끼 시장’ 정조준",
+   "desc": "사조대림 관계자는 \"날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한 국물을 함께 즐길 수 있도록 신제품 2종을 기획했다\"며 \"앞으로도 계절과 다양한 식사 상황을 고려해 대림선 어묵을...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261008010002425",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2b665030b7bb545efa37a47aade684ec532a4547",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 밀가루 없이 만든 '바로먹는 어묵면' 국물 메뉴 2종 출시",
+   "desc": "사조대림 관계자는 \"날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한 국물을 함께 즐길 수 있도록 신제품 2종을 기획했다\"며 \"앞으로도 계절과 다양한 식사 상황을 고려해 대림선 어묵을...",
+   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=70852",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "24864e5cf573428af3cd7be572db74adc336f60e",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[오늘의 신상품]롯데칠성음료, 화이트와인 신제품 출시 外 사조대림·애...",
+   "desc": "■사조대림이 '대림선 바로먹는 어묵면'의 가을 신제품 '가쓰오우동'과 '나가사끼짬뽕' 2종을 7일 출시했다. 사조대림에 따르면 '대림선 바로먹는 어묵면'은 밀가루 면 대신 면 형태의 어묵을 사용한 것이 특징으로...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=882917",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c6fe95ff116cee3cb313dfad7f4101e3ca814251",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[오늘의 언박싱] 남양유업 ‘입안가득 체다치즈’·풀무원 ‘저당 현미...",
+   "desc": "대상웰라이프 ‘디럭스 팬트리’ 크래커 3종(왼쪽)과 사조대림 ‘대림선 바로먹는 어묵면’ 2종(오른쪽)./사진=각 사 제공 대상웰라이프가 호주 아티장 크래커 브랜드 ‘디럭스 팬트리’를 국내에 독점 수입해 오는 11월...",
+   "url": "https://www.mediapen.com/news/view/1128516",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7390ec7f952326857599869fa02537ccf4e3ea5c",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[똑똑한유통] 사조대림 국물 어묵면·CJ프레시웨이 AI 식습관 관리…신...",
+   "desc": "사조대림 관계자는 “대림선 어묵을 색다르고 간편하게 즐길 수 있는 제품을 꾸준히 선보이겠다\"고 말했다. ◇ CJ프레시웨이, 어린이집·유치원 79곳 도입…잔반 지표 10개월 새 13% 개선 CJ프레시웨이가 키즈 식품 브랜드...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261007027163450",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "8fe6b996031c6908a59a10a7c988b99656bf06a4",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "찬바람 불자 어묵면도 뜨끈하게…사조대림, 국물 2종 추가",
+   "desc": "사조대림 관계자는 \"날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한 국물을 함께 즐길 수 있도록 신제품 2종을 기획했다\"며 \"앞으로도 계절과 다양한 식사 상황을 고려해 대림선 어묵을...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=576996&class=17&grp=",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "536d9803d3644e35594120094841261062683a18",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[유통가 오늘] 홈앤쇼핑ㆍCJ프레시웨이ㆍ대상웰라이프ㆍ사조대림",
+   "desc": "사조대림 '대림선 바로먹는 어묵면' 국물 메뉴 2종 출시 사조대림이 쌀쌀해지는 가을철을 맞아 '대림선 바로먹는 어묵면' 신제품 '가쓰오우동'과 '나가사끼짬뽕' 2종을 출시했다고 7일 밝혔다. 지난 7월 시원하게 즐기는...",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1018487",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "8966aa143f5a307d39679a7cb8bc943110bfe6d4",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 가을철 국물 메뉴 ‘대림선 바로먹는 어묵면’2 종 내놔",
+   "desc": "회사 측은 “날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한 국물을 함께 즐길 수 있도록 신제품 2 종을 기획했다”며 “계절과 다양한 식사 상황을 고려해 대림선 어묵을 색다르고...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202610071619007193204ead0791_12",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "75291ce45cff68bbdf40fe2586f25a3728821f13",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "면사랑 \"식품업계, 캠핑 간편식 출시\"…냉동면 등 제안",
+   "desc": "사조대림은 8가지 어묵과 비법스프를 담은 '대림선 캠핑어묵탕 플레이트에디션'을 1만개 한정 판매했다. 스테인리스 304 재질의 냄비형 용기가 포함돼 물을 넣고 직접 끓일 수 있으며 세척 후 재사용이 가능하다....",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=870749",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "ab0165448dbd48af84c5915bcd781a8cb8280833",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[푸드·다이닝 트렌드] 농심, 런던 템즈강에 초대형 신라면컵 띄워…브...",
+   "desc": "사조대림 관계자는 \"날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한 국물을 함께 즐길 수 있도록 신제품 2종을 기획했다\"며 \"앞으로도 계절과 다양한 식사 상황을 고려해 대림선 어묵을...",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=155054",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "877003cdf38cf7991cf7a680b354463b67043785",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "“밀가루 없이 어묵으로만”…사조대림, 국물 어묵면 2종 출시",
+   "desc": "대림선 어묵은 1989년 첫 출시됐으며 1999년 국내 어묵 업계 최초로 식품안전관리인증기준(HACCP) 인증을 획득했다. 사조대림 관계자는 “날이 쌀쌀해지면서 따뜻한 국물 요리를 찾는 소비자들이 쫄깃한 어묵면과 뜨끈한...",
+   "url": "https://www.etnews.com/20261007000351",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f45b67c25583108512de9d0032a4b34c2854604f",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[오늘의 신상] 남양유업·롯데칠성·사조대림·하겐다즈·이디야커피......",
+   "desc": "사조대림 '대림선 바로먹는 어묵면' 사조대림은 '대림선 바로먹는 어묵면'의 가을철 국물 메뉴로 '가쓰오우동'과 '나가사끼짬뽕' 2종을 출시했다. 밀가루 면 대신 면 형태로 만든 어묵을 사용한 제품이다. 지난 7월 선보인...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=188970",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "549b74fbe081ecaa207d3e48ad3b753a7406b566",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 가을철 겨냥 '바로먹는 어묵면' 2종 출시…라인업 확대",
+   "desc": "시원하면서 칼칼한 맛을 구현하고 야채 후레이크를 함께 구성했다. 사조대림 관계자는 \"앞으로도 계절과 다양한 식사 상황을 고려해 대림선 어묵을 색다르고 간편하게 즐길 수 있는 제품을 꾸준히 선보이겠다\"고 말했다.",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=130726",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "04d7251cd5fa0746e6e79aa55961c557d24b84f8",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, '바로먹는 어묵면' 가쓰오우동·나가사끼짬뽕 출시",
+   "desc": "사조대림이 가을철을 맞아 '대림선 바로먹는 어묵면' 신제품 '가쓰오우동'과 '나가사끼짬뽕' 2종을 출시했다고 밝혔다. 이번 신제품은 따뜻한 국물 요리를 선호하는 계절 수요를 겨냥했다. 사조대림은 지난 7월 '쯔유냉소바...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=20261007101746693246a9e4dd7f_30",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2d96cd13102d3302df340991a20a19012eaef70f",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, '대림선 바로먹는 어묵면' →CJ제일제당, '햇반 여주쌀밥' 출...",
+   "desc": "사조대림은 '대림선 바로먹는 어묵면'에 가쓰오우동과 나가사끼짬뽕을 추가해 따뜻한 국물 메뉴를 선보였다. 사진=사조대림 사조대림은 가을철 따뜻한 국물 요리 수요를 겨냥해 '대림선 바로먹는 어묵면' 2종을 출시했다....",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=771626",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4b25be473e15b586054d63e303ecd60fe429e16c",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "가을 캠핑 즐거운 '한 끼'…맛·편의성 갖춘 간편식 주목",
+   "desc": "사진=사조대림 사조대림은 가을 캠핑 수요를 겨냥해 '대림선 캠핑어묵탕 플레이트에디션'을 1만개 한정 판매했다. 모양과 식감이 다른 어묵 8가지와 비법스프를 담아 물을 넣고 끓이면 어묵탕이 완성된다. 스테인리스 304...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=771347",
+   "published": "2026-10-06",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "ae8bf4447e4e269ef766720f3a281bd6ea96845d",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "'시총 8.5억' CJ씨푸드1우 상폐위기… 주주보호문제 수면 위로",
+   "desc": "지난해 초 대비 80% 감소한 수준이다.CJ씨푸드는 '삼호어묵'으로 알려진 수산가공식품 업체로, 어묵과 조미김, 생선구이 간편식 등을 생산한다. 최근 원재료 가격 상승으로 수익성이 악화하면서 지난해 19년 만에 연간...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261015010004534",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "20ff94f571f030d58f2a25fd8f69eb2b2e1aa40f",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "[쩐의흔적] 1만원 못 넘으면 상폐 위기…'삼호어묵' CJ씨푸드 우선주에...",
+   "desc": "'삼호어묵'으로 잘 알려진 CJ씨푸드의 우선주가 상장폐지 기로에 놓였다. 회사 자체가 존폐 위기에 처한 것은 아니다. 발행주식이 20만주에 불과한 'CJ씨푸드1우'가 시가총액 20억원 기준을 장기간 충족하지 못한...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=320931",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
   }
  ]
 }

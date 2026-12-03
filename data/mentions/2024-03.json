@@ -1,0 +1,659 @@
+{
+ "items": [
+  {
+   "id": "0251d6193412fcd7fbc16e36806cb8bbe4d8520d",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "'KTX 20번째 생일' 부산역에서 기념빵·어묵 선물하세요",
+   "desc": "기념 상품은 ㈜환공어묵의 '삼각어묵밥'과 비엔씨의 '팡느젠느(카스텔라)'로 각 상품에 KTX 20주년 축하 엠블럼을 새겨 넣었으며, 4월 30일까지 부산역 내에 위치한 각 매장에서 살 수 있다. '삼각어묵밥'은 3700원으로...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=388042",
+   "published": "2024-03-31",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a3b41b73eacfa5c1adaccb681c881fe3c050e1bd",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "코레일 부산경남본부, KTX 개통 20주년 기념 상품 출시",
+   "desc": "기념 상품은 환공어묵의 '삼각어묵밥'과 비엔씨의 '팡느젠느'다. 각 상품에 KTX 20주년 축하 엠블럼을 새겨 넣었으며, 4월 30일까지 부산역 내 각 매장에서 살 수 있다. 삼각어묵밥은 3700원으로 생선살을 이용해 반죽하고...",
+   "url": "http://www.metroseoul.co.kr/article/20240329500404",
+   "published": "2024-03-30",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ca1f59db3e0b80e9b87ba5653437205ac7d65178",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "KTX 20번째 생일...\"부산역서 기념빵·어묵 선물하세요\"",
+   "desc": "삼각어묵밥/제공=코레일 기념상품은 ㈜환공어묵의 '삼각어묵밥'과 비엔씨의 '팡느젠느(카스텔라)'로 각 상품에 KTX 20주년 축하 엠블럼을 새겨 넣었으며, 다음 달 30일까지 부산역 내 위치한 각 매장에서 살 수 있다....",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=2956711",
+   "published": "2024-03-29",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b804c1e7af02860af00a714a581d8f20c1da8a3d",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[대형마트 휴무일] 롯데마트, 홈플러스, 이마트, 코스트코...주요 할인 ...",
+   "desc": "단독상품인 '환공어묵 명품 부산 어묵 꼬치·물떡꼬치(10입)는 멤버십 회원을 대상으로 할인 판매하며, 23일 하루 동안 더 두툼해진 100% 닭다리 살에 꾸덕꾸덕하고 맛있는 특제양념으로 한층 업그레이드된 '홈플식탁...",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=578991",
+   "published": "2024-03-23",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-23",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "40d9ea04058249c4729f9507c6a5e4032b07a5c5",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 “금값된 사과, 저렴하게 만나보세요”",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 환공어묵 명품 부산 어묵꼬치물떡꼬치(10입)는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100 닭다리살에...",
+   "url": "https://vop.co.kr/A00001649876.html",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "92335472366efebcc22407ede47cf545517193f0",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 물가안정 프로젝트·멤버특가 위크···금값된 사과 세일",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2104343",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "세일",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "dd5add4ed5fcd63049739b00ed11d705705d5181",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 물가안정 프로젝트∙멤버특가 위크 행사 전개",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인가에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에 꾸덕하고...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=141197",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "f56ef99b7686d1f661fbcfd7f58a178e41391cdd",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 사이다 특가로 저렴하게 만나보세요\"",
+   "desc": "홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인 판매한다. 또 오는 23일 단 하루, '홈플식탁 닭강정 3종'을 마이홈플러스...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=128942",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "667bc89bc5820eea2a864493e5dba172a335106e",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, '물가 폭등' 과일∙채소 초특가",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=307278",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "b4eeebfa5f883dddf724f3a080bb4a2a73a38b67",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "장바구니 부담 잡는다…홈플러스·이마트 등 먹거리 할인",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=284988",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "97c4487fb6274316ea3ce16d4b554c5cd930dd8f",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, '금값 사과' 등 슈퍼세일 마지막 주 과일∙채소 특가 선봬",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "http://www.asiaa.co.kr/news/articleView.html?idxno=163863",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "세일",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "f50a3394a133aff9cc3d50be52ae4af94f174bd8",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 “금값된 사과, 저렴하게 만나보세요”",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 ‘환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)’는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "https://www.dailian.co.kr/news/view/1341237/?sc=Naver",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "6089d24dc221becf7dadc42b6aec7a8579945377",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 물가안정 프로젝트∙멤버특가 위크 행사 전개",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 ‘환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)’는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202403201158372397204ead0791_12",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "b798791d86fa9b5bc0c4a94f479eed8fed8b467a",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 물가 폭등한 과일∙채소 가격 인하 집중...사과∙배 초특가 ...",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "http://www.startuptoday.co.kr/news/articleView.html?idxno=184505",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "803144a5d44c8dbb95807b8509cfe9be52316466",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 저렴하게 만나보세요\"",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=649517",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "e7cd7ac272641d5cfd9f4d585e6b5946b2b6a8ff",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 물가 폭등한 과일∙채소 가격 인하 집중...사과∙배 초특가 ...",
+   "desc": "오직 홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=639737",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "a3b7577cda2ba61092ce181e036e083da50e1359",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 저렴하게 만나보세요\"",
+   "desc": "단독상품인 '환공어묵 명품 부산 어묵 꼬치·물떡꼬치(10입)는 멤버십 회원을 대상으로 3000원 할인한 가격에 판매한다. 23일 하루 동안 더 두툼해진 100% 닭다리 살에 꾸덕하고 맛있는 특제양념으로 한층...",
+   "url": "http://www.fnnews.com/news/202403201109147721",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "390f6402c6a74beb2f8c0621417043855ab96a48",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 저렴하게 만나보세요\"",
+   "desc": "짜짜로니, 왕뚜껑, 김치라면, 스낵면 등 '봉지라면 멀티팩 10여 종'은 2500원에 판매한다.홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원...",
+   "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=702192",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "e5150c500a55cb4d428087c04edb3de30d5131aa",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[오늘의 유통가] 롯데월드타워, '2024 어스아워' 동참 外",
+   "desc": "오직 홈플러스 단독 상품인 '환공어묵 명품 부산 어묵꼬치·물떡꼬치'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 특히 23일 단 하루만 '홈플식탁 닭강정 3종'을 마이홈플러스 멤버십 회원...",
+   "url": "https://dealsite.co.kr/articles/119778",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "f8c6c6e6f2dfe57d5105cf2e2de8ed863f220699",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "\"금사과도 저렴하게\" 홈플러스, 과일·채소 할인 행사",
+   "desc": "마이홈플러스 멤버십 회원은 홈플러스 단독 상품인 '환공어묵 명품 부산 어묵꼬치·물떡꼬치'과 '홈플식탁 닭강정 3종' 제품 할인 혜택도 얻을 수 있다. '인썸 헤어 드라이어'는 70% 할인 판매하며, LG전자 올인원...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=584175",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "3e29be56d55536732ae79bc18d16d7dcb7d7a6d1",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 금값된 사과 저렴하게 선봬",
+   "desc": "홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판매한다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에...",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=619854",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "12d722a72362f73ecf88a53707bd9affb4fee894",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스, 金사과 '사이다 특가' 판매…과일·채소 할인 행사",
+   "desc": "이밖에 딸기, 참외, 토마토, 오렌지 등 과일과 '봉지라면 멀티팩 10여 종', 홈플러스 단독 상품인 '환공어묵 명품 부산 어묵꼬치·물떡꼬치', '홈플식탁 닭강정 3종'을 할인 판매한다. 가전에선 '인썸 헤어드라이어'를...",
+   "url": "https://www.news1.kr/articles/5356172",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "b68c87c90486800436007e681fa8de28ca94ade2",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 저렴하게 만나보세요\"",
+   "desc": "홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치·물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 할인 판매한다. 또한 23일 단 하루, 더 두툼해진 100% 닭다리살에 꾸덕하고 맛있는...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=56855",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "e9aeccafc5d24fd8f2749991d4dd8a3f3ed1bbdd",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "\"사과 개당 2200원\"…홈플러스도 '애플레이션' 잡기 나선다",
+   "desc": "홈플러스에서만 구매할 수 있는 단독 상품인 '환공어묵 명품 부산 어묵꼬치·물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 이달 23일에는 '홈플식탁 닭강정 3종'을 마이홈플러스...",
+   "url": "https://view.asiae.co.kr/article/2024032008203018812",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "1e91136291a5a03e2e521ba9512cff869646e1a7",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "홈플러스 \"금값된 사과, 저렴하게 만나보세요\"",
+   "desc": "홈플러스에서만 구매할 수 있는 단독 상품 '환공어묵 명품 부산 어묵꼬치/물떡꼬치(10입)'는 마이홈플러스 멤버십 회원 대상으로 3000원 할인해 4990원에 판다. 또한 23일 더 두툼해진 100% 닭다리살에 꾸덕하고...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=534667",
+   "published": "2024-03-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "원 할인"
+   ],
+   "products": [
+    "어묵꼬치"
+   ]
+  },
+  {
+   "id": "619157a5a599febbfb997987b217a08e737abcbc",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "생활떡볶이, 스타필드서 팝업스토어 연다",
+   "desc": "특별히 80년 전통 환공어묵 베스트셀러 3종인 상천어묵, 수제비어묵, 중보어묵이 150g 이상 들어있다. 이는 '어묵까지 맛있는 생활떡볶이' 라는 슬로건답게 타사 밀키트의 어묵 중량이 평균 83g인 것을 감안하면 어묵 중량...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=532368",
+   "published": "2024-03-11",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "6efb548f7a4c7fb459ab707a0daf20275142fac7",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[생활경제 이슈] K2, 조인성과 함께한 2024 SS 아웃도어 화보 공개 外",
+   "desc": "특별히 80년 전통 환공어묵 베스트 셀러 3종인 상천어묵, 수제비어묵, 중보어묵이 150g 이상 들어있다. 이는 ‘어묵까지 맛있는 생활떡볶이’ 라는 슬로건답게, 타사 밀키트의 어묵 중량이 평균 83g인 것을 감안하면 어묵...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202403111956132627204ead0791_12",
+   "published": "2024-03-11",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "f547700d9c408aecfce40246c56020c84fcc0c39",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "생활떡볶이, 스타필드서 팝업 스토어 진행 '색다른 경험' 초점",
+   "desc": "환공어묵 베스트 셀러 3종인 상천어묵, 수제비어묵, 중보어묵이 150g 을 넣은 게 특징으로, '어묵파' 떡볶이 애호가들에게 큰 인기를 끌고 있고 있다는 게 생활맥주 관계자의 설명이다. 생활떡볶이의 떡은 국내 최초로...",
+   "url": "https://www.sportschosun.com/ext/2024-03-11/202403110100079460009751",
+   "published": "2024-03-11",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "762fbec2f1b0defd78f168cae24f5ceb1cbad721",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "생활맥주의 '생활떡볶이' 인기몰이 스타필드서 팝업 스토어 오픈",
+   "desc": "생활맥주 측은 \"특별히 80년 전통 환공어묵 베스트 셀러 3종인 상천어묵, 수제비어묵, 중보어묵이 150g 이상 들어있다\"며\"이는 '어묵까지 맛있는 생활떡볶이’'라는 슬로건에 맞췄다. 타사 밀키트 어묵 중량이 평균 83g인...",
+   "url": "http://www.joynews24.com/view/1695854",
+   "published": "2024-03-11",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  },
+  {
+   "id": "0729919d25707225ed4ed91ccbc3dff5ee216991",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "생활맥주 '생활떡볶이' 스타필드 팝업 스토어 오픈",
+   "desc": "80년 전통 환공어묵 베스트 셀러 3종인 상천어묵, 수제비어묵, 중보어묵이 150g 이상 들어있다. '어묵까지 맛있는 생활떡볶이' 라는 슬로건으로 타사 밀키트의 어묵 중량이 평균 83g인 것을 감안하면 어묵 중량 비율이...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=511752&class=17&grp=",
+   "published": "2024-03-11",
+   "firstSeen": "2026-12-03",
+   "date": "2024-03-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [],
+   "products": [
+    "떡볶이"
+   ]
+  }
+ ]
+}

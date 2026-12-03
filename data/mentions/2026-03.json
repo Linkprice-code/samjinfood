@@ -209,6 +209,308 @@
    "extra": {
     "blog": "3855838님의 블로그"
    }
+  },
+  {
+   "id": "b7027e61e4a7a3a6134bc576b305276015220248",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산진구·부산상의, 첫 합동 채용박람회 개최... 총 287명 채용",
+   "desc": "이번 박람회에는 구직자 500여 명이 참여했으며 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 58개 기업이 현장 면접을 진행했다. 제조·사무·생산 등 분야에서...",
+   "url": "http://www.breaknews.com/1195780",
+   "published": "2026-03-27",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3a3820ca64fc449b0843b5b6958a07ac1ad457e2",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "[부산 브리핑 모음(3월27일)] 부산도시공사, 부산시에 배당금 127억 원 지...",
+   "desc": "이번 박람회에는 구직자 500여 명이 참여한 가운데 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 제조·서비스 분야 58개 기업이 현장면접을 실시했다. 전체 채용 규모는 287명 수준으로 직업전문학교 수료생과 일반...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202603262137505830882",
+   "published": "2026-03-27",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "dc9651bf485b72070bebd1f5c53d45aa1d45fb35",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상의·진구 '제1회 합동 채용박람회' 개최",
+   "desc": "이번 박람회에는 구직자 500여명이 참여한 가운데 씨넷, 화인, 한국마린산업, 효성어묵 등 제조·서비스 분야 58개 기업이 현장면접을 했다. 전체 채용 규모는 287명 수준으로 직업전문학교 수료생과 일반 구직자를...",
+   "url": "http://www.fnnews.com/news/202603261844075000",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9986ec6730e5a9d58001a7dd7f6d6ceffaf08f68",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산진구·부산상의 채용박람회 개최...구직자 500명 참여",
+   "desc": "◆ 58개 우수 기업 현장 면접...실질적 채용 연결 주력 이번 박람회에는 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 지역 대표 제조·서비스 기업 58개사가 참여해 현장에서 직접 면접을 실시했다. 전체 채용 규모는...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20260326010009133",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1f6a560984a8a20aa03ae1ae753b22d149073487",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상의·부산진구 합동 채용박람회에 구직자 500명 참여",
+   "desc": "박람회에는 씨넷, 화인, 한국마린산업, 효성어묵 등 제조·서비스 분야 58개 기업이 참여했으며, 총 287명 채용을 목표로 면접이 진행됐다. 주최 측은 직업전문학교 수료생과 일반 구직자를 대상으로 사전 매칭을 실시해...",
+   "url": "https://www.nocutnews.co.kr/news/6491894?utm_source=naver&utm_medium=article&utm_campaign=20260326053041",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ca6582291ea1461092057280bc2e0dd68eedc5c4",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상의, 부산진구와 합동 채용박람회 개최",
+   "desc": "구직자 500여 명이 참가한 이번 박람회에는 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 제조·서비스 분야 58개 기업이 현장 면접에 나섰다. 전체 채용규모는 287명이며, 직업전문학교 수료생과 일반 구직자를 사전...",
+   "url": "https://biz.heraldcorp.com/article/10703572?ref=naver",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "cca1aa81e5db63c7eccb1241afbf9fa3af24a914",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상의·부산진구 합동 채용박람회 성황…500명 몰려 287명 채용 기대",
+   "desc": "이번 박람회에는 구직자 500여 명이 참여한 가운데 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 제조·서비스 분야 58개 기업이 현장 면접을 진행했다. 채용 규모는 총 287명 수준으로, 직업전문학교 수료생과 일반...",
+   "url": "https://www.cnbnews.com/news/article.html?no=785972",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3024fa83582ff4403e2be0e95079c981c7486f76",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산진구-부산상의, 제1회 합동 채용박람회 개최",
+   "desc": "부산상의에 따르면 이번 박람회에는 구직자 500여 명이 참여한 가운데 ㈜씨넷, ㈜화인, ㈜한국마린산업, ㈜효성어묵 등 제조·서비스 분야 58개 기업이 현장 면접을 실시했다. 채용 규모는 287명 수준으로 직업전문학교...",
+   "url": "https://www.news1.kr/local/busan-gyeongnam/6115204",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "726ff354cdb2c58f9d0a85a750ca5d1d0ab666c2",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상공회의소, 부산진구와 합동 채용박람회",
+   "desc": "박람회에는 (주)씨넷, (주)화인, (주)한국마린산업, (주)효성어묵 등 제조·서비스 분야 58개 기업이 참여해 사전 매칭을 거쳐 구직자 500여 명의 현장면접을 실시했다. 전체 채용 규모는 287명 수준이다. 부산고용센터...",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026032611483145436",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "85fe91bb8395a78101b9dba37f5d9d67308876f2",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "제1회 부산진구·부산상의 합동 채용박람회",
+   "desc": "이번 박람회에는 구직자 500여명이 참여한 가운데 씨넷, 화인, 한국마린산업, 효성어묵 등 제조·서비스 분야 58개 기업이 현장면접을 했다. 전체 채용 규모는 287명 수준으로 직업전문학교 수료생과 일반 구직자를 대상으로...",
+   "url": "http://www.fnnews.com/news/202603261459366713",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "31be8ce4eebd73125e62f7b61f1f44641483d97f",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "부산상의·진구, '채용박람회'…58개 기업이 287명 뽑는다",
+   "desc": "이번 박람회에는 씨넷, 화인, 한국마린산업, 효성어묵 등 제조·서비스 분야 58개 기업이 참여해 현장면접을 진행했다. 구직자 500여명이 행사장을 찾았다. 채용 규모는 287명 수준이다. 주최 측은 직업전문학교 수료생과...",
+   "url": "https://www.newsis.com/view/NISX20260326_0003565401",
+   "published": "2026-03-26",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ea4562120f78bf2ff073df7fcabbd79d69d2243c",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "[2026 대한민국 NO.1 식품대상] 대한민국 대표 어묵 브랜드, 대림선 어묵",
+   "desc": "대림선 어묵이 ‘2026 대한민국 NO.1 식품대상’ 어묵 부문을 수상했다. 사조대림의 ‘대림선 어묵’은 대한민국 대표 어묵으로서 1989년 출시 이후 30년이 넘는 시간 동안 소비자들의 식탁을 지켜온 브랜드다. ‘鮮(선)...",
+   "url": "https://magazine.hankyung.com/business/article/202603239306b",
+   "published": "2026-03-24",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6b1269c3b973f586448b55578a8687cec6f96c98",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "팜스토리·우진비앤지 동반 상승… 가축 방역 및 사료 수요 증대 기대",
+   "desc": "종합 식품 기업인 사조오양과 석회석 제품을 통해 방역 소독 사업을 하는 태경비케이 역시 장중 하방 압력을 받고 있다. 어묵 등 수산 가공식품을 생산하는 CJ씨푸드와 사료 사업을 병행하는 우성도 하락 흐름을 나타내고...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=441181",
+   "published": "2026-03-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6966fc3740df1749f61cc3cc69fb78991a7d7433",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[단독] 국세청, 민생침해 검증 기조 속 사조대림 '고강도' 세무조사 - ①",
+   "desc": "사조대림은 참치와 어묵, 만두 등 가공식품을 생산하는 업체로, 국세청이 꼽은 먹거리 물가 점검 대상에... 사조산업은 사조시스템즈(29.94%), 주진우 회장(14.24%), 주지홍 부회장(6.91%), 사조오양(3.98%), 사조랜더텍(3.01%)이...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=27482",
+   "published": "2026-03-30",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "2d9f2b8ec26d3725643b71f1f59b2c3998f8f41a",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "세계가 반한 'K-김·참치'… 사조씨푸드, 북미·유럽 시장 영토 확장 가...",
+   "desc": "CJ씨푸드는 김과 어묵 등 주요 품목의 해외 수출 실적 개선에 힘입어 2.07% 올랐다. 신라에스지는 수산물 가공... 사조오양은 가공식품 부문의 안정적인 매출 흐름을 바탕으로 1.33% 상승 마감했다. 한성기업 또한 제품...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=438871",
+   "published": "2026-03-22",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "수출"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "3e0973fa1ab00cbed5e1f53bafc240ab96a04589",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "삼호물산, 창립 50주년 기념식 개최",
+   "desc": "또한 삼호어묵을 개발, 판매에 들어가면서 수산업계의 중견기업으로 자리잡게 됐으며 이후에는 국내에 에스비식품, 대경식품을 운영하고 미국 시애틀에서 연육사업 법인인 'SAMHO AMERICA INC', 태국에서 어육가공품을...",
+   "url": "http://www.aflnews.co.kr/news/articleView.html?idxno=316422",
+   "published": "2026-03-13",
+   "firstSeen": "2026-12-03",
+   "date": "2026-03-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
   }
  ]
 }

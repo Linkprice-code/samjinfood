@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "id": "c5f7253f4852b73aee3963c4eb93935c83cbeae4",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "'생방송투데이-맛의승부사' 가평 잣닭강정, 전국구 히트!…'소문의 맛집...",
+   "desc": "멸치회무침과 멸치찌개 외에도 수육, 제주돼지떡갈비, 부산미도어묵탕, 타코와사비 등을 판매한다. SBS 생활정보 프로그램 '생방송투데이'는 평일 저녁 6시 55분에 방송된다.[톱스타뉴스=]",
+   "url": "http://www.topstarnews.net/news/articleView.html?idxno=14679368",
+   "published": "2022-03-22",
+   "firstSeen": "2026-12-03",
+   "date": "2022-03-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  },
+  {
+   "id": "da1ff4c74d6f4df70fa89abe1d36d5f81793546d",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[더벨]사조동아원, '재무개선 일단락' 계열사 시너지 키운다",
+   "desc": "사조동아원은 어묵(사조대림)과 맛살(사조오양)에 필요한 원재료를 공급하는 형태로 식품계열사 간에 협업체계를 구축하고 있다. 사조동아원의 사업부문은 크게 제분부문과 생물자원부문으로 나뉜다. 제분부문은...",
+   "url": "http://www.thebell.co.kr/front/free/contents/news/article_view.asp?key=202203161330032120108437",
+   "published": "2022-03-17",
+   "firstSeen": "2026-12-03",
+   "date": "2022-03-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "db238e3a85aab4512e061d71fb44058b479aa57d",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[팩트폭격] 수산주, 러시아 명태 공급 불안에 깊어지는 고심…“초단기...",
+   "desc": "이중 명태를 주요 매출 품목으로 기재한 곳은 한성기업, 신라교역, 사조대림, 사조오양 등 4종목이다.... 사태가 장기화할 경우 어묵 생산ㆍ유통업체도 큰 타격을 입을 수 있다고 봤다. 명태는 어묵의 주원료다. 공급이...",
+   "url": "https://www.etoday.co.kr/news/view/2111922",
+   "published": "2022-03-08",
+   "firstSeen": "2026-12-03",
+   "date": "2022-03-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

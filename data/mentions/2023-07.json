@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "id": "a17a2b2671da1d767f883593dc39ce02cb437c0b",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "식품 상장기업 기업평판 우수기업 2023년 7월 발표",
+   "desc": "CJ씨푸드 ( 대표 김정웅, 박태준 ) 브랜드는 1985년 삼호어묵을 출시하면서 내수식품사업을 시작. 주요 사업... 신라교역, 사조오양, 체리부로, 케이씨피드, 동우팜투테이블, 윙입푸이다. 한국기업평판협회는 우수한...",
+   "url": "http://www.wsobi.com/news/articleView.html?idxno=207733",
+   "published": "2023-07-19",
+   "firstSeen": "2026-12-03",
+   "date": "2023-07-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "47bc34217d76c6a8658e73f4aa069ce0b3a12870",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "행동주의펀드·소액주주 견제? 사조그룹 '수상한' 자사주 매입",
+   "desc": "지난해 계열사 사조오양 주주총회에서 행동주의펀드와 주주연대에 의해 감사 선임이 무산된 바 있기... 사조대림은 어묵과 유지류 등을 제조하는 업체다. 작년 기준으로 매출액 2조188억원, 영업이익 977억원을 올린...",
+   "url": "http://www.dailyimpact.co.kr/news/articleView.html?idxno=100665",
+   "published": "2023-07-18",
+   "firstSeen": "2026-12-03",
+   "date": "2023-07-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "fe7fd2cfe2e79543c5d748bf65c4b0836b37d109",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "사조 3세 주지홍, 사조대림 14만주 매입… 오너家 지배력 강화",
+   "desc": "84%↑ 사조그룹, 사조산업·사조오양서 소액주주와 마찰 전문가 “소각 아닌 오너가에 매각… 지배력 강화... 사조대림은 어묵과 유지류 등을 제조하는 업체로, 지난해 연결 기준 매출액 2조188억원, 영업이익 977억원을...",
+   "url": "https://biz.chosun.com/distribution/food/2023/07/17/35XH4LTVJ5DL3AZFTBP7OWZVFM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2023-07-17",
+   "firstSeen": "2026-12-03",
+   "date": "2023-07-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "items": [
+  {
+   "id": "9d2dc8d1e977d7c59bb5a8bf02f18144a2b07e8d",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "국토장관 \"비싼거 아닌가\" 성심당 임대료 논란 '진실게임' 되나...코레일...",
+   "desc": "코레일유통 관계자는 \"삼진어묵은 2016년부터 2017년까지 총 5회에 걸친 부산역 공모입찰에 4회 참여했고 마지막 5회차 공모시 삼진어묵과 환공어묵 등 2개 업체가 경쟁해 환공어묵이 최종 선정된 것\"이라면서 \"선정 당시...",
+   "url": "https://www.newspim.com/news/view/20240618000975",
+   "published": "2024-06-23",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [
+    "논란"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f784e091f29b212c19b24db0f4891973c4659bda",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "성심당 코레일 월세 4억 원의 비밀.",
+   "desc": "입찰 경쟁 끝에 환공어묵이 들어왔는데 13억 원 매출에 26% 수수료로 계약했다. 월세 3억4000만 원 정도다. (성심당만 억울한 게 아니다.) 삼진어묵도 웬만하면 남고 싶었을 텐데 간을 보다가 밀려났다. (삼진어묵은 5차...",
+   "url": "https://slownews.kr/110519",
+   "published": "2024-06-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "3919c8c1c8cc7b64d5c4000263ddc5ee45b3d24c",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "사조그룹, 냉동김밥·푸디스트 업고 목표 매출 6조에 성큼",
+   "desc": "사조CPK가 지분 68.16%, 또 다른 계열사인 사조오양이 지분 31.7%를 인수했다. 푸디스트는 지난 1995년... CI 사조그룹은 푸디스트 인수로 제조에서 유통에 이르는 식품 밸류체인을 구축하게 됐다. 사조CPK가 햄, 어묵, 식용유...",
+   "url": "http://www.metroseoul.co.kr/article/20240630500240",
+   "published": "2024-06-30",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "8f077b5de66bf93aa8c787742fef50b85b034be8",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[더벨]사조대림, '푸디스트 인수' 자회사 앞세운 까닭은",
+   "desc": "사조대림은 광천김, 맛살, 어묵 등 제조·판매업을 하며 사조오양과 사조씨피케이를 비롯해 사조원, 사조농산, 삼아벤처 등을 종속회사로 두고 있다. 다만 이번 딜에서는 사조대림이 직접 푸디스트를 인수하지 않고...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202406251047328520106833",
+   "published": "2024-06-27",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d34ae838a3faec02def78469af06360870a50499",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "M&A로 몸집 불리는 사조, 승계 준비하나",
+   "desc": "26일 식품업계에 따르면 사조그룹은 지난 24일 계열사 사조오양(006090)과 사조CPK를 통해 식자재... 햄, 어묵, 식용유 등은 김밥 등 가공식품의 주재료로 수출 시장 확대에 따른 동반 매출 상승 시너지도 가능하다\"고...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=658676",
+   "published": "2024-06-26",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "수출"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b07b5cb3915ca8ff1c5482c4069579b4ebb88b0b",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "\"식품 소재 이어 식자재까지\" 몸집 부풀리는 사조, 승부사 누구",
+   "desc": "사조그룹은 식용유전문회사 해표(현 사조해표)를 시작으로, 어묵 업체 대림수산(현 사조대림), 맛살과 젓갈류 업체 오양수산(현 사조오양), 남부햄(현 사조남부햄), 닭고기 업체(현 사조인티그레이션) 등을 인수했다....",
+   "url": "http://www.fntimes.com/html/view.php?ud=2024062516390567076febc6baa6_18",
+   "published": "2024-06-25",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4ef3f79eb9450398ba48505c2a4552613b17b4d4",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "식품 상장기업 기업평판 우수기업 2024년 6월 발표",
+   "desc": "CJ씨푸드 ( 대표 박태준 ) 브랜드는 어묵, 김, 생선구이, 유부 등의 수산가공식품 사업을 영위하고 있다. 간편... 신라교역, 사조오양, 한국맥널티, 한탑, 해태제과식품, 우리손에프앤지, 체리부로, 보락, 엠에스씨, 푸드웰...",
+   "url": "http://www.wsobi.com/news/articleView.html?idxno=244496",
+   "published": "2024-06-20",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "cf2fa3d00c63332fc61ddfbfa579d3882186c73e",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "사조대림 주가 방긋...'종합어묵탕' 2종 인기몰이",
+   "desc": "사조산업 사조씨푸드 사조오양 CJ씨푸드 동원수산 신라에스지 신라교역 한성기업도 상승했다. 이번 신제품은 8가지 풍성한 어묵탕과 알찬 종합어묵탕 2종으로 구성된다. 신제품은 '8가지 풍성한 어묵탕'과 '알찬...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=271492",
+   "published": "2024-06-15",
+   "firstSeen": "2026-12-03",
+   "date": "2024-06-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": [
+    "어묵탕"
+   ]
+  }
+ ]
+}

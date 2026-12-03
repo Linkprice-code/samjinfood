@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "id": "0f3a25557816bbce6ddc381ef4ed292718051c3e",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "부산을 걷다, 부산을 맛보다",
+   "desc": "미도 어묵에서 ‘어묵 우동’을 먹었다. 우동 면 대신에 가늘게 채 썬 어묵이 한가득 들어 있었다. 진선혜(54) 부산시 문화해설사가 알려준 비빔당면 원조집을 찾아갔다. 다른 이름은 없었다. 간판에도 ‘원조비빔당면’...",
+   "url": "https://www.joongang.co.kr/article/25185477",
+   "published": "2023-08-18",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "739f2227bf568fc070c39ae33a1a3341d0fdb08f",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "밀면·비빔당면, 이 곳서 시작됐다…파란만장 피란살이 부산의 맛",
+   "desc": "미도 어묵에서 ‘어묵 우동’을 먹었다. 우동 면 대신에 가늘게 채 썬 어묵이 한가득 들어 있었다. 진선혜(54) 부산시 문화해설사가 알려준 비빔당면 원조집을 찾아갔다. 다른 이름은 없었다. 간판에도 ‘원조비빔당면’...",
+   "url": "https://www.joongang.co.kr/article/25185270",
+   "published": "2023-08-17",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c9a412514b52146d7c7b07ce71cab59cd7bed025",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "日 오염수 방류에…후쿠시마 테마주도 경고등",
+   "desc": "수산업 관련주인 사조씨푸드(014710)(6.02%), CJ씨푸드(011150)(4.29%), 사조오양(006090)(1.89%)도 상승세를 보였다.... 오염수가 방류되면 어묵, 맛살, 통조림 건어류 등 대체재인 수산물 가공식품을 찾을 것이란 전망에...",
+   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01170966635710600",
+   "published": "2023-08-24",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "1cfde1aac7ae63de99af0710f73db604c7720bb5",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "후쿠시마 오염처리수 방류 앞두고 ‘오염수 테마주’ 사조씨푸드·CJ씨...",
+   "desc": "85%) 오른 5480원에, 어묵·김 등을 생산·판매하는 식품사업을 영위하는 CJ씨푸드 주가는 전일 대비 325원(9.3%) 오른 3820원에 거래되고 있다. 이 밖에 사조산업(1.87%), 사조오양(1.53%), 신라에스지(1.5%) 등 다른 수산물...",
+   "url": "https://www.mk.co.kr/article/10813304",
+   "published": "2023-08-23",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "ed930ddff3af1194f34dd88eac8ace2a7892ef71",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "사조오양, 주가 강세…후쿠시마 처리수 방류 결정에 촉각",
+   "desc": "사조오양을 비롯한 수산가공업체들은 방류가 진행된다고 하더라도 어묵과 맛살, 통조림 건어류 등으로 대체할 능력이 있기 때문에 당장 영향을 받지 않는 경우가 대부분이다. 이에 대체재를 찾는 관점으로 투자자들이...",
+   "url": "http://www.thebigdata.co.kr/view.php?ud=202308230550046717cd1e7f0bdf_23",
+   "published": "2023-08-23",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "698f9be119842d3e8d4e76065b3d07cee7910254",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "日 오염수 방류에 소금株 들썩",
+   "desc": "통해 어묵, 맛살, 통조림 등으로 대체할 수 있기 때문으로 분석된다. 이날 CJ씨푸드 주가는 전 거래일 대비 9.91% 상승한 3495원에 거래를 마쳤다. 사조씨푸드(11.11%), 동원수산(8.74%) , 사조오양(4.69%), 동원산업(3.94%) 등도...",
+   "url": "https://www.mk.co.kr/article/10812919",
+   "published": "2023-08-22",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "408b90b9c15304c37716c7dba04c90d4dabd6978",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "日 오염수 방류에 샘표·대상 등 소금 관련주 급등",
+   "desc": "비축분으로 어묵, 맛살, 통조림 등으로 대체할 수 있기 때문으로 분석된다. 이날 CJ씨푸드는 전일 대비 9.91% 상승한 3495원에 거래를 마쳤다. 사조씨푸드(11.11%), 동원수산(8.74%) , 사조오양(4.69%), 동원산업(3.94%) 등도...",
+   "url": "https://www.mk.co.kr/article/10812865",
+   "published": "2023-08-22",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "25aef62ff64e9293724678a322085727e0b5035e",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "日 오염처리수 방류 코앞…\"대체재 어디\" 수산물·육계株 강세",
+   "desc": "같은 시각 사조씨푸드(25.45%), 동원수산(19.89%), 사조오양(10.99%), 신라에스지(9.89%), 한성기업(7.84%), 동원산업... CJ씨푸드 IR 담당자는 \"방류가 진행된다고 하더라도 비축분이 있는 가공업체들은 어묵과 맛살, 통조림...",
+   "url": "https://www.hankyung.com/finance/article/2023082293226",
+   "published": "2023-08-22",
+   "firstSeen": "2026-12-03",
+   "date": "2023-08-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  }
+ ]
+}

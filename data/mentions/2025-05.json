@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "id": "c5640b0f0792d7881a8aed85522e043e3ba65135",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "한동훈, 오늘 부산 부평시장서 '당심' 결집…국힘 최종 후보, 내일 결정",
+   "desc": "한 후보는 밀꽃, 효성어묵, 꽃분이네 등 시장 내 점포들을 방문하고, 상인들과 인사를 나누며 당심과 민심을 동시에 겨냥한 메시지를 전할 것으로 보인다. 앞서 한 후보는 1일 대구시당 간담회에서 \"제가 국민의힘 대통령...",
+   "url": "https://www.nocutnews.co.kr/news/6333858?utm_source=naver&utm_medium=article&utm_campaign=20250502102332",
+   "published": "2025-05-02",
+   "firstSeen": "2026-12-03",
+   "date": "2025-05-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "e068c64d5f14ce5b4591d259a506572e60bae954",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "“절대 강자는 없다”...사조대림, 어묵 시장 1위 자리 성큼",
+   "desc": "맛살류에서도 사조대림(사조오양 포함) 점유율이 전체 시장의 52.2%를 기록했다. 사조대림 관계자는 \"부산어묵 같은 경우 라인업이 많은 데다 지속적으로 신제품을 출시하고 고급 어묵이나 쌀 어묵 등 프리미엄 어묵...",
+   "url": "https://www.etoday.co.kr/news/view/2452242",
+   "published": "2025-05-21",
+   "firstSeen": "2026-12-03",
+   "date": "2025-05-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "부산어묵"
+   ]
+  },
+  {
+   "id": "0d28d989b1b4d24bb795429bc3884b40c7a969c3",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[대기업집단 새얼굴/사조] 주지홍 부회장 M&A 주도로 몸집 키워...순환출...",
+   "desc": "상장사는 원양어업과 식육가공업을 영위하는 사조산업(대표 주진우·김치곤)과 어묵으로 잘 알려진 사조대림(대표 김상훈), 맛살로 잘 알려진 사조오양(박정훈·최동재), 사조씨푸드(대표 김치곤)와 사조동아원(대표...",
+   "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=731864",
+   "published": "2025-05-12",
+   "firstSeen": "2026-12-03",
+   "date": "2025-05-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "bd5938651e1a46016ad6b3c4d2862826b12bc059",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "“절대 강자는 없다”...사조대림, 어묵 시장 1위 자리 성큼",
+   "desc": "이투데이=배근미 기자 | CJ제일제당 '삼호어묵', 국내 어육가공품 전통강자 사조대림, 위협적인 신제품ㆍ프리미엄 제품 공세 CJ제일제당(삼호어묵)과 사조대림, 삼진어묵 등으로 대표되는 국내 어육가공품(어묵 등)...",
+   "url": "https://www.etoday.co.kr/news/view/2452242",
+   "published": "2025-05-21",
+   "firstSeen": "2026-12-03",
+   "date": "2025-05-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "705693f6025d1822320b294938f26691d54eb750",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "이마트24, 사이다·어묵·컵라면 등 인기상품 1+1 행사 진행",
+   "desc": "5월 2주차에는 '칠성사이다500㎖'와 '순얼음800g', '삼호 오뎅 한그릇' 2종 등 총 10종을 대상으로 1+1 증정 행사를 진행한다. 행사 대상 상품을 카카오페이머니로 결제 시 50% 페이백 혜택을 계정당 6000원 한도 내에서...",
+   "url": "https://www.news1.kr/industry/distribution/5775961",
+   "published": "2025-05-08",
+   "firstSeen": "2026-12-03",
+   "date": "2025-05-08",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "1+1",
+    "증정",
+    "%"
+   ],
+   "products": [
+    "오뎅"
+   ]
+  }
+ ]
+}

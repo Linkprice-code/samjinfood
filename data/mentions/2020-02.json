@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": "f042a24cffde8530112696345c200338ed3466a7",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "코로나19 확산, 식품주 희비…서울식품 웃고, 사조오양 울고",
+   "desc": "CJ씨푸드는 주요 사업 내용은 어묵, 맛살, 햄, 김 등을 생산판매하는 식품사업이 중심이다. 반면 24일 급등세를 나타낸 우양(-7.37%), 신라에스지(-8.85%%) 마니커에프앤지(-7.41%), 사조오양(-8.96%) 등은 급락하고 있다....",
+   "url": "http://www.g-enews.com/ko-kr/news/article/news_all/202002250931103201c642673384_1/article.html",
+   "published": "2020-02-25",
+   "firstSeen": "2026-12-03",
+   "date": "2020-02-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "7bf6181a70752ba1f7665a02432559919bd052ad",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "코로나테마주 교체?...간편식품 '급등' 마스크 '급락'",
+   "desc": "(011150)·사조오양(006090)이 나란히 상한가로 급등한 가격으로 장을 마쳤다. 빵의 주원료인 냉동 생지를 생산하는 서울식품은 이날 오전 29.76% 급등한 218원으로 상한가에 진입했다. 어묵·맛살·김 등을 생산하는...",
+   "url": "https://www.sedaily.com/NewsView/1YZ1R17RZP",
+   "published": "2020-02-24",
+   "firstSeen": "2026-12-03",
+   "date": "2020-02-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "b8e679709b6dbc42c56faf6ac31325cccfabb934",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[주식시장마감] 사조오양·한익스프레스·GH신소재 상한가 도달...오늘 ...",
+   "desc": "사조오양·한익스프레스·GH신소재 상한가 도달...오늘 가장 HOT한 종목은 무엇? 연합뉴스 제공 주식시장이... (주)CJ씨푸드 CJ씨푸드는 식품 제조 전문업체로 어묵, 맛살, 햄, 김, 미역, 면류등을 취급하고 있다. 1976년...",
+   "url": "http://www.ggilbo.com/news/articleView.html?idxno=747949",
+   "published": "2020-02-24",
+   "firstSeen": "2026-12-03",
+   "date": "2020-02-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a955dc0876ced53ee16657a6c7364d55f01b81b5",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[구제역/광우병수혜테마] CJ씨푸드(+22.13%), 신라에스지(+11.76%), 사조오...",
+   "desc": "CJ씨푸드(+22.13%), 신라에스지(+11.76%), 사조오양(+3.76%) 급등...이유는? CJ씨푸드 구제역,광우병 수혜... 특히 상승세가 눈부신 CJ씨푸드는 식품 제조 전문업체로 어묵, 맛살, 햄, 김, 미역, 면류등을 취급하고 있다....",
+   "url": "http://www.ggilbo.com/news/articleView.html?idxno=745645",
+   "published": "2020-02-14",
+   "firstSeen": "2026-12-03",
+   "date": "2020-02-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "afa17c50026ee74a002ce34a276d9ece7b274845",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "사조오양 CJ씨푸드 초반 강세, 조류독감 아프리카돼지열병 우려 부각",
+   "desc": "파주 50마리, 연천 56마리, 철원 20마리, 화천 57마리다. 사조오양은 해산물 및 수산물 가공식품을 생산하는 회사다. CJ씨푸드는 식품 제조회사로 어묵, 맛살, 햄 등을 생산한다. [비즈니스포스트 ]",
+   "url": "http://www.businesspost.co.kr/BP?command=article_view&num=163496",
+   "published": "2020-02-12",
+   "firstSeen": "2026-12-03",
+   "date": "2020-02-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

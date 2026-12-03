@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "id": "7608fed60f12adbfa4578bfaad8ad3c3a46d6320",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "영화의전당, 지방공공기관 지역경제 활성화 최우수상 등[부산소식]",
+   "desc": "특히 ▲심폐소생술 체험 ▲페이스페인팅체험 ▲부산보건대학교 혁신지원 사업단과 함께하는 먹거리 부스 ▲효성어묵 먹거리 부스 등 다채로운 채험 프로그램도 운영된다. 참가 접수는 이날 오전 10시부터 선착순으로...",
+   "url": "https://www.newsis.com/view/NISX20250929_0003348436",
+   "published": "2025-09-29",
+   "firstSeen": "2026-12-03",
+   "date": "2025-09-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "선착순"
+   ],
+   "products": []
+  },
+  {
+   "id": "efc6549cda931e87bcf66bb7d77c8369502b836c",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "[자랑스러운 부산경남 더 자랑스럽게 12] '어묵 1번지' 부산",
+   "desc": "남는 게 없더라도 좋은 재료를 써야 한다는 그 경영 원칙을 지금까지도 지켜오면서,,\"} 전통적인 사각어묵부터 핫바와 꼬치류 등 간편식 어묵을 주력 생산하고 있는 효성어묵입니다. 전국의 전통시장과 대형마트, 급식과...",
+   "url": "https://news.knn.co.kr/news/article/178327",
+   "published": "2025-09-29",
+   "firstSeen": "2026-12-03",
+   "date": "2025-09-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "사각어묵",
+    "핫바"
+   ]
+  },
+  {
+   "id": "b513ddb770f4464442b5562eb0d1332276bdc748",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "효성어묵, 추석선물세트 '어묵선물 세트 1호' 출시 및 사전예약 20% 할인...",
+   "desc": "프리미엄 어묵전문 기업 효성어묵(대표 김민정)이 2025년 추석을 앞두고 '어묵선물 세트'를 새롭게 선보이고 프로모션도 시작했다. 금번 효성어묵 선물세트 1호는 기존 선물세트보다 좋은 가격 접근성과 알찬 구성으로...",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=200248",
+   "published": "2025-09-10",
+   "firstSeen": "2026-12-03",
+   "date": "2025-09-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "어묵 선물세트",
+    "선물세트"
+   ]
+  },
+  {
+   "id": "b4dacde981b4a48661784d19193f434e7e23254c",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "'새주인 1년' 엠에프지코리아, 재반등 언제?",
+   "desc": "자회사였던 환공어묵베이커리(80%)와 커피가맹사업을 담당한 에스앤큐플러스(100%) 지분 전량을 매각하면서 사업을 청산했다. 엠에프지코리아 입장에선 올해 들어 사실상 매드포갈릭만을 운영하게 된 셈이다....",
+   "url": "https://www.topdaily.kr/articles/105534",
+   "published": "2025-09-09",
+   "firstSeen": "2026-12-03",
+   "date": "2025-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "bbb5ca29527a187ec687139df9fb027d25ff757d",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "[Who Is ?] 김상훈 사조대림 대표이사 사장",
+   "desc": "이와 함께 사조씨피케이, 사조오양 등 기존 주력 종속회사들도 꾸준한 매출을 기록하며 그룹 전체의 성장... 어묵·맛살 중심의 냉장식품과 식용유·참치 등 상온식품을 한데 묶어 기업의 외형과 내실을 동시에...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=414096",
+   "published": "2025-09-30",
+   "firstSeen": "2026-12-03",
+   "date": "2025-09-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

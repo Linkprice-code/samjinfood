@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": "f0e327526d9241bcfaf8dcca8a04c7965176eac8",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "임마누엘 인수 1년 '매드포갈릭' 리브랜딩 중 줄줄이 폐점, 왜?",
+   "desc": "박 전 회장은 지난해 10월 엠에프지코리아 자회사였던 환공어묵베이커리의 사내이사로 취임해 눈길을 끌었다. 현재까지도 대표직을 맡고 있다. 엠에프지코리아는 지난해 자회사로 두고 있던 환공어묵베이커리와...",
+   "url": "https://www.bizhankook.com/bk/article/30182",
+   "published": "2025-08-23",
+   "firstSeen": "2026-12-03",
+   "date": "2025-08-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5e9a3bd44998a2c2305a38e94a8905beddaeda29",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "한성기업 주가 포효... '게맛살' 넘어 친환경 수산업 선도한다",
+   "desc": "이제는 전통적인 게맛살, 어묵 등 가공식품을 넘어, 지속가능한 수산업을 선도하는 기업으로 자리잡고 있다.... 사조대림 사조오양이 있다. 한성기업은 앞으로도 전통적인 사업의 경쟁력을 유지하면서, 신제품 개발과...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=369741",
+   "published": "2025-08-20",
+   "firstSeen": "2026-12-03",
+   "date": "2025-08-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "13ac4071092a2d3daa50b601c2c063a2d072d649",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "김밥·냉동김밥 관련주, '덩실덩실' 우양·한성기업·풀무원... '한숨만...",
+   "desc": "CJ씨푸드는 삼호어묵을 출시하며 본격적으로 내수식품사업에 참여하였고, 어묵, 맛살 등을 주로 제조하는 수산물 전문기업이다. CJ제일제당의 영업망을 활용해 대형백화점, 할인점 등에 유통하고 있으며, 캐터링를...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=236867",
+   "published": "2025-08-20",
+   "firstSeen": "2026-12-03",
+   "date": "2025-08-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "f44a0bb15f5de2724a54ff4ead4523f317323ca8",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "[IB토마토]홈플러스 인수설에 CJ '노(NO)'…현실성 따져보니",
+   "desc": "계열사간 시너지를 낼 수 있는 곳은 CJ제일제당과 '삼호어묵' 등을 제조하는 수산물 가공 기업 CJ씨푸드로 한정된다. 다만, 이마저도 온·오프라인 유통 판로를 확보하고 있는 CJ가 홈플러스 매장을 운영해서 얻는...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1271558&inflow=N",
+   "published": "2025-08-12",
+   "firstSeen": "2026-12-03",
+   "date": "2025-08-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9b21b7bba7739e2836f1c758b9b7d522a199b168",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "도입 3년째 고향사랑기부제 ‘무한 변신’…지역사회 안착",
+   "desc": "방식 어묵 제품 개발) △완도 북고마을(가두리·갯벌·노젓기 체험) △해남 태인마을(유기농 특산물 체험)... 영암군도 지난해 모인 12억3,000만원 상당의 기부금을 활용해 소아청소년과 전문의를 채용, 삼호보건지소와...",
+   "url": "http://www.jndn.com/article.php?aid=1754387017414996001",
+   "published": "2025-08-05",
+   "firstSeen": "2026-12-03",
+   "date": "2025-08-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

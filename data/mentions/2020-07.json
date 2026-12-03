@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": "56831cd36be2b639b23f1b5191e0d63e51207159",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "“푹푹찌는 더위… 제철과일로 시원하게 이겨내요”",
+   "desc": "지난주 초복 특선으로 내놓았던 하림삼계탕도 변함없이 ‘두 개 사면 한 개 공짜’에 제공하며, 부산미도 어묵 특판전을 23일까지 실시하는데 최고급 실꼬리돔 살과 신선한 부재료로 만든 13종의 고급 어묵을 만나볼 수...",
+   "url": "http://www.koreatimes.com/article/1320165",
+   "published": "2020-07-21",
+   "firstSeen": "2026-12-03",
+   "date": "2020-07-21",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "fb6d28205482a60e5e630f9830537de9cf77f2bf",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "김기문 홈앤쇼핑 이사회 의장, \"지사내면 부산에 낼 것\"",
+   "desc": "이미 대저토마토, 미도어묵, 삼진어묵, 부산낙곱새, 샤카트 필링젤, 백세모 탈모샴푸 등 부산 기업 상품 및 특산품을 판매하고 있는 중이다. 이날 투자협약으로 부산시는 컨택센터 관련 일자리가 올해 목표인 2만개...",
+   "url": "https://www.nbntv.kr/news/articleView.html?idxno=204028",
+   "published": "2020-07-08",
+   "firstSeen": "2026-12-03",
+   "date": "2020-07-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

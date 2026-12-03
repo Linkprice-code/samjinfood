@@ -518,6 +518,133 @@
    "extra": {
     "blog": "3855838님의 블로그"
    }
+  },
+  {
+   "id": "b568b84c2489cd0e63b89f454d4f671134b66294",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "'넥센타이어배 3쿠션 당구대회' 성료",
+   "desc": "우승팀에는 상금과 함께 넥센타이어 교환권, 미도어묵 세트, 미라클크루즈 왕복 승선권, 빌리니티 개인 큐 등이 부상으로 제공됐다. 이번 대회는 넥센타이어가 메인 후원사로 참여했으며, 빌리니티, 미도어묵...",
+   "url": "https://www.handmk.com/news/articleView.html?idxno=41185",
+   "published": "2026-07-08",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b627c9a586a3d12c8b1c2f4a048f5f0c9997fea5",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "2026 넥센타이어배 전국 3쿠션 당구대회 성료…광주 'Team. 보스' 최종 우...",
+   "desc": "우승팀에는 상금 1,000만 원과 넥센타이어 교환권, 미도어묵 세트, 미라클크루즈 왕복권, 빌리니티 개인 큐가 수여됐다. 준우승팀에는 상금 500만 원과 동일 후원 부상 및 빌리니티 큐가방, 공동 3위에는 상금 200만...",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=90186",
+   "published": "2026-07-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0efeb07eeabab29efb1d94eb320a8b7136e6119a",
+   "brand": "mido",
+   "source": "naver_news",
+   "title": "전국 944팀 참가, 역대급 흥행 기록… ‘2026 넥센타이어배 전국 3쿠션 ...",
+   "desc": "올해 대회는 넥센타이어를 메인 후원사로, 빌리니티(BILLINITY), 미도어묵, 미라클크루즈, 에어부산, 라치나타, 그랜드모먼트 호텔, 센텀비즈니스 호텔 등 다양한 공식 파트너사가 함께하며 단순 경기 대회를 넘어...",
+   "url": "https://www.gosiweek.com/article/1065599906931772",
+   "published": "2026-07-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "020898c9105c85a32b7de43d2a9babb9af25d525",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "\"30초면 완성\"··· 사조대림 '바로먹는 어묵면' 2종 출시",
+   "desc": "한편 사조대림은 올해 갈치어묵과 대림선 사각어묵 3종을 선보인 데 이어, '바로먹는 어묵면'까지 출시하며 소비자의 취향과 라이프스타일을 반영한 어묵 제품 라인업을 지속적으로 확장하고 있다. 사조대림 마케팅...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2447756",
+   "published": "2026-07-10",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "사각어묵"
+   ]
+  },
+  {
+   "id": "2a66dec5a781961f0d846a387da30eca7f9ed2f9",
+   "brand": "daerimsun",
+   "source": "naver_news",
+   "title": "사조대림, 간편식 강화…'바로먹는 어묵면' 2종 선봬",
+   "desc": "사조대림은 올해 갈치어묵과 대림선 사각어묵 3종에 이어 '바로먹는 어묵면'을 선보이며 소비자 취향과 라이프스타일을 반영한 어묵 제품 라인업을 지속 확대하고 있다. 사조대림 마케팅 담당자는 \"앞으로도 변화하는...",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=126726",
+   "published": "2026-07-10",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "사각어묵"
+   ]
+  },
+  {
+   "id": "3baa2885ec6289527cc07f84d5c70839027fe0f5",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "글로벌 입맛 사로잡은 K-수산... 가공식품 수출 비중 역대 최고치 경신",
+   "desc": "이어 김과 어묵 등 K-푸드 수출의 주역인 CJ씨푸드가 상방 압력을 키우며 수산 테마의 상승세를 뒷받침하고... 육가공 및 수산 가공식품 기업인 사조오양을 비롯해 수산물 유통 기업인 동원수산이 하방 압력을 받고 있다....",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=465868",
+   "published": "2026-07-06",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-06",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "수출"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "fe3d62b256c231cbc653d545b0914aa5577f4ed5",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "[더벨][Board Change] CJ씨푸드, 1년8개월만에 대표 교체…이사진에 영업...",
+   "desc": "CJ제일제당 한국생산본부장을, 이우진 사내이사는 식품 한국CFO를 맡고 있다. CJ씨푸드는 어묵과 김을 주력으로 하는 수산가공식품 회사다. '삼호어묵'으로 알려져 있으며, 조미김과 생선구이 간편식도 만든다.",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202607161455595120104324",
+   "published": "2026-07-22",
+   "firstSeen": "2026-12-03",
+   "date": "2026-07-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
   }
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "0182b6aca08b9dfcc80c51d7a7378f159b08a283",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "위기의 사조그룹, 5개 상장사 영업익 25% '뚝'...사조대림, 합병 후 수익...",
+   "desc": "8%나 감소하며 수익성은 악화됐다.사조대림의 주요 사업인 어묵이나 햄 등 냉동식품은 크게 변동이 없는... 사조씨푸드(대표 최창욱)와 사조오양(대표 정태식)도 영업이익이 각 20%씩 크게 줄었다.사조그룹 5개 상장사의...",
+   "url": "http://www.consumernews.co.kr/?mod=news&act=articleView&idxno=535146",
+   "published": "2019-11-27",
+   "firstSeen": "2026-12-03",
+   "date": "2019-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "6766741c2b74b7a9741dfb3eaf75bf29b004711a",
+   "brand": "sajooyang",
+   "source": "naver_news",
+   "title": "어묵 표기 엉망…삼진·CJ·동원 '원산지 표시 미흡'",
+   "desc": "소비자주권시민회의는 어묵 제품 실태 조사 결과를 21일 발표했다. 사조대림 8개, 사조오양 1개, CJ제일제당 5개, 동원F&B 6개, 풀무원 5개, 한성수산식품 2개, 삼진식품 9개 제품이 조사 대상이었다. ▲ 원산지를 '외국산...",
+   "url": "https://www.kpinews.kr/newsView/179545641757411",
+   "published": "2019-11-21",
+   "firstSeen": "2026-12-03",
+   "date": "2019-11-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

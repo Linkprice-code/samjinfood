@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "id": "4b263fab4c1fefed84f3756fd926b53392fa7e4f",
+   "brand": "hyosung",
+   "source": "naver_news",
+   "title": "13회 대한민국마케팅대상…혁신 브랜드·마케팅 리더 한자리에",
+   "desc": "만두, 효성어묵이 포함됐다. 헬스&뷰티 부문에서는 리얼베리어 익스트림 크림, 바이오던스 바이오 콜라겐 리얼 딥마스크, 조선미녀, 풀리오 종아리 마사지기 V3 등 기능성과 지속 가능성을 갖춘 제품들이 선정됐다....",
+   "url": "https://www.hankyung.com/article/2025031934301",
+   "published": "2025-03-19",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5f1033b5bf55197ef70c1f372cd70fff4ced63d5",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[케이스 스터디] TGI 프라이데이스의 침몰 | 패밀리 레스토랑 1세대 ‘T...",
+   "desc": "동시에 환공어묵베이커리, 엠스테이크하우스, 매드와인케이브 같은 브랜드를 보유하고 있다.MFG코리아의 인수 이후 TGIF는 매드포갈릭, 엠스테이크하우스 같은 유사 브랜드와 상승효과를 일으키지 못했다. 반대로...",
+   "url": "https://economychosun.com/site/data/html_dir/2025/03/07/2025030700021.html",
+   "published": "2025-03-17",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4a31cb51924db6bcd3b66934497a3c6ad4160d0d",
+   "brand": "hwangong",
+   "source": "naver_news",
+   "title": "[Why] 패밀리 레스토랑 1세대 ‘TGI 프라이데이스’는 왜 침몰했나",
+   "desc": "동시에 환공어묵베이커리, 엠스테이크하우스, 매드와인케이브 같은 브랜드를 보유하고 있다. MFG코리아의 인수 이후 TGIF는 매드포갈릭, 엠스테이크하우스 같은 유사 브랜드와 상승효과를 일으키지 못했다. 반대로...",
+   "url": "https://biz.chosun.com/distribution/food/2025/03/02/BB2MURITHFDBRMJZSO2ED2N3GY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2025-03-02",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "975c911da7c197aa03a025fb0ba4ded075726cac",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "철원 출신 가수 이승우, 고향 선배 특별 응원 전달 '감동'",
+   "desc": "조강호 회장은 원양명태살을 주원료로 하는 삼호어묵을 출시해 선풍적인 인기를 끈 삼호물산 주식회사의 설립자이다. 조 회장은 최근 방송을 통해 이승우의 감성적인 보컬과 진심이 담긴 무대를 보게 됐다. 그가 2살...",
+   "url": "http://www.kado.net/news/articleView.html?idxno=1302037",
+   "published": "2025-03-31",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-31",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ce6dcff3d55645b2f2c254df909e7c5825feebd4",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "조강호 삼호물산 회장 철원출신 가수 이승우씨 응원",
+   "desc": "조 회장은 원양명태살을 주 원료로 하는 삼호어묵을 출시해 인기를 모은 삼호물산 주식회사의 설립자다. 경북 영천 출신인 조회장은 어린시절 철원으로 이주했으나 현재의 초등학교 격인 인민학교 5학년 때 6·25전쟁이...",
+   "url": "https://www.kwnews.co.kr/page/view/2025033010201136607",
+   "published": "2025-03-30",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-30",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3d8198a16cc3c21baa85ed52e8213b79d8a3c491",
+   "brand": "samho",
+   "source": "naver_news",
+   "title": "CJ씨푸드·사조씨푸드, 작년 김 수출 대박에 매출 '껑충'",
+   "desc": "CJ씨푸드는 1976년 삼호물산으로 설립돼 1985년 국내 최초로 위생·고급 어묵인 '삼호어묵'을 출시하면서 본격적인 내수식품사업에 참여했다. 2012년 우성과 합병하며 김 사업을 시작했고 2023년에는 건해산물...",
+   "url": "https://www.newsis.com/view/NISX20250317_0003102022",
+   "published": "2025-03-18",
+   "firstSeen": "2026-12-03",
+   "date": "2025-03-18",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "수출"
+   ],
+   "promo": [],
+   "products": []
+  }
+ ]
+}
