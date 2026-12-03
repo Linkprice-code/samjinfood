@@ -1,5 +1,354 @@
 [
  {
+  "runAt": "2026-12-03T16:23:10.466+09:00",
+  "date": "2026-12-03",
+  "trigger": "workflow_dispatch",
+  "durationMs": 25046,
+  "summary": {
+   "ok": 16,
+   "skipped": 16,
+   "error": 16
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "goraesa",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 93,
+    "message": "최근 100건 중 카테고리 일치 93건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "goraesa",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "mido",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "mido",
+    "status": "ok",
+    "count": 66,
+    "message": "최근 100건 중 카테고리 일치 66건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "mido",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hyosung",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 15,
+    "message": "최근 100건 중 카테고리 일치 15건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hyosung",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hwangong",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 92,
+    "message": "최근 100건 중 카테고리 일치 92건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hwangong",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "busan",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "busan",
+    "status": "ok",
+    "count": 24,
+    "message": "최근 100건 중 카테고리 일치 24건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "busan",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "daerimsun",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 37,
+    "message": "최근 100건 중 카테고리 일치 37건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "daerimsun",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "sajooyang",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 87,
+    "message": "최근 100건 중 카테고리 일치 87건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "sajooyang",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "samho",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "samho",
+    "status": "ok",
+    "count": 93,
+    "message": "최근 100건 중 카테고리 일치 93건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "samho",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "youtube",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 8건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "goraesa",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "mido",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "mido",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "hyosung",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "hwangong",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "busan",
+    "status": "ok",
+    "count": 1,
+    "message": "검색 24건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "busan",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 2건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "daerimsun",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "sajooyang",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "samho",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 5건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "samho",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "goraesa",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "mido",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "hyosung",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "hwangong",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "busan",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "daerimsun",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "sajooyang",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "samho",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   }
+  ]
+ },
+ {
   "runAt": "2026-12-03T05:48:07.786+09:00",
   "date": "2026-12-03",
   "trigger": "schedule",

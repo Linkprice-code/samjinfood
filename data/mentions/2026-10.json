@@ -1,0 +1,86 @@
+{
+ "items": [
+  {
+   "id": "8ae3d9c94955440310d42a94c515bdb4a971c6f8",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "상표이야기(1271) : 한성기업 게맛살 '크래미'",
+   "desc": "게맛살은 어육을 얇게 펴고 칼집을 낸 다음 둘둘 말아 게향을 첨가, 게 다릿살을 흉내 낸 어묵... 대한민국에서는 1982년 오양수산(현 사조오양)에서 개발에 성공했다. 제품 자체는 특허 제도의 형성 이후에...",
+   "url": "https://blog.naver.com/dowoninfna/224457501820",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "도원세상"
+   }
+  },
+  {
+   "id": "3a59a5e7059b74e321fb88d3d578c48e104dfdb4",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "“실적은 흔들렸지만 차트는 살아났다”… 사조오양 9,370원 돌파가 ....",
+   "desc": "경쟁사 분석 기업 주요 강점 사조오양 맛살·가공식품 + 원양어업 사조대림 어묵·맛살·식용유·종합식품 한성기업 맛살·수산가공·원양어업 동원F&B 참치캔·가공식품·브랜드 경쟁력 ▪ 사조오양은...",
+   "url": "https://blog.naver.com/kodlandman2026/224431756523",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "kodStockCoin[주식,코인차트분석]"
+   }
+  },
+  {
+   "id": "4aac63fde27dc486d6616d3db6e786e4ad38247c",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "냉동식품 추천, 냉동실에 쟁여두기 좋은 간식 한끼 메뉴 총정리",
+   "desc": "<> <> ✔사조오양 수제 모듬소시지 385g 4,450원 ✔도나우 신모듬소시지 420g 4,830원은 팬에 구워 먹기... 김치우동 어묵우동전골 495g 3,980원도 있고요. 이 정도면 냉동실 한 칸이 웬만한 포차 메뉴판 부럽지...",
+   "url": "https://blog.naver.com/sulanjoo_/224426888099",
+   "published": "2026-10-03",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-03",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "식당납품 베테랑의 비밀창고"
+   }
+  },
+  {
+   "id": "35245ccfc2bcc8e44fd7b550549aaa26ef883901",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "명절 꼬치산적에 맛살은 언제부터 들어갔을까? 1982년 이후 닮아진 ....",
+   "desc": "오양수산이 1982년 게맛살을 출시했고, 사조대림의 공식 연혁도 오양맛살 출시 연도를 1982년으로 밝히고... 소고기, 버섯, 당근, 우엉, 어묵을 쓰는 집도 있고 꼬치 없이 재료를 붙여 부치는 집도 있습니다....",
+   "url": "https://blog.naver.com/mencius090/224428912171",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-03",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "바닐라세상"
+   }
+  }
+ ]
+}

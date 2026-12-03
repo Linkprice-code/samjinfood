@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "id": "d5a37c0ae4054a7e629d4910963f6fecdfc0f7a4",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "사조오양, 억눌린 자들의 해방과 89억 원의 성령 임재: 부의 복음을 ....",
+   "desc": "고난의 역사 뒤에 숨겨진 약속의 땅: 회사 소개 사조오양이라는 이름을 들으면 무엇이 떠오르십니까? 그저 어묵과 맛살을 만드는 평범한 기업이라 생각하십니까? 그것은 율법의 껍데기만 보는 것입니다....",
+   "url": "https://blog.naver.com/jindori7/224195053439",
+   "published": "2026-02-25",
+   "firstSeen": "2026-12-03",
+   "date": "2026-02-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "."
+   }
+  },
+  {
+   "id": "da341dda1cbd051fa089292f86ac4b349bea7bb3",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "코스트코 양평점 2월 셋째주 토시살, 척아이롤, 오징어 등 신선, 냉....",
+   "desc": "삼진어묵 1953 순살바 560G (7입세트) 엠즈베이커스 크레이프바움 1 KG 사조오양 구르메 델리햄세트C 1820G 크레이프바움, 델리햄세트c 세일합니다! 아마 수량 소진시 할인종료될꺼예요...",
+   "url": "https://blog.naver.com/wulda/224188003229",
+   "published": "2026-02-19",
+   "firstSeen": "2026-12-03",
+   "date": "2026-02-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "세일"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "너의 곁에."
+   }
+  },
+  {
+   "id": "792c5fe8aa9ba9c23078351fc7900db7a62bed6f",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "[레시피] 추석 모듬전 만들기(오늘은 설날)",
+   "desc": "꼬지전은 어묵에 목우촌 주부 9단 햄과 사조 오양맛살을 사용해야 제맛인데요, 부침가루와 계란물을 적당히 무쳐 노릇노릇하게 부쳤습니다. 다음으로 둘째가 좋아하는 꼬지전과 고구마전을 부쳤는데요....",
+   "url": "https://blog.naver.com/dlrudtlr549/224177372374",
+   "published": "2026-02-17",
+   "firstSeen": "2026-12-03",
+   "date": "2026-02-17",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "식이로그"
+   }
+  },
+  {
+   "id": "0478fb1f53390acc6c146e179b6abcf7e3d06d55",
+   "brand": "sajooyang",
+   "source": "naver_blog",
+   "title": "`26년 2월 셋째 주(2/16~2/22) 설연휴 코스트코 할인 상품과 휴무일",
+   "desc": "매일 바이오 요거트와 그릭요거트 플레인 동원 레겐스부르거와 사조오양 델리햄세트 도라지와 고사리... 삼진어묵 순살바 테라로사 올데이 블렌드도 할인이 돌아왔어요~ 요리에도 두루두루쓰이는 이롬 레몬즙...",
+   "url": "https://blog.naver.com/classando/224185491340",
+   "published": "2026-02-16",
+   "firstSeen": "2026-12-03",
+   "date": "2026-02-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "대문자T의 효율적인 일상"
+   }
+  }
+ ]
+}
