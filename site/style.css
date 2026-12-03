@@ -109,6 +109,8 @@ td.note { font-size: 12.5px; }
 .weekly th .note { font-size: 11px; font-weight: 600; }
 .weekly td.heat { background: rgba(3, 199, 90, var(--a)); font-weight: 600; }
 .weekly td.heat.back { opacity: .7; }
+.weekly td.heat.shop { background: rgba(36, 99, 235, var(--a)); }
+.weekly tbody tr:hover td.heat.shop { background: rgba(36, 99, 235, calc(var(--a) + .08)); }
 .weekly tbody tr:hover td.heat { background: rgba(3, 199, 90, calc(var(--a) + .08)); }
 .weekly td .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--bc); margin-right: 8px; vertical-align: middle; }
 .weekly tfoot td { background: var(--head); border-top: 1px solid var(--line); border-bottom: 0; }

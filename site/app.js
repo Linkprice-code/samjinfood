@@ -32,10 +32,10 @@ const rangeText = ([a, b]) => (a === b ? a : `${a} ~ ${b}`);
 /* ---------- 로딩 ---------- */
 async function j(path, fb) { try { const r = await fetch(path, { cache: 'no-store' }); if (!r.ok) throw 0; return await r.json(); } catch { return fb; } }
 async function load() {
-  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.off, D.runs] = await Promise.all([
+  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.off, D.runs, D.shop] = await Promise.all([
     j('data/config.json', { brands: [], media: {} }), j('data/site.json', {}), j('data/coverage.json', { items: [] }),
     j('data/creatives.json', { items: [] }), j('data/notes.json', { items: [] }), j('data/timeseries.json', { days: {} }),
-    j('data/official.json', { items: {} }), j('data/logs/runs.json', []),
+    j('data/official.json', { items: {} }), j('data/logs/runs.json', []), j('data/shopping.json', null),
   ]);
   D.brandName = Object.fromEntries(D.cfg.brands.map((b) => [b.id, b.name]));
   D.brands = D.cfg.brands.map((b) => b.id);
@@ -127,8 +127,8 @@ async function renderOverview() {
     </dl></div>`;
   }).join('');
 
-  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${matrix}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
-  const wk = $('.weekly')?.parentElement; if (wk) wk.scrollLeft = wk.scrollWidth; // 좁은 화면에서는 최근 주부터 보이게
+  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${shopWeekly()}${matrix}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  document.querySelectorAll('.weekly').forEach((t) => { t.parentElement.scrollLeft = t.parentElement.scrollWidth; }); // 좁은 화면에서는 최근 주부터 보이게
 }
 
 /* ---------- 경쟁사별 주차별 블로그 글 수 (개요 상단) ---------- */
@@ -178,6 +178,44 @@ async function blogWeekly(n = 8) {
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
   <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
   <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${start ? ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로, 그날 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.` : ''}</p>`;
+}
+
+/* ---------- 경쟁사별 주차별 네이버쇼핑 클릭 지수 (쇼핑인사이트) ---------- */
+function shopWeekly(n = 8) {
+  const sh = D.shop;
+  const title = '<h2>경쟁사별 주차별 네이버쇼핑 클릭 지수 <small>네이버 데이터랩 쇼핑인사이트';
+  if (!sh?.series) return `${title}</small></h2><div class="empty">아직 수집 전입니다(미확인). 다음 자동 수집 후 표시됩니다.</div>`;
+  const weeks = [];
+  let cur = S.ref;
+  for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
+  const today = kstToday();
+  const brands = [...S.brands];
+  const inData = (w) => w[1] >= sh.startDate && w[0] <= sh.endDate;
+  // 기간 시작일을 그 주의 월요일로 맞춰 둔다(API 기간 시작일이 월요일이 아닐 때 대비)
+  const byWeek = {};
+  for (const [b, o] of Object.entries(sh.series)) for (const [p, v] of Object.entries(o)) { const k = range('week', p)[0]; (byWeek[b] ||= {})[k] = (byWeek[b][k] || 0) + v; }
+  const val = (b, w) => (inData(w) ? byWeek[b]?.[w[0]] ?? 0 : null);
+  const rows = brands.map((b) => weeks.map((w) => val(b, w)));
+  const max = Math.max(1, ...rows.flat().filter((x) => x != null));
+  const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
+  const f1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
+  const li = weeks.findIndex((w) => inR(today, w));
+  const last = li >= 0 ? li - 1 : weeks.length - 1;
+  const chg = (a, b) => {
+    if (a == null || b == null) return '<span class="no">–</span>';
+    const d = Math.round((a - b) * 10) / 10;
+    return d === 0 ? '<span class="note">변화 없음</span>' : `<span class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '▲' : '▼'}${Math.abs(d).toFixed(1)}</span>`;
+  };
+  const head = weeks.map((w) => `<th class="num">${md(w[0])}~${md(w[1])}${inR(today, w) ? '<div class="note">진행 중</div>' : ''}</th>`).join('');
+  const body = brands.map((b, k) => {
+    const v = rows[k];
+    const cells = v.map((x) => (x == null ? '<td class="num"><span class="no">–</span></td>'
+      : `<td class="num heat shop" style="--a:${(x ? 0.08 + 0.42 * (x / max) : 0).toFixed(2)}">${x ? f1(x) : '<span class="no">0</span>'}</td>`)).join('');
+    return `<tr><td><span class="dot" style="--bc:${COLORS[D.brands.indexOf(b) % 8]}"></span>${esc(D.brandName[b])}<div class="note">‘${esc(sh.keywords?.[b] || '')}’</div></td>${cells}<td class="num">${last >= 1 ? chg(v[last], v[last - 1]) : '–'}</td></tr>`;
+  }).join('');
+  return `${title} · ${esc(sh.categoryName || sh.category)} 분야 · 최근 ${n}주(월~일)</small></h2>
+  <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사 · 검색어</th>${head}<th class="num">지난주 증감</th></tr></thead><tbody>${body}</tbody></table></div>
+  <p class="note">실제 클릭 수가 아니라 상대 지수입니다. 조회한 ${sh.startDate} ~ ${sh.endDate} 기간 전체·전체 경쟁사 중 가장 높은 주를 100으로 둔 값이라 경쟁사끼리, 주끼리 비교할 수 있습니다. 매일 다시 계산되므로 과거 주 값도 조금씩 바뀔 수 있습니다. 갱신 ${esc(String(sh.updatedAt || '').slice(0, 16).replace('T', ' '))}</p>`;
 }
 
 /* ---------- 광고 소재 ---------- */
