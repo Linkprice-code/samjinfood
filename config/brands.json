@@ -1,6 +1,7 @@
 {
   "_설명": "모니터링 대상 경쟁사. query=네이버/유튜브 검색어, mustInclude=결과 제목·본문에 반드시 포함돼야 하는 단어(하나 이상), exclude=제외 단어. youtubeChannelId·instagramUsername·metaPageIds 는 공식 계정을 직접 확인한 뒤에만 채우세요(비워두면 '미설정'으로 표시).",
   "category": "어묵",
+  "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000006=식품). 키워드는 브랜드별 shoppingKeyword, 없으면 query. anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000006", "categoryName": "식품", "anchor": "goraesa", "weeks": 26 },
   "brands": [
     { "id": "goraesa", "name": "고래사어묵", "query": "고래사어묵", "mustInclude": ["고래사"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": ["1723108254581988"] },
     { "id": "mido", "name": "미도어묵", "query": "미도어묵", "mustInclude": ["미도어묵"], "exclude": [], "youtubeChannelId": null, "instagramUsername": null, "metaPageIds": [] },
