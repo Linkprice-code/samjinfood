@@ -192,7 +192,62 @@ async function collectInstagram() {
   }
 }
 
+/* ---------------- 네이버 쇼핑인사이트(데이터랩) 키워드 클릭 추이 ---------------- */
+// 값은 실제 클릭 수가 아니라 상대 지수(조회 결과 중 최댓값 = 100). 한 번에 키워드 5개까지라
+// 모든 묶음에 기준 브랜드(anchor)를 함께 넣고, 그 브랜드 값으로 묶음 간 척도를 맞춘 뒤 전체 최댓값을 100으로 다시 맞춘다.
+async function collectShopping() {
+  const id = process.env.NAVER_SHOP_CLIENT_ID || process.env.NAVER_CLIENT_ID;
+  const secret = process.env.NAVER_SHOP_CLIENT_SECRET || process.env.NAVER_CLIENT_SECRET;
+  const sc = cfg.shopping || {};
+  const file = path.join(DATA, 'shopping.json');
+  if (!id || !secret || !sc.category) {
+    for (const b of cfg.brands) log('naver_shopping', b.id, 'skipped', 0, !sc.category ? 'brands.json shopping.category 미설정' : 'NAVER_SHOP_CLIENT_ID/SECRET 미설정');
+    return;
+  }
+  const weeks = sc.weeks || 26;
+  const end = TODAY;
+  const wd = (new Date(end + 'T00:00:00Z').getUTCDay() + 6) % 7; // 월요일 시작
+  const s = new Date(end + 'T00:00:00Z'); s.setUTCDate(s.getUTCDate() - wd - 7 * (weeks - 1));
+  const start = s.toISOString().slice(0, 10);
+  const kw = (b) => b.shoppingKeyword || b.query;
+  const anchor = cfg.brands.find((b) => b.id === sc.anchor) || cfg.brands[0];
+  const others = cfg.brands.filter((b) => b !== anchor);
+  const groups = [];
+  for (let i = 0; i < others.length; i += 4) groups.push([anchor, ...others.slice(i, i + 4)]);
+  const call = (group) => fetchJson('https://naverapihub.apigw.ntruss.com/shopping/v1/category/keywords', {
+    method: 'POST',
+    headers: { 'X-NCP-APIGW-API-KEY-ID': id, 'X-NCP-APIGW-API-KEY': secret, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ startDate: start, endDate: end, timeUnit: 'week', category: sc.category, keyword: group.map((b) => ({ name: b.id, param: [kw(b)] })) }),
+  });
+  const series = {};
+  let anchorRef = null; // 첫 묶음의 기준 브랜드 합계
+  try {
+    for (const group of groups) {
+      const j = await call(group);
+      const got = {};
+      for (const r of j.results || []) got[r.title] = Object.fromEntries((r.data || []).map((d) => [d.period, d.ratio]));
+      const aSum = Object.values(got[anchor.id] || {}).reduce((x, y) => x + y, 0);
+      let k = 1;
+      if (anchorRef == null) anchorRef = aSum;
+      else if (aSum > 0 && anchorRef > 0) k = anchorRef / aSum;
+      else if (anchorRef > 0 || aSum > 0) throw new Error(`기준 브랜드(${anchor.name}) 값이 0이라 묶음 간 척도를 맞출 수 없음 — brands.json shopping.anchor 변경 필요`);
+      for (const b of group) {
+        if (b === anchor && series[b.id]) continue;
+        series[b.id] = Object.fromEntries(Object.entries(got[b.id] || {}).map(([p, v]) => [p, v * k]));
+      }
+    }
+    const max = Math.max(0, ...Object.values(series).flatMap((o) => Object.values(o)));
+    for (const o of Object.values(series)) for (const p in o) o[p] = max ? Math.round((o[p] / max) * 1000) / 10 : 0;
+    writeJson(file, { updatedAt: kstIso(), category: sc.category, categoryName: sc.categoryName || null, timeUnit: 'week', startDate: start, endDate: end, anchor: anchor.id, keywords: Object.fromEntries(cfg.brands.map((b) => [b.id, kw(b)])), series });
+    for (const b of cfg.brands) {
+      const vals = Object.values(series[b.id] || {});
+      log('naver_shopping', b.id, 'ok', vals.length, `'${kw(b)}' 최근 ${weeks}주 클릭 지수(최고 ${vals.length ? Math.max(...vals) : 0})`);
+    }
+  } catch (e) { for (const b of cfg.brands) log('naver_shopping', b.id, 'error', 0, e.message); }
+}
+
 await collectNaver();
+await collectShopping();
 await collectYouTube();
 await collectInstagram();
 
