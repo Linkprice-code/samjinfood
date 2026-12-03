@@ -2,7 +2,7 @@
  "verifiedAt": "2026-11-25",
  "summary": "공식 API로 받을 수 있는 언급량·공식 콘텐츠·반응 수치는 자동 수집합니다. 경쟁사 광고 소재는 공개 API가 없거나 약관상 자동 수집이 금지돼 있어 수동 등록으로 받습니다.",
  "items": [
-  { "platform": "네이버", "target": "뉴스·블로그·카페 언급량", "mode": "auto", "method": "네이버 검색 API(공식) — 네이버 클라우드 NAVER API HUB", "needs": "NAVER_CLIENT_ID, NAVER_CLIENT_SECRET (API HUB 앱의 Client ID/Secret)", "evidence": "개발자센터의 검색 API 신규 신청이 막혀 NAVER API HUB(naverapihub.apigw.ntruss.com)로 호출. 키 없이 호출 시 401 → 키 등록 후 사용 가능. 하루 25,000회 한도. 카페 글은 API가 게시일을 주지 않아 최초 수집일 기준으로 집계." },
+  { "platform": "네이버", "target": "뉴스·블로그·카페 언급량", "mode": "auto", "method": "네이버 검색 API(공식) — 네이버 클라우드 NAVER API HUB", "needs": "NAVER_CLIENT_ID/SECRET(블로그) · NAVER_NEWS_CLIENT_ID/SECRET(뉴스) · NAVER_CAFE_CLIENT_ID/SECRET(카페) — 종류별 키가 없으면 공통 키 사용", "evidence": "개발자센터의 검색 API 신규 신청이 막혀 NAVER API HUB(naverapihub.apigw.ntruss.com)로 호출. 키 없이 호출 시 401 → 키 등록 후 사용 가능. 하루 25,000회 한도. 카페 글은 API가 게시일을 주지 않아 최초 수집일 기준으로 집계." },
   { "platform": "네이버", "target": "쇼핑 검색 클릭 추이(쇼핑인사이트)", "mode": "auto", "method": "네이버 데이터랩 쇼핑인사이트 API(공식) — NAVER API HUB /shopping/v1/category/keywords", "needs": "NAVER_SHOP_CLIENT_ID, NAVER_SHOP_CLIENT_SECRET (없으면 NAVER_CLIENT_ID/SECRET 사용)", "evidence": "실제 클릭 수가 아닌 상대 지수(최댓값 100). 한 번에 키워드 5개까지라 기준 브랜드를 겹쳐 넣어 두 묶음의 척도를 맞춤. 분야는 식품(50000006) 전체 — 어묵 세부 분야 코드는 확인 후 brands.json shopping.category 로 바꿀 수 있음." },
   { "platform": "네이버", "target": "주요 고객 반응·브랜드 이슈", "mode": "auto", "method": "위 수집 결과에 키워드 기반 긍정/부정·이슈 분류", "needs": "-", "evidence": "키워드 매칭 추정치이며 사람이 읽은 판정이 아님." },
   { "platform": "네이버", "target": "브랜드검색 PC/MO · 파워링크 · 쇼핑검색광고", "mode": "manual", "method": "수동 등록", "needs": "-", "evidence": "search.naver.com/robots.txt 가 모든 봇에 'Disallow: /'. 네이버 검색광고 API는 내 계정 데이터만 제공하며 타사 광고는 조회 불가." },
