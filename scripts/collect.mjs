@@ -70,11 +70,14 @@ function naverDate(it, type) {
   return null; // 카페 글은 API가 게시일을 주지 않음 → 최초 수집일 기준
 }
 async function collectNaver() {
-  const id = process.env.NAVER_CLIENT_ID, secret = process.env.NAVER_CLIENT_SECRET;
-  const types = { news: 'naver_news', blog: 'naver_blog', cafearticle: 'naver_cafe' };
+  // 검색 종류별로 다른 앱 키를 쓸 수 있음(NAVER_NEWS_*, NAVER_CAFE_*). 없으면 공통 키(NAVER_CLIENT_*) 사용
+  const env = process.env;
+  const keyOf = (pre) => [env[`NAVER_${pre}_CLIENT_ID`] || env.NAVER_CLIENT_ID, env[`NAVER_${pre}_CLIENT_SECRET`] || env.NAVER_CLIENT_SECRET];
+  const types = { news: ['naver_news', 'NEWS'], blog: ['naver_blog', 'BLOG'], cafearticle: ['naver_cafe', 'CAFE'] };
   for (const brand of cfg.brands) {
-    for (const [type, src] of Object.entries(types)) {
-      if (!id || !secret) { log(src, brand.id, 'skipped', 0, 'NAVER_CLIENT_ID/SECRET 미설정'); continue; }
+    for (const [type, [src, pre]] of Object.entries(types)) {
+      const [id, secret] = keyOf(pre);
+      if (!id || !secret) { log(src, brand.id, 'skipped', 0, `NAVER_${pre}_CLIENT_ID/SECRET 또는 NAVER_CLIENT_ID/SECRET 미설정`); continue; }
       try {
         // 네이버 클라우드 NAVER API HUB(2026년 신규 발급 방식). 응답 형식은 기존 검색 API와 같음
         const url = `https://naverapihub.apigw.ntruss.com/search/v1/${type}?query=${encodeURIComponent(brand.query)}&display=100&sort=date&format=json`;
