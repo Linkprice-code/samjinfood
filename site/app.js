@@ -127,7 +127,57 @@ async function renderOverview() {
     </dl></div>`;
   }).join('');
 
-  $('#tab-overview').innerHTML = `${kpis}${matrix}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${matrix}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  const wk = $('.weekly')?.parentElement; if (wk) wk.scrollLeft = wk.scrollWidth; // 좁은 화면에서는 최근 주부터 보이게
+}
+
+/* ---------- 경쟁사별 주차별 블로그 글 수 (개요 상단) ---------- */
+async function blogWeekly(n = 8) {
+  const weeks = [];
+  let cur = S.ref;
+  for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
+  const okRuns = (D.runs || []).filter((x) => x.results?.some((y) => y.collector === 'naver_blog' && y.status === 'ok'));
+  const start = okRuns.map((x) => x.date).sort()[0] || null; // 블로그 수집을 처음 시작한 날
+  // 첫 수집은 브랜드별 최근 100건만 받으므로, 100건을 꽉 채운 브랜드는 그중 가장 오래된 글 날짜 이전을 '미확인'으로 둔다
+  const firstRun = okRuns.at(-1);
+  const capped = new Set((firstRun?.results || []).filter((y) => y.collector === 'naver_blog' && /최근 100건/.test(y.message || '')).map((y) => y.brand));
+  const cutoff = {};
+  if (start && capped.size) {
+    for (const m of await mentions([addDays(start, -400), start])) {
+      if (m.source === 'naver_blog' && m.baseline && capped.has(m.brand) && m.date && (!cutoff[m.brand] || m.date < cutoff[m.brand])) cutoff[m.brand] = m.date;
+    }
+  }
+  const today = kstToday();
+  const brands = [...S.brands];
+  const rows = brands.map((b) => weeks.map((w) => tsSum(w, b, ['naver_blog'])));
+  const max = Math.max(1, ...rows.flat());
+  const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
+  const head = weeks.map((w) => {
+    const live = inR(today, w), back = start && w[1] < start;
+    return `<th class="num">${md(w[0])}~${md(w[1])}${live ? '<div class="note">진행 중</div>' : back ? '<div class="note">소급</div>' : ''}</th>`;
+  }).join('');
+  // 증감: 진행 중인 주는 빼고, 마지막으로 끝난 주와 그 전 주를 비교
+  const li = weeks.findIndex((w) => inR(today, w));
+  const last = li >= 0 ? li - 1 : weeks.length - 1;
+  const body = brands.map((b, k) => {
+    const v = rows[k];
+    const cells = v.map((x, i) => {
+      const back = start && weeks[i][1] < start;
+      if (cutoff[b] && weeks[i][1] < cutoff[b]) return `<td class="num"><span class="no" title="첫 수집 100건 범위(${cutoff[b]}~) 밖이라 미확인">–</span></td>`;
+      const a = x ? 0.08 + 0.42 * (x / max) : 0;
+      return `<td class="num heat${back ? ' back' : ''}" style="--a:${a.toFixed(2)}">${x || '<span class="no">0</span>'}</td>`;
+    }).join('');
+    const sum = v.reduce((s, x) => s + x, 0);
+    const known = (i) => !(cutoff[b] && weeks[i][1] < cutoff[b]);
+    const chg = last >= 1 && known(last - 1) ? delta(v[last], v[last - 1]) : '<span class="no">–</span>';
+    return `<tr><td><span class="dot" style="--bc:${COLORS[D.brands.indexOf(b) % 8]}"></span>${esc(D.brandName[b])}</td>${cells}<td class="num"><b>${sum}</b></td><td class="num">${chg}</td></tr>`;
+  }).join('');
+  const colSum = weeks.map((_, i) => rows.reduce((s, r) => s + r[i], 0));
+  const foot = `<tr class="total"><td>합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
+  return `<h2>경쟁사별 주차별 블로그 글 수 <small>네이버 블로그 · 작성일 기준 · 최근 ${n}주(월~일)</small></h2>
+  <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
+  <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
+  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${start ? ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로, 그날 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.` : ''}</p>`;
 }
 
 /* ---------- 광고 소재 ---------- */
