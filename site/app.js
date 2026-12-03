@@ -8,6 +8,8 @@ const SENT = { positive: ['긍정', 'pos'], negative: ['부정', 'neg'], neutral
 const COLORS = ['#2463eb', '#e8710a', '#12805c', '#c4302b', '#7c3aed', '#0891b2', '#a16207', '#db2777'];
 
 const D = {}; // 데이터
+const colorOf = (b) => (D.own.has(b) ? '#0f172a' : COLORS[D.comp.indexOf(b) % COLORS.length]);
+const ownTag = (b) => (D.own.has(b) ? ' <span class="tag own">자사</span>' : '');
 const S = { gran: 'day', ref: null, brands: new Set(), platform: '', mentionCache: {} };
 
 /* ---------- 날짜 ---------- */
@@ -39,6 +41,8 @@ async function load() {
   ]);
   D.brandName = Object.fromEntries(D.cfg.brands.map((b) => [b.id, b.name]));
   D.brands = D.cfg.brands.map((b) => b.id);
+  D.own = new Set(D.cfg.brands.filter((b) => b.own).map((b) => b.id)); // 자사 브랜드(삼진어묵)
+  D.comp = D.brands.filter((b) => !D.own.has(b));
   const dates = Object.keys(D.ts.days).sort();
   S.ref = dates.at(-1) || kstToday();
   try { const saved = JSON.parse(localStorage.getItem('fcm-ui') || '{}'); if (saved.gran) S.gran = saved.gran; } catch {}
@@ -83,7 +87,6 @@ async function renderOverview() {
   const seenNow = cr.filter((c) => seenIn(c, r)).length;
   let mNow = 0, mPrev = 0, neg = 0, pos = 0;
   for (const b of S.brands) { mNow += tsSum(r, b, MKEYS); mPrev += tsSum(pr, b, MKEYS); neg += tsSum(r, b, ['sent_negative']); pos += tsSum(r, b, ['sent_positive']); }
-  const mediaIds = Object.keys(D.cfg.media).filter((m) => !S.platform || platOf(m) === S.platform);
 
   const kpis = `<div class="kpis">
     <div class="card kpi"><div class="l">기간 내 확인된 광고 소재</div><div class="v">${seenNow}</div><div class="d">누적 ${cr.length}건</div></div>
@@ -91,16 +94,6 @@ async function renderOverview() {
     <div class="card kpi"><div class="l">SNS·웹 언급량</div><div class="v">${fmt(mNow)}</div><div class="d">${GLabel[S.gran]} 대비 ${delta(mNow, mPrev)}</div></div>
     <div class="card kpi"><div class="l">긍정 / 부정 언급</div><div class="v"><span class="up">${pos}</span> / <span class="down">${neg}</span></div><div class="d">키워드 기반 추정</div></div>
   </div>`;
-
-  const matrix = `<h2>경쟁사별 확인된 광고 매체 <small>${r[1]}까지 누적 · 진한 칸은 선택 기간(${rangeText(r)})에 확인</small></h2>
-  <div class="scroll card" style="padding:0"><table class="matrix"><thead><tr><th>경쟁사</th>${mediaIds.map((m) => `<th>${pfBadge(D.cfg.media[m].platform)}${esc(D.cfg.media[m].label)}</th>`).join('')}</tr></thead><tbody>
-  ${[...S.brands].map((b) => `<tr><td>${esc(D.brandName[b])}</td>${mediaIds.map((m) => {
-    const list = D.cr.items.filter((c) => c.brand === b && c.media === m && c.firstSeen <= r[1]);
-    if (!list.length) return '<td><span class="no">미확인</span></td>';
-    const last = list.map((c) => c.lastSeen).sort().at(-1);
-    const hot = list.some((c) => seenIn(c, r));
-    return `<td><span class="ok" style="${hot ? 'font-weight:700' : 'opacity:.75'}">확인 ${list.length}</span><div class="note">최근 ${last.slice(5)}</div></td>`;
-  }).join('')}</tr>`).join('')}</tbody></table></div>`;
 
   const cards = [...S.brands].map((b) => {
     const list = cr.filter((c) => c.brand === b);
@@ -115,7 +108,7 @@ async function renderOverview() {
     const promos = topN(list.flatMap((c) => String(c.promo || '').split(/,\s*/)), 3).map((x) => x[0]);
     const note = D.notes.items.find((n) => n.brand === b);
     const first = list.map((c) => c.firstSeen).sort()[0], last = list.map((c) => c.lastSeen).sort().at(-1);
-    return `<div class="card brandcard" style="--bc:${COLORS[D.brands.indexOf(b) % 8]}"><h3><span><span class="dot"></span>${esc(D.brandName[b])}</span><span class="tag">${list.length ? `소재 ${list.length}` : '광고 미확인'}</span></h3><dl>
+    return `<div class="card brandcard" style="--bc:${colorOf(b)}"><h3><span><span class="dot"></span>${esc(D.brandName[b])}</span><span class="tag">${list.length ? `소재 ${list.length}` : '광고 미확인'}</span></h3><dl>
       <dt>확인 매체</dt><dd>${medias.length ? medias.map(mediaTag).join('') : '<span class="no">미확인</span>'}</dd>
       <dt>주력 광고 유형</dt><dd>${main ? `${esc(D.cfg.media[main[0]]?.label)} (${main[1]}건) · ${esc({ image: '이미지', video: '동영상', text: '텍스트' }[fmtMain[0]] || fmtMain[0])}` : '<span class="no">미확인</span>'}<div class="note">확인된 소재 기준</div></dd>
       <dt>최초 / 최근</dt><dd>${first ? `${first} / ${last}` : '<span class="no">미확인</span>'}</dd>
@@ -127,7 +120,7 @@ async function renderOverview() {
     </dl></div>`;
   }).join('');
 
-  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${shopWeekly()}${matrix}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  $('#tab-overview').innerHTML = `${kpis}${await blogWeekly()}${shopWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
   document.querySelectorAll('.weekly').forEach((t) => { t.parentElement.scrollLeft = t.parentElement.scrollWidth; }); // 좁은 화면에서는 최근 주부터 보이게
 }
 
@@ -137,13 +130,19 @@ async function blogWeekly(n = 8) {
   let cur = S.ref;
   for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
   const okRuns = (D.runs || []).filter((x) => x.results?.some((y) => y.collector === 'naver_blog' && y.status === 'ok'));
-  const start = okRuns.map((x) => x.date).sort()[0] || null; // 블로그 수집을 처음 시작한 날
-  // 첫 수집은 브랜드별 최근 100건만 받으므로, 100건을 꽉 채운 브랜드는 그중 가장 오래된 글 날짜 이전을 '미확인'으로 둔다
-  const firstRun = okRuns.at(-1);
-  const capped = new Set((firstRun?.results || []).filter((y) => y.collector === 'naver_blog' && /최근 100건/.test(y.message || '')).map((y) => y.brand));
+  const start = okRuns.map((x) => x.date).sort()[0] || null; // 블로그 수집을 처음 시작한 날(전체)
+  // 브랜드별 첫 수집일. 첫 수집은 최근 100건만 받으므로, 100건을 꽉 채운 브랜드는 그중 가장 오래된 글 날짜 이전을 '미확인'으로 둔다
+  const startOf = {}, capped = new Set();
+  for (const run of [...okRuns].reverse()) {
+    for (const y of run.results) {
+      if (y.collector !== 'naver_blog' || y.status !== 'ok' || startOf[y.brand]) continue;
+      startOf[y.brand] = run.date;
+      if (/최근 100건/.test(y.message || '')) capped.add(y.brand);
+    }
+  }
   const cutoff = {};
   if (start && capped.size) {
-    for (const m of await mentions([addDays(start, -400), start])) {
+    for (const m of await mentions([addDays(start, -400), kstToday()])) {
       if (m.source === 'naver_blog' && m.baseline && capped.has(m.brand) && m.date && (!cutoff[m.brand] || m.date < cutoff[m.brand])) cutoff[m.brand] = m.date;
     }
   }
@@ -162,22 +161,24 @@ async function blogWeekly(n = 8) {
   const body = brands.map((b, k) => {
     const v = rows[k];
     const cells = v.map((x, i) => {
-      const back = start && weeks[i][1] < start;
+      const back = startOf[b] && weeks[i][1] < startOf[b];
+      if (!startOf[b]) return '<td class="num"><span class="no" title="아직 수집 전">–</span></td>';
       if (cutoff[b] && weeks[i][1] < cutoff[b]) return `<td class="num"><span class="no" title="첫 수집 100건 범위(${cutoff[b]}~) 밖이라 미확인">–</span></td>`;
       const a = x ? 0.08 + 0.42 * (x / max) : 0;
       return `<td class="num heat${back ? ' back' : ''}" style="--a:${a.toFixed(2)}">${x || '<span class="no">0</span>'}</td>`;
     }).join('');
     const sum = v.reduce((s, x) => s + x, 0);
-    const known = (i) => !(cutoff[b] && weeks[i][1] < cutoff[b]);
+    const known = (i) => startOf[b] && !(cutoff[b] && weeks[i][1] < cutoff[b]);
     const chg = last >= 1 && known(last - 1) ? delta(v[last], v[last - 1]) : '<span class="no">–</span>';
-    return `<tr><td><span class="dot" style="--bc:${COLORS[D.brands.indexOf(b) % 8]}"></span>${esc(D.brandName[b])}</td>${cells}<td class="num"><b>${sum}</b></td><td class="num">${chg}</td></tr>`;
+    return `<tr class="${D.own.has(b) ? 'ownrow' : ''}"><td><span class="dot" style="--bc:${colorOf(b)}"></span>${esc(D.brandName[b])}${ownTag(b)}</td>${cells}<td class="num"><b>${startOf[b] ? sum : '–'}</b></td><td class="num">${chg}</td></tr>`;
   }).join('');
-  const colSum = weeks.map((_, i) => rows.reduce((s, r) => s + r[i], 0));
-  const foot = `<tr class="total"><td>합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
+  const compIdx = brands.map((b, k) => (D.own.has(b) ? -1 : k)).filter((k) => k >= 0);
+  const colSum = weeks.map((_, i) => compIdx.reduce((s, k) => s + rows[k][i], 0));
+  const foot = `<tr class="total"><td>경쟁사 합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
   return `<h2>경쟁사별 주차별 블로그 글 수 <small>네이버 블로그 · 작성일 기준 · 최근 ${n}주(월~일)</small></h2>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
   <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
-  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${start ? ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로, 그날 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.` : ''}</p>`;
+  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${start ? ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.` : ''}</p>`;
 }
 
 /* ---------- 경쟁사별 주차별 네이버쇼핑 클릭 지수 (쇼핑인사이트) ---------- */
@@ -194,7 +195,7 @@ function shopWeekly(n = 8) {
   // 기간 시작일을 그 주의 월요일로 맞춰 둔다(API 기간 시작일이 월요일이 아닐 때 대비)
   const byWeek = {};
   for (const [b, o] of Object.entries(sh.series)) for (const [p, v] of Object.entries(o)) { const k = range('week', p)[0]; (byWeek[b] ||= {})[k] = (byWeek[b][k] || 0) + v; }
-  const val = (b, w) => (inData(w) ? byWeek[b]?.[w[0]] ?? 0 : null);
+  const val = (b, w) => (inData(w) && sh.series[b] ? byWeek[b]?.[w[0]] ?? 0 : null); // 아직 수집 안 된 브랜드는 '–'
   const rows = brands.map((b) => weeks.map((w) => val(b, w)));
   const max = Math.max(1, ...rows.flat().filter((x) => x != null));
   const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
@@ -211,7 +212,7 @@ function shopWeekly(n = 8) {
     const v = rows[k];
     const cells = v.map((x) => (x == null ? '<td class="num"><span class="no">–</span></td>'
       : `<td class="num heat shop" style="--a:${(x ? 0.08 + 0.42 * (x / max) : 0).toFixed(2)}">${x ? f1(x) : '<span class="no">0</span>'}</td>`)).join('');
-    return `<tr><td><span class="dot" style="--bc:${COLORS[D.brands.indexOf(b) % 8]}"></span>${esc(D.brandName[b])}<div class="note">‘${esc(sh.keywords?.[b] || '')}’</div></td>${cells}<td class="num">${last >= 1 ? chg(v[last], v[last - 1]) : '–'}</td></tr>`;
+    return `<tr class="${D.own.has(b) ? 'ownrow' : ''}"><td><span class="dot" style="--bc:${colorOf(b)}"></span>${esc(D.brandName[b])}${ownTag(b)}<div class="note">${sh.keywords?.[b] ? `‘${esc(sh.keywords[b])}’` : '다음 수집부터 표시'}</div></td>${cells}<td class="num">${last >= 1 ? chg(v[last], v[last - 1]) : '–'}</td></tr>`;
   }).join('');
   return `${title} · ${esc(sh.categoryName || sh.category)} 분야 · 최근 ${n}주(월~일)</small></h2>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사 · 검색어</th>${head}<th class="num">지난주 증감</th></tr></thead><tbody>${body}</tbody></table></div>
@@ -259,11 +260,11 @@ function trendSvg(gran, ref) {
   const max = Math.max(1, ...series.flat());
   const W = 760, H = 160, pl = 30, pb = 20, pt = 8;
   const x = (i) => pl + (i * (W - pl - 10)) / (buckets.length - 1), y = (v) => pt + (H - pt - pb) * (1 - v / max);
-  const lines = series.map((s, k) => `<polyline fill="none" stroke="${COLORS[D.brands.indexOf(brands[k]) % 8]}" stroke-width="2" points="${s.map((v, i) => `${x(i)},${y(v)}`).join(' ')}"><title>${esc(D.brandName[brands[k]])}</title></polyline>`).join('');
+  const lines = series.map((s, k) => `<polyline fill="none" stroke="${colorOf(brands[k])}" stroke-width="2" points="${s.map((v, i) => `${x(i)},${y(v)}`).join(' ')}"><title>${esc(D.brandName[brands[k]])}</title></polyline>`).join('');
   const labels = buckets.map((r, i) => (i % 2 === 0 || i === buckets.length - 1 ? `<text x="${x(i)}" y="${H - 4}" font-size="10" text-anchor="middle" fill="currentColor" opacity=".6">${gran === 'month' ? r[0].slice(2, 7) : r[0].slice(5)}</text>` : '')).join('');
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="언급량 추이">
     <line x1="${pl}" x2="${W - 10}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" opacity=".15"/><text x="2" y="${pt + 8}" font-size="10" fill="currentColor" opacity=".6">${max}</text>${lines}${labels}</svg>
-    <div class="legend">${brands.map((b) => `<span><i style="background:${COLORS[D.brands.indexOf(b) % 8]}"></i>${esc(D.brandName[b])}</span>`).join('')}</div>`;
+    <div class="legend">${brands.map((b) => `<span><i style="background:${colorOf(b)}"></i>${esc(D.brandName[b])}</span>`).join('')}</div>`;
 }
 async function renderSocial() {
   const r = range(S.gran, S.ref), pr = range(S.gran, prevRef(S.gran, S.ref));
