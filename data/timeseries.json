@@ -374,18 +374,18 @@
   "2026-12-03": {
    "busan": {
     "youtube": 4,
-    "sent_neutral": 17,
-    "naver_blog": 24,
+    "sent_neutral": 19,
+    "naver_blog": 27,
     "sent_positive": 10,
-    "sent_negative": 1,
-    "naver_blog_total": 672370
+    "sent_negative": 2,
+    "naver_blog_total": 672380
    },
    "goraesa": {
-    "naver_blog": 45,
-    "sent_neutral": 25,
+    "naver_blog": 46,
+    "sent_neutral": 26,
     "sent_negative": 1,
     "sent_positive": 19,
-    "naver_blog_total": 64734
+    "naver_blog_total": 64735
    },
    "mido": {
     "naver_blog": 6,
@@ -410,9 +410,9 @@
     "naver_blog_total": 1102
    },
    "samho": {
-    "naver_blog": 4,
-    "sent_neutral": 4,
-    "naver_blog_total": 15967
+    "naver_blog": 5,
+    "sent_neutral": 5,
+    "naver_blog_total": 15968
    }
   },
   "2026-11-20": {
