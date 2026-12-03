@@ -33,6 +33,10 @@ jobs:
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          NAVER_NEWS_CLIENT_ID: ${{ secrets.NAVER_NEWS_CLIENT_ID }}
+          NAVER_NEWS_CLIENT_SECRET: ${{ secrets.NAVER_NEWS_CLIENT_SECRET }}
+          NAVER_CAFE_CLIENT_ID: ${{ secrets.NAVER_CAFE_CLIENT_ID }}
+          NAVER_CAFE_CLIENT_SECRET: ${{ secrets.NAVER_CAFE_CLIENT_SECRET }}
           NAVER_SHOP_CLIENT_ID: ${{ secrets.NAVER_SHOP_CLIENT_ID }}
           NAVER_SHOP_CLIENT_SECRET: ${{ secrets.NAVER_SHOP_CLIENT_SECRET }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
