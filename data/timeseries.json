@@ -410,8 +410,8 @@
   },
   "2026-12-03": {
    "busan": {
-    "youtube": 6,
-    "sent_neutral": 20,
+    "youtube": 7,
+    "sent_neutral": 21,
     "naver_blog": 27,
     "sent_positive": 11,
     "sent_negative": 2,
@@ -420,32 +420,35 @@
     "naver_cafe_total": 78038
    },
    "goraesa": {
-    "naver_blog": 48,
-    "sent_neutral": 28,
-    "sent_negative": 1,
-    "sent_positive": 19,
+    "naver_blog": 65,
+    "sent_neutral": 37,
+    "sent_negative": 2,
+    "sent_positive": 27,
     "naver_blog_total": 64737,
     "naver_news_total": 3416,
-    "naver_cafe_total": 16029
+    "naver_cafe_total": 16029,
+    "youtube": 1
    },
    "mido": {
-    "naver_blog": 6,
-    "sent_neutral": 4,
+    "naver_blog": 8,
+    "sent_neutral": 6,
     "sent_positive": 2,
     "naver_blog_total": 18727,
     "naver_news_total": 332,
     "naver_cafe_total": 5954
    },
    "hyosung": {
-    "naver_blog": 1,
+    "naver_blog": 2,
     "sent_neutral": 1,
     "naver_blog_total": 9880,
     "naver_news_total": 692,
-    "naver_cafe_total": 3097
+    "naver_cafe_total": 3097,
+    "sent_positive": 2,
+    "youtube": 1
    },
    "hwangong": {
-    "naver_blog": 1,
-    "sent_positive": 1,
+    "naver_blog": 2,
+    "sent_positive": 2,
     "naver_blog_total": 10209,
     "naver_news_total": 561,
     "naver_cafe_total": 2187
@@ -453,7 +456,11 @@
    "daerimsun": {
     "naver_blog_total": 4944,
     "naver_news_total": 739,
-    "naver_cafe_total": 1142
+    "naver_cafe_total": 1142,
+    "naver_blog": 1,
+    "sent_neutral": 1,
+    "youtube": 1,
+    "sent_positive": 1
    },
    "sajooyang": {
     "naver_blog_total": 1102,
@@ -461,20 +468,20 @@
     "naver_cafe_total": 563
    },
    "samho": {
-    "naver_blog": 5,
-    "sent_neutral": 5,
+    "naver_blog": 8,
+    "sent_neutral": 8,
     "naver_blog_total": 15969,
     "naver_news_total": 2004,
     "naver_cafe_total": 5065
    },
    "samjin": {
-    "naver_blog": 101,
-    "sent_neutral": 97,
-    "sent_positive": 26,
-    "sent_negative": 1,
+    "naver_blog": 150,
+    "sent_neutral": 141,
+    "sent_positive": 40,
+    "sent_negative": 2,
     "naver_blog_total": 122821,
-    "youtube": 4,
-    "naver_news": 19,
+    "youtube": 11,
+    "naver_news": 22,
     "naver_news_total": 13263,
     "naver_cafe_total": 26618
    }
@@ -2647,6 +2654,75 @@
     "naver_news": 38,
     "sent_neutral": 34,
     "sent_positive": 4
+   }
+  },
+  "2026-12-04": {
+   "samjin": {
+    "naver_news": 3,
+    "sent_positive": 17,
+    "sent_neutral": 46,
+    "naver_news_total": 13269,
+    "naver_blog": 48,
+    "naver_blog_total": 122911,
+    "naver_cafe": 12,
+    "naver_cafe_total": 26631
+   },
+   "goraesa": {
+    "naver_news": 1,
+    "sent_neutral": 11,
+    "naver_news_total": 3417,
+    "naver_blog": 17,
+    "sent_positive": 9,
+    "naver_blog_total": 64772,
+    "naver_cafe": 2,
+    "naver_cafe_total": 16033
+   },
+   "mido": {
+    "naver_news_total": 332,
+    "naver_blog": 3,
+    "sent_neutral": 1,
+    "sent_positive": 2,
+    "naver_blog_total": 18736,
+    "naver_cafe_total": 5954
+   },
+   "hyosung": {
+    "naver_news_total": 692,
+    "naver_blog_total": 9883,
+    "naver_cafe_total": 3097
+   },
+   "hwangong": {
+    "naver_news_total": 561,
+    "naver_blog": 1,
+    "sent_positive": 1,
+    "naver_blog_total": 10210,
+    "naver_cafe_total": 2187
+   },
+   "busan": {
+    "naver_news_total": 28149,
+    "naver_blog": 28,
+    "sent_positive": 11,
+    "sent_neutral": 24,
+    "naver_blog_total": 672632,
+    "naver_cafe": 7,
+    "naver_cafe_total": 78053
+   },
+   "daerimsun": {
+    "naver_news_total": 739,
+    "naver_blog_total": 4945,
+    "naver_cafe_total": 1142
+   },
+   "sajooyang": {
+    "naver_news_total": 143,
+    "naver_blog_total": 1100,
+    "naver_cafe_total": 563
+   },
+   "samho": {
+    "naver_news_total": 2004,
+    "naver_blog": 2,
+    "sent_positive": 1,
+    "sent_neutral": 1,
+    "naver_blog_total": 15974,
+    "naver_cafe_total": 5065
    }
   }
  }
