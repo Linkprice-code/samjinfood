@@ -1,5 +1,459 @@
 [
  {
+  "runAt": "2026-12-12T23:09:23.511+09:00",
+  "date": "2026-12-12",
+  "trigger": "schedule",
+  "durationMs": 33362,
+  "summary": {
+   "ok": 45,
+   "skipped": 18,
+   "error": 0
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "samjin",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "samjin",
+    "status": "ok",
+    "count": 99,
+    "message": "최근 100건 중 카테고리 일치 99건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "samjin",
+    "status": "ok",
+    "count": 13,
+    "message": "최근 100건 중 카테고리 일치 77건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 39,
+    "message": "최근 100건 중 카테고리 일치 93건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 4,
+    "message": "최근 100건 중 카테고리 일치 77건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "mido",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 80건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "mido",
+    "status": "ok",
+    "count": 6,
+    "message": "최근 100건 중 카테고리 일치 72건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "mido",
+    "status": "ok",
+    "count": 2,
+    "message": "최근 100건 중 카테고리 일치 57건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 68건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 14건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 50건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 4,
+    "message": "최근 100건 중 카테고리 일치 92건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 79건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "busan",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 13건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "busan",
+    "status": "ok",
+    "count": 20,
+    "message": "최근 100건 중 카테고리 일치 20건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "busan",
+    "status": "ok",
+    "count": 4,
+    "message": "최근 100건 중 카테고리 일치 22건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 53건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 44건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 카테고리 일치 87건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 15건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "samho",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "samho",
+    "status": "ok",
+    "count": 6,
+    "message": "최근 100건 중 카테고리 일치 94건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "samho",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 카테고리 일치 77건"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "samjin",
+    "status": "ok",
+    "count": 26,
+    "message": "'삼진어묵' 최근 26주 클릭 지수(최고 57.8)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 26,
+    "message": "'고래사어묵' 최근 26주 클릭 지수(최고 100)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "mido",
+    "status": "ok",
+    "count": 26,
+    "message": "'미도어묵' 최근 26주 클릭 지수(최고 27.9)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 26,
+    "message": "'효성어묵' 최근 26주 클릭 지수(최고 6.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 26,
+    "message": "'환공어묵' 최근 26주 클릭 지수(최고 12.9)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "busan",
+    "status": "ok",
+    "count": 26,
+    "message": "'부산어묵' 최근 26주 클릭 지수(최고 19.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 26,
+    "message": "'대림선 어묵' 최근 26주 클릭 지수(최고 1.9)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 25,
+    "message": "'사조오양 어묵' 최근 26주 클릭 지수(최고 1.2)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "samho",
+    "status": "ok",
+    "count": 26,
+    "message": "'삼호어묵' 최근 26주 클릭 지수(최고 3.3)"
+   },
+   {
+    "collector": "youtube",
+    "brand": "samjin",
+    "status": "ok",
+    "count": 3,
+    "message": "검색 25건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "samjin",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "goraesa",
+    "status": "ok",
+    "count": 3,
+    "message": "검색 11건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "goraesa",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "mido",
+    "status": "ok",
+    "count": 1,
+    "message": "검색 3건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "mido",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "hyosung",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 1건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "hyosung",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "hwangong",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "hwangong",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "busan",
+    "status": "ok",
+    "count": 5,
+    "message": "검색 25건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "busan",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "daerimsun",
+    "status": "ok",
+    "count": 1,
+    "message": "검색 2건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "daerimsun",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "sajooyang",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 0건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "sajooyang",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "youtube",
+    "brand": "samho",
+    "status": "ok",
+    "count": 0,
+    "message": "검색 2건"
+   },
+   {
+    "collector": "youtube_official",
+    "brand": "samho",
+    "status": "skipped",
+    "count": 0,
+    "message": "공식 채널 ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "samjin",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "goraesa",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "mido",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "hyosung",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "hwangong",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "busan",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "daerimsun",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "sajooyang",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   },
+   {
+    "collector": "instagram_official",
+    "brand": "samho",
+    "status": "skipped",
+    "count": 0,
+    "message": "META_ACCESS_TOKEN/IG_USER_ID 미설정"
+   }
+  ]
+ },
+ {
   "runAt": "2026-12-11T23:16:40.832+09:00",
   "date": "2026-12-11",
   "trigger": "schedule",
