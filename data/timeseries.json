@@ -3326,20 +3326,20 @@
   "2026-12-12": {
    "samjin": {
     "naver_news": 1,
-    "sent_neutral": 75,
+    "sent_neutral": 76,
     "naver_news_total": 13377,
     "naver_blog": 99,
     "sent_positive": 41,
     "naver_blog_total": 124488,
     "naver_cafe": 13,
     "naver_cafe_total": 26779,
-    "youtube": 3
+    "youtube": 4
    },
    "goraesa": {
     "naver_news_total": 3421,
-    "naver_blog": 37,
+    "naver_blog": 39,
     "sent_positive": 24,
-    "sent_neutral": 20,
+    "sent_neutral": 22,
     "naver_blog_total": 65204,
     "naver_cafe": 4,
     "naver_cafe_total": 16079,
@@ -3362,8 +3362,8 @@
    },
    "hwangong": {
     "naver_news_total": 561,
-    "naver_blog": 4,
-    "sent_neutral": 1,
+    "naver_blog": 5,
+    "sent_neutral": 2,
     "sent_positive": 3,
     "naver_blog_total": 10228,
     "naver_cafe_total": 2187
@@ -3400,6 +3400,87 @@
     "sent_positive": 2,
     "naver_blog_total": 16008,
     "naver_cafe_total": 5062
+   }
+  },
+  "2026-12-13": {
+   "samjin": {
+    "naver_news": 5,
+    "sent_neutral": 82,
+    "naver_news_total": 13382,
+    "naver_blog": 100,
+    "sent_positive": 47,
+    "sent_negative": 2,
+    "naver_blog_total": 124596,
+    "naver_cafe": 20,
+    "naver_cafe_total": 26789,
+    "youtube": 6
+   },
+   "goraesa": {
+    "naver_news_total": 3421,
+    "naver_blog": 45,
+    "sent_positive": 23,
+    "sent_neutral": 31,
+    "naver_blog_total": 65246,
+    "naver_cafe": 6,
+    "naver_cafe_total": 16064,
+    "youtube": 3
+   },
+   "mido": {
+    "naver_news_total": 333,
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "sent_positive": 2,
+    "naver_blog_total": 18799,
+    "naver_cafe_total": 5961,
+    "youtube": 1
+   },
+   "hyosung": {
+    "naver_news_total": 693,
+    "naver_blog_total": 9921,
+    "naver_cafe_total": 3103
+   },
+   "hwangong": {
+    "naver_news_total": 561,
+    "naver_blog": 4,
+    "sent_neutral": 2,
+    "sent_positive": 2,
+    "naver_blog_total": 10234,
+    "naver_cafe_total": 2186
+   },
+   "busan": {
+    "naver_news": 2,
+    "sent_neutral": 29,
+    "naver_news_total": 28254,
+    "naver_blog": 21,
+    "sent_positive": 9,
+    "sent_negative": 1,
+    "naver_blog_total": 676406,
+    "naver_cafe": 7,
+    "naver_cafe_total": 78212,
+    "youtube": 9
+   },
+   "daerimsun": {
+    "naver_news_total": 740,
+    "naver_blog": 1,
+    "sent_positive": 1,
+    "naver_blog_total": 4973,
+    "naver_cafe_total": 1146
+   },
+   "sajooyang": {
+    "naver_news_total": 143,
+    "naver_blog_total": 1105,
+    "naver_cafe": 1,
+    "sent_neutral": 1,
+    "naver_cafe_total": 564
+   },
+   "samho": {
+    "naver_news_total": 2005,
+    "naver_blog": 7,
+    "sent_neutral": 3,
+    "sent_positive": 5,
+    "naver_blog_total": 16014,
+    "naver_cafe": 1,
+    "naver_cafe_total": 5061
    }
   }
  }
