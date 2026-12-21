@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-22",
+    "runAt": "2026-12-21T23:31:32+00:00",
+    "ok": true,
+    "counts": {
+      "samjin": 0,
+      "goraesa": 0,
+      "mido": 0,
+      "hyosung": 0,
+      "hwangong": 0,
+      "busan": 16,
+      "daerimsun": 1,
+      "sajooyang": 4,
+      "samho": 0
+    },
+    "error": null
+  },
+  {
     "date": "2026-12-21",
     "runAt": "2026-12-20T23:31:17+00:00",
     "ok": true,
