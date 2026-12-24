@@ -4213,32 +4213,32 @@
   },
   "2026-12-23": {
    "samjin": {
-    "naver_news": 1,
-    "sent_neutral": 81,
+    "naver_news": 2,
+    "sent_neutral": 87,
     "naver_news_total": 13459,
-    "naver_blog": 95,
-    "sent_positive": 31,
+    "naver_blog": 101,
+    "sent_positive": 35,
     "naver_blog_total": 126581,
     "naver_cafe": 13,
     "naver_cafe_total": 27000,
-    "youtube": 3
+    "youtube": 6
    },
    "goraesa": {
     "naver_news_total": 3432,
-    "naver_blog": 41,
-    "sent_positive": 20,
-    "sent_neutral": 23,
+    "naver_blog": 72,
+    "sent_positive": 37,
+    "sent_neutral": 40,
     "sent_negative": 1,
     "naver_blog_total": 65884,
     "naver_cafe": 1,
     "naver_cafe_total": 16122,
-    "youtube": 2
+    "youtube": 5
    },
    "mido": {
     "naver_news_total": 333,
-    "naver_blog": 3,
-    "sent_positive": 1,
-    "sent_neutral": 3,
+    "naver_blog": 5,
+    "sent_positive": 2,
+    "sent_neutral": 4,
     "naver_blog_total": 18881,
     "naver_cafe_total": 5971,
     "youtube": 1
@@ -4250,20 +4250,22 @@
    },
    "hwangong": {
     "naver_news_total": 561,
-    "naver_blog": 1,
-    "sent_neutral": 1,
+    "naver_blog": 10,
+    "sent_neutral": 5,
     "naver_blog_total": 10267,
-    "naver_cafe_total": 2190
+    "naver_cafe_total": 2190,
+    "sent_positive": 5
    },
    "busan": {
-    "naver_news": 6,
-    "sent_neutral": 27,
+    "naver_news": 7,
+    "sent_neutral": 32,
     "naver_news_total": 28367,
     "naver_blog": 25,
     "sent_positive": 11,
     "naver_blog_total": 680409,
     "naver_cafe": 7,
-    "naver_cafe_total": 78479
+    "naver_cafe_total": 78479,
+    "youtube": 4
    },
    "daerimsun": {
     "naver_news_total": 740,
@@ -4275,17 +4277,98 @@
    "sajooyang": {
     "naver_news_total": 144,
     "naver_blog_total": 1115,
+    "naver_cafe_total": 564,
+    "naver_blog": 1,
+    "sent_neutral": 1
+   },
+   "samho": {
+    "naver_news_total": 2007,
+    "naver_blog": 10,
+    "sent_positive": 3,
+    "sent_neutral": 11,
+    "naver_blog_total": 16142,
+    "naver_cafe": 1,
+    "naver_cafe_total": 5072,
+    "youtube": 3
+   }
+  },
+  "2026-12-24": {
+   "samjin": {
+    "naver_news": 15,
+    "sent_neutral": 73,
+    "sent_positive": 43,
+    "naver_news_total": 13475,
+    "naver_blog": 90,
+    "sent_negative": 2,
+    "naver_blog_total": 126751,
+    "naver_cafe": 10,
+    "naver_cafe_total": 27009,
+    "youtube": 3
+   },
+   "goraesa": {
+    "naver_news_total": 3432,
+    "naver_blog": 29,
+    "sent_neutral": 18,
+    "sent_positive": 17,
+    "naver_blog_total": 65940,
+    "naver_cafe": 4,
+    "sent_negative": 1,
+    "naver_cafe_total": 16124,
+    "youtube": 3
+   },
+   "mido": {
+    "naver_news_total": 333,
+    "naver_blog": 5,
+    "sent_neutral": 3,
+    "sent_positive": 2,
+    "naver_blog_total": 18887,
+    "naver_cafe_total": 5973
+   },
+   "hyosung": {
+    "naver_news_total": 693,
+    "naver_blog_total": 9966,
+    "naver_cafe_total": 3106
+   },
+   "hwangong": {
+    "naver_news_total": 561,
+    "naver_blog": 3,
+    "sent_positive": 2,
+    "sent_neutral": 1,
+    "naver_blog_total": 10278,
+    "naver_cafe_total": 2190
+   },
+   "busan": {
+    "naver_news": 1,
+    "sent_neutral": 19,
+    "naver_news_total": 28393,
+    "naver_blog": 15,
+    "sent_positive": 9,
+    "naver_blog_total": 680906,
+    "naver_cafe": 10,
+    "naver_cafe_total": 78505,
+    "youtube": 2
+   },
+   "daerimsun": {
+    "naver_news_total": 740,
+    "naver_blog": 5,
+    "sent_positive": 1,
+    "sent_neutral": 5,
+    "naver_blog_total": 5003,
+    "naver_cafe": 1,
+    "naver_cafe_total": 1151
+   },
+   "sajooyang": {
+    "naver_news_total": 144,
+    "naver_blog_total": 1116,
     "naver_cafe_total": 564
    },
    "samho": {
     "naver_news_total": 2007,
-    "naver_blog": 7,
-    "sent_positive": 1,
-    "sent_neutral": 9,
-    "naver_blog_total": 16142,
+    "naver_blog": 1,
+    "sent_neutral": 2,
+    "naver_blog_total": 16145,
     "naver_cafe": 1,
-    "naver_cafe_total": 5072,
-    "youtube": 2
+    "naver_cafe_total": 5073
    }
   }
  }
